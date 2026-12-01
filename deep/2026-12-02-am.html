@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深度分析報告 2026-12-02 早上</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; margin: 0;
+         background: #f5f6f8; color: #1c1e21; line-height: 1.7; }
+  header { background: #1b2a4a; color: #fff; padding: 14px 24px;
+           display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  header nav a { color: #cdd8ee; text-decoration: none; margin-left: 14px; font-size: 14px; }
+  header nav a:hover, header nav a.active { color: #fff; text-decoration: underline; }
+  #clock { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 13px; }
+  .clk { background: rgba(255,255,255,.08); border-radius: 6px; padding: 4px 10px; }
+  .clk-city { color: #9fb0cf; margin-right: 6px; }
+  .clk-time { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .mkt { margin-left: 8px; font-size: 12px; padding: 1px 7px; border-radius: 9px; }
+  .mkt.open { background: #2e7d32; color: #fff; }
+  .mkt.closed { background: #5a6474; color: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px; }
+  .card { background: #fff; border-radius: 8px; padding: 18px 22px; margin: 14px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .card h3 { margin: 0 0 6px; }
+  .card a { color: #1b2a4a; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  .muted { color: #666; font-size: 13px; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px;
+           color: #fff; margin-left: 6px; }
+  .b-daily { background: #2e7d32; }
+  .b-deep { background: #b45309; }
+  .day-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .day-nav a { font-size: 13px; padding: 3px 10px; background: #e8ecf3; border-radius: 12px;
+               color: #33415c; text-decoration: none; }
+  .day-nav a:hover { background: #d2dbea; }
+  article.card { line-height: 1.15; }
+  article.card p { margin: 3px 0; }
+  article.card ul, article.card ol { margin: 3px 0 6px; padding-left: 22px; }
+  article.card h1, article.card h2, article.card h3 { padding-bottom: 4px; }
+  article.card h1, article.card h2 { border-bottom: 2px solid #33415c; }
+  article.card h1 { font-size: 30px; margin-top: 8px; }
+  article.card h2 { font-size: 23px; margin-top: 12px; color: #1b2a4a;
+        border-left: 6px solid #1459c8; padding-left: 12px; }
+  article.card h3 { font-size: 19px; margin-top: 10px; color: #24365c;
+        background: #eef4fb; border-radius: 6px; padding: 4px 12px; }
+  article.card h4 { font-size: 17px; margin-top: 18px; color: #145c3a;
+        background: #e8f5ee; border-left: 4px solid #2e7d32;
+        padding: 5px 10px; border-radius: 4px; }
+  article.card h5 { font-size: 15px; margin-top: 14px; color: #4a5568;
+        font-weight: 600; }
+  article.card h4, article.card h5 { margin-bottom: 2px; }
+  article.card strong { font-weight: 700; }
+  article.card blockquote { border-left: 4px solid #9fb0cf; margin: 4px 0;
+        padding: 2px 12px; color: #4a5568; background: #f4f6fa; }
+  article.card hr { border: none; border-top: 1px dashed #c3ccdb; margin: 12px 0; }
+  article.card code { background: #eef0f4; padding: 1px 5px; border-radius: 4px;
+        font-size: 14px; font-family: Consolas, monospace; }
+  article.card pre { background: #1b2a4a; color: #e6ecf7; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  article.card pre code { background: transparent; color: inherit; padding: 0; }
+  article.card table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  article.card th, article.card td { border: 1px solid #d8dce3; padding: 6px 10px; }
+  article.card th { background: #eef1f6; }
+  article.card a { color: #1459c8; }
+  footer { text-align: center; color: #999; font-size: 12px; padding: 20px; }
+</style>
+</head>
+<body>
+  <header>
+  <h1>金融情報系統報告</h1>
+  <nav>
+    <a href="../index.html" class="">首頁</a>
+    <a href="../calendar.html" class="">行事曆</a>
+    <a href="../daily/2026-12-02.html" class="">最新每日</a>
+    <a href="../deep/2026-12-02-am.html" class="active">最新深度</a>
+  </nav>
+  <div id="clock">
+    <span class="clk"><span class="clk-city">台北</span><span class="clk-time" id="clk-tw">--:--:--</span><span class="mkt closed" id="tw-idx">…</span><span class="mkt closed" id="tx-day">…</span><span class="mkt closed" id="tx-night">…</span></span>
+    <span class="clk"><span class="clk-city">紐約</span><span class="clk-time" id="clk-ny">--:--:--</span><span class="mkt closed" id="ny-mkt">…</span><span class="mkt closed" id="ny-night">…</span></span>
+  </div>
+</header>
+<div class="wrap">
+  
+    <div class="day-nav">
+      <a href="../index.html">← 首頁</a>
+      
+        
+        
+        <a href="../deep/2026-12-02-am.html">2026-12-02 早上</a>
+        
+        
+        
+        <a href="../deep/2026-12-01-am.html">2026-12-01 早上</a>
+        
+        
+        
+        <a href="../deep/2026-11-30-am.html">2026-11-30 早上</a>
+        
+        <a href="../deep/2026-11-30-pm.html">2026-11-30 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-29-am.html">2026-11-29 早上</a>
+        
+        <a href="../deep/2026-11-29-pm.html">2026-11-29 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-28-am.html">2026-11-28 早上</a>
+        
+        <a href="../deep/2026-11-28-pm.html">2026-11-28 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-27-am.html">2026-11-27 早上</a>
+        
+        
+        
+        <a href="../deep/2026-11-25-pm.html">2026-11-25 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-23-am.html">2026-11-23 早上</a>
+        
+        <a href="../deep/2026-11-23-pm.html">2026-11-23 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-22-am.html">2026-11-22 早上</a>
+        
+        <a href="../deep/2026-11-22-pm.html">2026-11-22 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-21-am.html">2026-11-21 早上</a>
+        
+        <a href="../deep/2026-11-21-pm.html">2026-11-21 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-20-am.html">2026-11-20 早上</a>
+        
+        <a href="../deep/2026-11-20-pm.html">2026-11-20 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-19-am.html">2026-11-19 早上</a>
+        
+        <a href="../deep/2026-11-19-pm.html">2026-11-19 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-18-pm.html">2026-11-18 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-16-am.html">2026-11-16 早上</a>
+        
+        <a href="../deep/2026-11-16-pm.html">2026-11-16 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-15-am.html">2026-11-15 早上</a>
+        
+        
+        
+        <a href="../deep/2026-11-14-am.html">2026-11-14 早上</a>
+        
+        
+        
+        <a href="../deep/2026-11-12-am.html">2026-11-12 早上</a>
+        
+        <a href="../deep/2026-11-12-pm.html">2026-11-12 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-11-am.html">2026-11-11 早上</a>
+        
+        <a href="../deep/2026-11-11-pm.html">2026-11-11 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-10-am.html">2026-11-10 早上</a>
+        
+        <a href="../deep/2026-11-10-pm.html">2026-11-10 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-09-am.html">2026-11-09 早上</a>
+        
+        <a href="../deep/2026-11-09-pm.html">2026-11-09 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-08-am.html">2026-11-08 早上</a>
+        
+        <a href="../deep/2026-11-08-pm.html">2026-11-08 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-07-am.html">2026-11-07 早上</a>
+        
+        <a href="../deep/2026-11-07-pm.html">2026-11-07 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-06-pm.html">2026-11-06 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-05-am.html">2026-11-05 早上</a>
+        
+        
+        
+        <a href="../deep/2026-11-04-am.html">2026-11-04 早上</a>
+        
+        <a href="../deep/2026-11-04-pm.html">2026-11-04 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-03-pm.html">2026-11-03 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-02-am.html">2026-11-02 早上</a>
+        
+        <a href="../deep/2026-11-02-pm.html">2026-11-02 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-11-01-am.html">2026-11-01 早上</a>
+        
+        <a href="../deep/2026-11-01-pm.html">2026-11-01 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-31-am.html">2026-10-31 早上</a>
+        
+        <a href="../deep/2026-10-31-pm.html">2026-10-31 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-30-am.html">2026-10-30 早上</a>
+        
+        <a href="../deep/2026-10-30-pm.html">2026-10-30 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-29-am.html">2026-10-29 早上</a>
+        
+        <a href="../deep/2026-10-29-pm.html">2026-10-29 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-28-am.html">2026-10-28 早上</a>
+        
+        <a href="../deep/2026-10-28-pm.html">2026-10-28 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-27-am.html">2026-10-27 早上</a>
+        
+        <a href="../deep/2026-10-27-pm.html">2026-10-27 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-26-am.html">2026-10-26 早上</a>
+        
+        <a href="../deep/2026-10-26-pm.html">2026-10-26 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-25-am.html">2026-10-25 早上</a>
+        
+        <a href="../deep/2026-10-25-pm.html">2026-10-25 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-24-am.html">2026-10-24 早上</a>
+        
+        <a href="../deep/2026-10-24-pm.html">2026-10-24 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-23-am.html">2026-10-23 早上</a>
+        
+        <a href="../deep/2026-10-23-pm.html">2026-10-23 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-22-am.html">2026-10-22 早上</a>
+        
+        <a href="../deep/2026-10-22-pm.html">2026-10-22 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-21-am.html">2026-10-21 早上</a>
+        
+        <a href="../deep/2026-10-21-pm.html">2026-10-21 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-20-am.html">2026-10-20 早上</a>
+        
+        <a href="../deep/2026-10-20-pm.html">2026-10-20 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-19-am.html">2026-10-19 早上</a>
+        
+        <a href="../deep/2026-10-19-pm.html">2026-10-19 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-18-am.html">2026-10-18 早上</a>
+        
+        <a href="../deep/2026-10-18-pm.html">2026-10-18 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-17-am.html">2026-10-17 早上</a>
+        
+        <a href="../deep/2026-10-17-pm.html">2026-10-17 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-16-am.html">2026-10-16 早上</a>
+        
+        <a href="../deep/2026-10-16-pm.html">2026-10-16 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-15-am.html">2026-10-15 早上</a>
+        
+        <a href="../deep/2026-10-15-pm.html">2026-10-15 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-14-am.html">2026-10-14 早上</a>
+        
+        <a href="../deep/2026-10-14-pm.html">2026-10-14 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-13-am.html">2026-10-13 早上</a>
+        
+        <a href="../deep/2026-10-13-pm.html">2026-10-13 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-12-am.html">2026-10-12 早上</a>
+        
+        <a href="../deep/2026-10-12-pm.html">2026-10-12 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-11-am.html">2026-10-11 早上</a>
+        
+        <a href="../deep/2026-10-11-pm.html">2026-10-11 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-10-am.html">2026-10-10 早上</a>
+        
+        <a href="../deep/2026-10-10-pm.html">2026-10-10 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-09-am.html">2026-10-09 早上</a>
+        
+        <a href="../deep/2026-10-09-pm.html">2026-10-09 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-08-am.html">2026-10-08 早上</a>
+        
+        <a href="../deep/2026-10-08-pm.html">2026-10-08 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-07-am.html">2026-10-07 早上</a>
+        
+        <a href="../deep/2026-10-07-pm.html">2026-10-07 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-06-am.html">2026-10-06 早上</a>
+        
+        <a href="../deep/2026-10-06-pm.html">2026-10-06 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-05-am.html">2026-10-05 早上</a>
+        
+        <a href="../deep/2026-10-05-pm.html">2026-10-05 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-04-am.html">2026-10-04 早上</a>
+        
+        <a href="../deep/2026-10-04-pm.html">2026-10-04 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-03-am.html">2026-10-03 早上</a>
+        
+        <a href="../deep/2026-10-03-pm.html">2026-10-03 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-02-am.html">2026-10-02 早上</a>
+        
+        <a href="../deep/2026-10-02-pm.html">2026-10-02 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-10-01-am.html">2026-10-01 早上</a>
+        
+        <a href="../deep/2026-10-01-pm.html">2026-10-01 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-30-am.html">2026-09-30 早上</a>
+        
+        <a href="../deep/2026-09-30-pm.html">2026-09-30 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-29-am.html">2026-09-29 早上</a>
+        
+        <a href="../deep/2026-09-29-pm.html">2026-09-29 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-28-am.html">2026-09-28 早上</a>
+        
+        <a href="../deep/2026-09-28-pm.html">2026-09-28 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-27-am.html">2026-09-27 早上</a>
+        
+        <a href="../deep/2026-09-27-pm.html">2026-09-27 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-26-am.html">2026-09-26 早上</a>
+        
+        <a href="../deep/2026-09-26-pm.html">2026-09-26 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-25-am.html">2026-09-25 早上</a>
+        
+        <a href="../deep/2026-09-25-pm.html">2026-09-25 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-24-am.html">2026-09-24 早上</a>
+        
+        <a href="../deep/2026-09-24-pm.html">2026-09-24 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-23-am.html">2026-09-23 早上</a>
+        
+        <a href="../deep/2026-09-23-pm.html">2026-09-23 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-22-am.html">2026-09-22 早上</a>
+        
+        <a href="../deep/2026-09-22-pm.html">2026-09-22 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-21-am.html">2026-09-21 早上</a>
+        
+        <a href="../deep/2026-09-21-pm.html">2026-09-21 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-20-am.html">2026-09-20 早上</a>
+        
+        <a href="../deep/2026-09-20-pm.html">2026-09-20 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-19-am.html">2026-09-19 早上</a>
+        
+        <a href="../deep/2026-09-19-pm.html">2026-09-19 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-18-am.html">2026-09-18 早上</a>
+        
+        <a href="../deep/2026-09-18-pm.html">2026-09-18 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-17-am.html">2026-09-17 早上</a>
+        
+        <a href="../deep/2026-09-17-pm.html">2026-09-17 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-16-am.html">2026-09-16 早上</a>
+        
+        <a href="../deep/2026-09-16-pm.html">2026-09-16 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-15-am.html">2026-09-15 早上</a>
+        
+        <a href="../deep/2026-09-15-pm.html">2026-09-15 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-14-am.html">2026-09-14 早上</a>
+        
+        <a href="../deep/2026-09-14-pm.html">2026-09-14 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-13-am.html">2026-09-13 早上</a>
+        
+        <a href="../deep/2026-09-13-pm.html">2026-09-13 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-12-am.html">2026-09-12 早上</a>
+        
+        <a href="../deep/2026-09-12-pm.html">2026-09-12 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-11-am.html">2026-09-11 早上</a>
+        
+        <a href="../deep/2026-09-11-pm.html">2026-09-11 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-10-am.html">2026-09-10 早上</a>
+        
+        <a href="../deep/2026-09-10-pm.html">2026-09-10 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-09-am.html">2026-09-09 早上</a>
+        
+        <a href="../deep/2026-09-09-pm.html">2026-09-09 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-08-am.html">2026-09-08 早上</a>
+        
+        <a href="../deep/2026-09-08-pm.html">2026-09-08 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-07-am.html">2026-09-07 早上</a>
+        
+        <a href="../deep/2026-09-07-pm.html">2026-09-07 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-06-am.html">2026-09-06 早上</a>
+        
+        
+        
+        <a href="../deep/2026-09-05-am.html">2026-09-05 早上</a>
+        
+        <a href="../deep/2026-09-05-pm.html">2026-09-05 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-04-am.html">2026-09-04 早上</a>
+        
+        <a href="../deep/2026-09-04-pm.html">2026-09-04 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-03-am.html">2026-09-03 早上</a>
+        
+        <a href="../deep/2026-09-03-pm.html">2026-09-03 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-02-am.html">2026-09-02 早上</a>
+        
+        <a href="../deep/2026-09-02-pm.html">2026-09-02 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-09-01-am.html">2026-09-01 早上</a>
+        
+        <a href="../deep/2026-09-01-pm.html">2026-09-01 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-31-am.html">2026-08-31 早上</a>
+        
+        <a href="../deep/2026-08-31-pm.html">2026-08-31 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-30-am.html">2026-08-30 早上</a>
+        
+        <a href="../deep/2026-08-30-pm.html">2026-08-30 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-29-am.html">2026-08-29 早上</a>
+        
+        <a href="../deep/2026-08-29-pm.html">2026-08-29 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-28-am.html">2026-08-28 早上</a>
+        
+        <a href="../deep/2026-08-28-pm.html">2026-08-28 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-27-am.html">2026-08-27 早上</a>
+        
+        <a href="../deep/2026-08-27-pm.html">2026-08-27 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-26-am.html">2026-08-26 早上</a>
+        
+        <a href="../deep/2026-08-26-pm.html">2026-08-26 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-25-am.html">2026-08-25 早上</a>
+        
+        <a href="../deep/2026-08-25-pm.html">2026-08-25 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-24-am.html">2026-08-24 早上</a>
+        
+        <a href="../deep/2026-08-24-pm.html">2026-08-24 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-23-am.html">2026-08-23 早上</a>
+        
+        <a href="../deep/2026-08-23-pm.html">2026-08-23 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-22-am.html">2026-08-22 早上</a>
+        
+        <a href="../deep/2026-08-22-pm.html">2026-08-22 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-21-pm.html">2026-08-21 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-20-am.html">2026-08-20 早上</a>
+        
+        <a href="../deep/2026-08-20-pm.html">2026-08-20 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-19-am.html">2026-08-19 早上</a>
+        
+        <a href="../deep/2026-08-19-pm.html">2026-08-19 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-18-am.html">2026-08-18 早上</a>
+        
+        <a href="../deep/2026-08-18-pm.html">2026-08-18 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-17-am.html">2026-08-17 早上</a>
+        
+        <a href="../deep/2026-08-17-pm.html">2026-08-17 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-16-am.html">2026-08-16 早上</a>
+        
+        <a href="../deep/2026-08-16-pm.html">2026-08-16 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-15-am.html">2026-08-15 早上</a>
+        
+        <a href="../deep/2026-08-15-pm.html">2026-08-15 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-14-am.html">2026-08-14 早上</a>
+        
+        <a href="../deep/2026-08-14-pm.html">2026-08-14 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-13-am.html">2026-08-13 早上</a>
+        
+        <a href="../deep/2026-08-13-pm.html">2026-08-13 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-12-am.html">2026-08-12 早上</a>
+        
+        <a href="../deep/2026-08-12-pm.html">2026-08-12 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-11-am.html">2026-08-11 早上</a>
+        
+        <a href="../deep/2026-08-11-pm.html">2026-08-11 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-10-am.html">2026-08-10 早上</a>
+        
+        <a href="../deep/2026-08-10-pm.html">2026-08-10 傍晚</a>
+        
+        
+        
+        <a href="../deep/2026-08-09-am.html">2026-08-09 早上</a>
+        
+        <a href="../deep/2026-08-09-pm.html">2026-08-09 傍晚</a>
+        
+        
+      
+    </div>
+    <article class="card">
+      <div class="muted">2026-12-02
+        <span class="badge b-deep">
+          深度分析
+        </span>
+      </div>
+      <blockquote>
+<p>報告時間：2026-12-02 06:00（台灣時間）
+資料截止：12-02 05:56</p>
+</blockquote>
+<hr />
+<h2 id="_1">一、市場總覽</h2>
+<ul>
+<li><strong style="color:#000">整體方向與總結</strong>：美股四大指數與台股延續多頭氣勢，迎來十二月開門紅。AI 供應鏈在輝達（NVIDIA）帶領下強勢反彈，抵銷了美債殖利率破 5% 與地緣政治推升油價的高壓夾擊。</li>
+<li><strong style="color:#000">費城半導體指數（費半）表現</strong>：費城半導體指數大漲 <span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+4.71%</span>（收在 9,883.19 點），顯示半導體族群買氣極為強勁。這對台股與台積電（2330）等 AI 供應鏈核心具有強烈的正向帶動與定心丸效果，確立了台股科技股短線的強勢主導權。</li>
+</ul>
+<h2 id="_2">二、行情快照與台股夜盤解析</h2>
+<ul>
+<li><strong style="color:#000">行情快照數據</strong></li>
+<li>加權指數：41,540.04 點（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+1.02%</span>）</li>
+<li>台積電：2,280.00 TWD（<span style="color:#2e7d32">―+0.00%</span>）</li>
+<li>鴻海：226.50 TWD（<span style="color:#2e7d32"><span style="color:#2e7d32;font-weight:bold">▼</span>-0.44%</span>）</li>
+<li>聯發科：4,160.00 TWD（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+4.13%</span>）</li>
+<li>台達電：1,165.00 TWD（<span style="color:#2e7d32">―+0.00%</span>）</li>
+<li>富邦金：140.50 TWD（<span style="color:#2e7d32"><span style="color:#2e7d32;font-weight:bold">▼</span>-0.35%</span>）</li>
+<li>S&amp;P 500：7,404.20 點（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+0.81%</span>）</li>
+<li>納斯達克：24,800.05 點（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+1.31%</span>）</li>
+<li>費城半導體指數：9,883.19 點（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+4.71%</span>）</li>
+<li>道瓊：50,935.33 點（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+0.22%</span>）</li>
+<li>日經225：60,355.85 點（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+0.47%</span>）</li>
+<li>上證指數：3,653.22 點（<span style="color:#2e7d32"><span style="color:#2e7d32;font-weight:bold">▼</span>-0.58%</span>）</li>
+<li>Apple：351.19 USD（<span style="color:#2e7d32"><span style="color:#2e7d32;font-weight:bold">▼</span>-0.79%</span>）</li>
+<li>Microsoft：475.46 USD（<span style="color:#2e7d32"><span style="color:#2e7d32;font-weight:bold">▼</span>-2.41%</span>）</li>
+<li>NVIDIA：156.67 USD（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+2.70%</span>）</li>
+<li>Amazon：262.48 USD（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+1.45%</span>）</li>
+<li>Tesla：424.46 USD（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+2.59%</span>）</li>
+<li>美元/日圓：160.79 JPY（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+0.77%</span>）</li>
+<li>美元/台幣：32.93 TWD（<span style="color:#2e7d32"><span style="color:#2e7d32;font-weight:bold">▼</span>-0.17%</span>）</li>
+<li>歐元/美元：1.09 EUR（<span style="color:#2e7d32"><span style="color:#2e7d32;font-weight:bold">▼</span>-0.67%</span>）</li>
+<li>美元/人民幣：6.66 CNY（<span style="color:#2e7d32"><span style="color:#2e7d32;font-weight:bold">▼</span>-0.02%</span>）</li>
+<li>WTI原油：86.40 USD（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+4.85%</span>）</li>
+<li>布蘭特原油：92.04 USD（<span style="color:#2e7d32"><span style="color:#2e7d32;font-weight:bold">▼</span>-3.78%</span>）</li>
+<li>黃金：3,630.60 USD（<span style="color:#2e7d32"><span style="color:#2e7d32;font-weight:bold">▼</span>-0.96%</span>）</li>
+<li>美元指數DXY：104.74 點（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+0.34%</span>）</li>
+<li>
+<p>美債10年殖利率：5.05 %（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+2.66%</span>）</p>
+</li>
+<li>
+<p><strong style="color:#000">台股夜盤與美股連動解析</strong></p>
+</li>
+<li><strong style="color:#000">與費半高度連動</strong>：受美股費城半導體指數大漲 <span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+4.71%</span> 的強烈激勵，台股夜盤與晶片供應鏈展現強韌抗壓性。</li>
+<li><strong style="color:#000">指數表現同步</strong>：美股納斯達克大漲 <span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+1.31%</span>，帶動台指期與台股現貨盤勢穩步墊高，加權指數收在 41,540.04 點（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+1.02%</span>），實現十二月開門紅。</li>
+</ul>
+<h2 id="_3">四、重大事件深度解讀</h2>
+<ul>
+<li><strong style="color:#000">波斯灣地緣政治衝突升溫推升油價</strong></li>
+<li><strong style="color:#000">事件核心</strong>：波斯灣與荷姆茲海峽頻傳油輪遇襲與觸雷事件，引發市場對原油供應中斷的強烈憂慮，刺激油價單日大幅波動。</li>
+<li><strong style="color:#000">對股/債/匯/商品的傳導路徑</strong>：能源價格飆升直接推升全球通膨預期，進一步使美債 10 年期殖利率重回 5.05% 的高水位，對高估值科技股構成評價壓力，同時避險資金流向美元。</li>
+<li><strong style="color:#000">關聯標的</strong>：WTI 原油（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+4.85%</span>）、美債 10 年殖利率（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+2.66%</span>）、能源運輸相關標的。</li>
+<li>
+<p><strong style="color:#000">未來一週可能的走勢</strong>：若中東衝突持續擴大，油價將持續在 90 美元上下高檔震盪，並牽動全球股市對通膨再起與降息預期延遲的敏感神經。</p>
+</li>
+<li>
+<p><strong style="color:#000">輝達領軍 AI 晶片股強勢反彈</strong></p>
+</li>
+<li><strong style="color:#000">事件核心</strong>：輝達執行長發言化解市場疑慮，加上與 Cerebras 等企業深化合作，帶動 AI 概念股與半導體族群在十二月首個交易日全面大漲。</li>
+<li><strong style="color:#000">對股/債/匯/商品的傳導路徑</strong>：強勁的企業端 AI 需求數據消除泡沫化疑慮，帶動美股科技板塊與費半指數大幅反彈，資金回流風險性資產。</li>
+<li><strong style="color:#000">關聯標的</strong>：NVIDIA（<code>NVDA</code>，<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+2.70%</span>）、費城半導體指數（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+4.71%</span>）、台積電（<code>2330</code>）。</li>
+<li><strong style="color:#000">未來一週可能的走勢</strong>：AI 供應鏈短線動能強勁，有望帶動台股電子權值股繼續挑戰前高，但須留意高殖利率環境帶來的資金擠壓效應。</li>
+</ul>
+<h2 id="_4">五、跨日相關性分析</h2>
+<ul>
+<li><strong style="color:#b02020">跨日演變：從 11 月底震盪築底到 12 月初多頭點火</strong></li>
+<li><strong style="color:#b02020">第一階段（11-30 表現）</strong>：在 11 月最後一個交易日，美債殖利率逼近 5%（4.98%）曾對市場造成賣壓，台指期夜盤一度翻黑震盪，反映市場對經濟數據與聯準會動向的觀望。</li>
+<li><strong style="color:#b02020">第二階段（12-01 轉折）</strong>：隨著 12 月到來，市場焦點從總經隱憂轉向 AI 實質需求的強勁支撐。輝達國會聽證等雜音順利化解，帶動費半指數連續兩日強彈。</li>
+<li><strong style="color:#b02020">第三階段（12-02 延續與新變數）</strong>：台股加權指數穩固站上 41,540 點，跨日因果顯示，儘管地緣政治推升油價與美債殖利率突破 5%，但 AI 產業基本面極度強韌，成功主導市場多頭方向。</li>
+</ul>
+<h2 id="_5">六、分類展望</h2>
+<ul>
+<li><strong style="color:#b02020">股市</strong></li>
+<li><strong style="color:#b02020">短期展望（1週）</strong>：看好。受惠美股費半大漲 <span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+4.71%</span> 與 12 月開門紅效應，台股短線維持強勢多頭格局。</li>
+<li><strong style="color:#b02020">中期展望（1月）</strong>：中性偏多。需密切觀察高達 5.05% 的美債殖利率是否進一步壓抑高本益比股票的評價空間。</li>
+<li>
+<p><strong style="color:#b02020">長期展望（1季）</strong>：看好。全球企業資本支出仍高度集中於 AI 基礎設施，半導體與晶片龍頭基本面無虞。</p>
+</li>
+<li>
+<p><strong style="color:#b02020">債市</strong></p>
+</li>
+<li><strong style="color:#b02020">短期展望（1週）</strong>：承壓。美債 10 年期殖利率重回 5.05%（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+2.66%</span>），債券價格短線面臨下跌壓力。</li>
+<li><strong style="color:#b02020">中期展望（1月）</strong>：震盪。通膨數據與中東局勢引發的油價波動將持續干擾降息時程預期。</li>
+<li>
+<p><strong style="color:#b02020">長期展望（1季）</strong>：中性。待通膨數據進一步明朗後，殖利率有望在 4.5% 至 5% 區間尋求築底。</p>
+</li>
+<li>
+<p><strong style="color:#b02020">匯市</strong></p>
+</li>
+<li><strong style="color:#b02020">短期展望（1週）</strong>：美元偏強。美元指數 DXY 來到 104.74（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+0.34%</span>），受地緣政治避險情緒支撐。</li>
+<li><strong style="color:#b02020">中期展望（1月）</strong>：區間震盪。主要取決於美國經濟數據與非農就業表現對聯準會政策的指引。</li>
+<li>
+<p><strong style="color:#b02020">長期展望（1季）</strong>：中性。亞幣如美元/台幣（32.93）在庫藏與出口資金支撐下呈狹幅波動。</p>
+</li>
+<li>
+<p><strong style="color:#b02020">商品（油金）</strong></p>
+</li>
+<li><strong style="color:#b02020">短期展望（1週）</strong>：原油看漲、黃金承壓。WTI 原油因荷姆茲海峽衝突飆升至 86.40 美元（<span style="color:#c0392b"><span style="color:#c0392b;font-weight:bold">▲</span>+4.85%</span>）；黃金則因美元走強回落至 3,630.60 美元（<span style="color:#2e7d32"><span style="color:#2e7d32;font-weight:bold">▼</span>-0.96%</span>）。</li>
+<li><strong style="color:#b02020">中期展望（1月）</strong>：高檔震盪。油價高度取決於波斯灣地緣政治發展與供應鏈受阻程度。</li>
+<li>
+<p><strong style="color:#b02020">長期展望（1季）</strong>：中性偏多。地緣政治風險未解前，商品原物料價格將保有一定抗跌能力。</p>
+</li>
+<li>
+<p><strong style="color:#b02020">地緣政治</strong></p>
+</li>
+<li><strong style="color:#b02020">短期展望（1週）</strong>：高度警戒。波斯灣油輪遇襲與中東局勢為當前最大風險來源。</li>
+<li><strong style="color:#b02020">中期展望（1月）</strong>：持續觀望。美國政權交替後的能源與貿易政策將是主要變數。</li>
+<li><strong style="color:#b02020">長期展望（1季）</strong>：審慎看待。全球供應鏈重組與區域衝突風險仍將時常干擾金融市場。</li>
+</ul>
+<h2 id="_6">七、風險與機會</h2>
+<ul>
+<li><strong style="color:#b02020"><span style="color:#c0392b">風險（警示）</span></strong></li>
+<li><strong style="color:#b02020">中東地緣政治與油價飆升</strong></li>
+<li><strong style="color:#4caf50">標的</strong>：<code>BRENT,WTI</code></li>
+<li><strong style="color:#4caf50">理由</strong>：布蘭特與 WTI 原油因波斯灣油輪遇襲大漲近 5%（WTI 報 86.40 美元），恐再度點燃全球通膨壓力。</li>
+<li><strong style="color:#b02020">美債殖利率突破 5% 警戒線</strong></li>
+<li><strong style="color:#4caf50">標的</strong>：<code>美債10年殖利率</code></li>
+<li>
+<p><strong style="color:#4caf50">理由</strong>：美債 10 年期殖利率單日大漲 2.66% 收在 5.05%，將對高估值科技股與企業融資成本形成實質壓力。</p>
+</li>
+<li>
+<p><strong style="color:#b02020"><span style="color:#2e7d32">機會（看好）</span></strong></p>
+</li>
+<li><strong style="color:#b02020">費半大漲帶動半導體供應鏈</strong></li>
+<li><strong style="color:#4caf50">標的</strong>：<code>2330,費半</code></li>
+<li><strong style="color:#4caf50">理由</strong>：費城半導體指數大漲 4.71% 至 9,883.19 點，AI 晶片需求強勁，直接挹注台股電子權值股多頭動能。</li>
+<li><strong style="color:#b02020">輝達領軍 AI 迎來 12 月開門紅</strong></li>
+<li><strong style="color:#4caf50">標的</strong>：<code>NVDA,QQQ</code></li>
+<li><strong style="color:#4caf50">理由</strong>：那斯達克大漲 1.31%（報 24,800.05 點），輝達股價上漲 2.70%，顯示市場資金持續積極逢低承接 AI 核心資產。</li>
+</ul>
+<h2 id="_7">八、操作建議摘要</h2>
+<ul>
+<li><strong style="color:#b02020">盯緊美債殖利率與油價雙指標</strong></li>
+<li>
+<p><strong style="color:#b02020">具體作法</strong>：投資人應密切關注美債 10 年期殖利率是否持續站穩 5% 以上，以及波斯灣衝突是否擴大推升 WTI 原油（當前 86.40 美元）續漲，這兩項指標將直接決定通膨與資金成本的壓力大小。</p>
+</li>
+<li>
+<p><strong style="color:#b02020">順勢操作 AI 與半導體族群</strong></p>
+</li>
+<li>
+<p><strong style="color:#b02020">具體作法</strong>：在費半指數大漲 4.71% 與台股站上 41,540 點的多頭架構下，短線資金仍集中於 AI 供應鏈與權值股，操作上可順勢關注台積電（2330）與相關晶片概念股的量能變化。</p>
+</li>
+<li>
+<p><strong style="color:#b02020">留意台指期夜盤與美股連動</strong></p>
+</li>
+<li><strong style="color:#b02020">具體作法</strong>：每日晚間需同步盯緊美股納斯達克與費半指數的開盤表現，作為判斷台指期夜盤與隔日台股開盤強弱的重要依據，嚴控持股水位以防範夜間突發地緣政治新聞。</li>
+</ul>
+<h2 id="_8">九、免責聲明</h2>
+<p>本報告由 AI 自動生成，僅供參考，不構成投資建議。</p>
+    </article>
+  
+</div>
+<footer>由金融情報系統自動發佈 · 僅供參考，不構成投資建議</footer>
+<script>
+const WEEK = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function nowParts(tz){
+  const p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', month: 'short',
+    day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  }).formatToParts(new Date()).forEach(x => p[x.type] = x.value);
+  return p;
+}
+function marketOpen(tz, open, close){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  return wd>=1 && wd<=5 && m>=open && m<close;
+}
+// Taiwan index-futures night session 15:00 -> next-day 05:00 (crosses midnight):
+// 15:00-24:00 Mon-Fri, plus 00:00-05:00 Tue-Sat (Sat 00:00-05:00 is Fri night session).
+function nightOpen(tz){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  if (m >= 5*60 && m < 15*60) return false;   // 05:00-15:00 recess
+  if (m >= 15*60) return wd >= 1 && wd <= 5;   // 15:00-24:00 Mon-Fri
+  return wd >= 2 && wd <= 6;                   // 00:00-05:00 Tue-Sat
+}
+function pad(n){ return String(n).padStart(2,'0'); }
+function setMkt(id, open, label){
+  const el = document.getElementById(id);
+  el.className = 'mkt ' + (open ? 'open' : 'closed');
+  el.textContent = (label ? label + ' ' : '') + (open ? '開盤中' : '未開盤');
+}
+function tick(){
+  const tw = nowParts('Asia/Taipei');
+  const ny = nowParts('America/New_York');
+  document.getElementById('clk-tw').textContent = pad(tw.hour)+':'+pad(tw.minute)+':'+pad(tw.second);
+  document.getElementById('clk-ny').textContent = pad(ny.hour)+':'+pad(ny.minute)+':'+pad(ny.second);
+  // Taiwan: TWSE weighted index 09:00-13:30; TX futures day 08:45-13:45; TX night 15:00-05:00
+  setMkt('tw-idx',  marketOpen('Asia/Taipei', 9*60, 13*60+30), '加權');
+  setMkt('tx-day',  marketOpen('Asia/Taipei', 8*60+45, 13*60+45), '期日盤');
+  setMkt('tx-night', nightOpen('Asia/Taipei'), '期夜盤');
+  // US: regular session 09:30-16:00 ET; after-hours 16:00-20:00 ET
+  setMkt('ny-mkt',  marketOpen('America/New_York', 9*60+30, 16*60), '美股');
+  setMkt('ny-night', marketOpen('America/New_York', 16*60, 20*60), '美股夜');
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
