@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日報告 2026-12-05</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; margin: 0;
+         background: #f5f6f8; color: #1c1e21; line-height: 1.7; }
+  header { background: #1b2a4a; color: #fff; padding: 14px 24px;
+           display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  header nav a { color: #cdd8ee; text-decoration: none; margin-left: 14px; font-size: 14px; }
+  header nav a:hover, header nav a.active { color: #fff; text-decoration: underline; }
+  #clock { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 13px; }
+  .clk { background: rgba(255,255,255,.08); border-radius: 6px; padding: 4px 10px; }
+  .clk-city { color: #9fb0cf; margin-right: 6px; }
+  .clk-time { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .mkt { margin-left: 8px; font-size: 12px; padding: 1px 7px; border-radius: 9px; }
+  .mkt.open { background: #2e7d32; color: #fff; }
+  .mkt.closed { background: #5a6474; color: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px; }
+  .card { background: #fff; border-radius: 8px; padding: 18px 22px; margin: 14px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .card h3 { margin: 0 0 6px; }
+  .card a { color: #1b2a4a; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  .muted { color: #666; font-size: 13px; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px;
+           color: #fff; margin-left: 6px; }
+  .b-daily { background: #2e7d32; }
+  .b-deep { background: #b45309; }
+  .day-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .day-nav a { font-size: 13px; padding: 3px 10px; background: #e8ecf3; border-radius: 12px;
+               color: #33415c; text-decoration: none; }
+  .day-nav a:hover { background: #d2dbea; }
+  article.card { line-height: 1.15; }
+  article.card p { margin: 3px 0; }
+  article.card ul, article.card ol { margin: 3px 0 6px; padding-left: 22px; }
+  article.card h1, article.card h2, article.card h3 { padding-bottom: 4px; }
+  article.card h1, article.card h2 { border-bottom: 2px solid #33415c; }
+  article.card h1 { font-size: 30px; margin-top: 8px; }
+  article.card h2 { font-size: 23px; margin-top: 12px; color: #1b2a4a;
+        border-left: 6px solid #1459c8; padding-left: 12px; }
+  article.card h3 { font-size: 19px; margin-top: 10px; color: #24365c;
+        background: #eef4fb; border-radius: 6px; padding: 4px 12px; }
+  article.card h4 { font-size: 17px; margin-top: 18px; color: #145c3a;
+        background: #e8f5ee; border-left: 4px solid #2e7d32;
+        padding: 5px 10px; border-radius: 4px; }
+  article.card h5 { font-size: 15px; margin-top: 14px; color: #4a5568;
+        font-weight: 600; }
+  article.card h4, article.card h5 { margin-bottom: 2px; }
+  article.card strong { font-weight: 700; }
+  article.card blockquote { border-left: 4px solid #9fb0cf; margin: 4px 0;
+        padding: 2px 12px; color: #4a5568; background: #f4f6fa; }
+  article.card hr { border: none; border-top: 1px dashed #c3ccdb; margin: 12px 0; }
+  article.card code { background: #eef0f4; padding: 1px 5px; border-radius: 4px;
+        font-size: 14px; font-family: Consolas, monospace; }
+  article.card pre { background: #1b2a4a; color: #e6ecf7; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  article.card pre code { background: transparent; color: inherit; padding: 0; }
+  article.card table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  article.card th, article.card td { border: 1px solid #d8dce3; padding: 6px 10px; }
+  article.card th { background: #eef1f6; }
+  article.card a { color: #1459c8; }
+  footer { text-align: center; color: #999; font-size: 12px; padding: 20px; }
+</style>
+</head>
+<body>
+  <header>
+  <h1>金融情報系統報告</h1>
+  <nav>
+    <a href="../index.html" class="">首頁</a>
+    <a href="../calendar.html" class="">行事曆</a>
+    <a href="../daily/2026-12-05.html" class="active">最新每日</a>
+    <a href="../deep/2026-12-04-am.html" class="">最新深度</a>
+  </nav>
+  <div id="clock">
+    <span class="clk"><span class="clk-city">台北</span><span class="clk-time" id="clk-tw">--:--:--</span><span class="mkt closed" id="tw-idx">…</span><span class="mkt closed" id="tx-day">…</span><span class="mkt closed" id="tx-night">…</span></span>
+    <span class="clk"><span class="clk-city">紐約</span><span class="clk-time" id="clk-ny">--:--:--</span><span class="mkt closed" id="ny-mkt">…</span><span class="mkt closed" id="ny-night">…</span></span>
+  </div>
+</header>
+<div class="wrap">
+  
+    <div class="day-nav">
+      <a href="../index.html">← 首頁</a>
+      
+        
+        <a href="../daily/2026-12-05.html">2026-12-05</a>
+        
+        <a href="../daily/2026-12-04.html">2026-12-04</a>
+        
+        <a href="../daily/2026-12-03.html">2026-12-03</a>
+        
+        <a href="../daily/2026-12-02.html">2026-12-02</a>
+        
+        <a href="../daily/2026-12-01.html">2026-12-01</a>
+        
+        <a href="../daily/2026-11-30.html">2026-11-30</a>
+        
+        <a href="../daily/2026-11-29.html">2026-11-29</a>
+        
+        <a href="../daily/2026-11-28.html">2026-11-28</a>
+        
+        <a href="../daily/2026-11-27.html">2026-11-27</a>
+        
+        <a href="../daily/2026-11-26.html">2026-11-26</a>
+        
+        <a href="../daily/2026-11-25.html">2026-11-25</a>
+        
+        <a href="../daily/2026-11-24.html">2026-11-24</a>
+        
+        <a href="../daily/2026-11-23.html">2026-11-23</a>
+        
+        <a href="../daily/2026-11-22.html">2026-11-22</a>
+        
+        <a href="../daily/2026-11-21.html">2026-11-21</a>
+        
+        <a href="../daily/2026-11-20.html">2026-11-20</a>
+        
+        <a href="../daily/2026-11-19.html">2026-11-19</a>
+        
+        <a href="../daily/2026-11-18.html">2026-11-18</a>
+        
+        <a href="../daily/2026-11-17.html">2026-11-17</a>
+        
+        <a href="../daily/2026-11-16.html">2026-11-16</a>
+        
+        <a href="../daily/2026-11-15.html">2026-11-15</a>
+        
+        <a href="../daily/2026-11-14.html">2026-11-14</a>
+        
+        <a href="../daily/2026-11-13.html">2026-11-13</a>
+        
+        <a href="../daily/2026-11-12.html">2026-11-12</a>
+        
+        <a href="../daily/2026-11-11.html">2026-11-11</a>
+        
+        <a href="../daily/2026-11-10.html">2026-11-10</a>
+        
+        <a href="../daily/2026-11-09.html">2026-11-09</a>
+        
+        <a href="../daily/2026-11-08.html">2026-11-08</a>
+        
+        <a href="../daily/2026-11-07.html">2026-11-07</a>
+        
+        <a href="../daily/2026-11-06.html">2026-11-06</a>
+        
+        <a href="../daily/2026-11-05.html">2026-11-05</a>
+        
+        <a href="../daily/2026-11-04.html">2026-11-04</a>
+        
+        <a href="../daily/2026-11-03.html">2026-11-03</a>
+        
+        <a href="../daily/2026-11-02.html">2026-11-02</a>
+        
+        <a href="../daily/2026-11-01.html">2026-11-01</a>
+        
+        <a href="../daily/2026-10-31.html">2026-10-31</a>
+        
+        <a href="../daily/2026-10-30.html">2026-10-30</a>
+        
+        <a href="../daily/2026-10-29.html">2026-10-29</a>
+        
+        <a href="../daily/2026-10-28.html">2026-10-28</a>
+        
+        <a href="../daily/2026-10-27.html">2026-10-27</a>
+        
+        <a href="../daily/2026-10-26.html">2026-10-26</a>
+        
+        <a href="../daily/2026-10-25.html">2026-10-25</a>
+        
+        <a href="../daily/2026-10-24.html">2026-10-24</a>
+        
+        <a href="../daily/2026-10-23.html">2026-10-23</a>
+        
+        <a href="../daily/2026-10-22.html">2026-10-22</a>
+        
+        <a href="../daily/2026-10-21.html">2026-10-21</a>
+        
+        <a href="../daily/2026-10-20.html">2026-10-20</a>
+        
+        <a href="../daily/2026-10-19.html">2026-10-19</a>
+        
+        <a href="../daily/2026-10-18.html">2026-10-18</a>
+        
+        <a href="../daily/2026-10-17.html">2026-10-17</a>
+        
+        <a href="../daily/2026-10-16.html">2026-10-16</a>
+        
+        <a href="../daily/2026-10-15.html">2026-10-15</a>
+        
+        <a href="../daily/2026-10-14.html">2026-10-14</a>
+        
+        <a href="../daily/2026-10-13.html">2026-10-13</a>
+        
+        <a href="../daily/2026-10-12.html">2026-10-12</a>
+        
+        <a href="../daily/2026-10-11.html">2026-10-11</a>
+        
+        <a href="../daily/2026-10-10.html">2026-10-10</a>
+        
+        <a href="../daily/2026-10-09.html">2026-10-09</a>
+        
+        <a href="../daily/2026-10-08.html">2026-10-08</a>
+        
+        <a href="../daily/2026-10-07.html">2026-10-07</a>
+        
+        <a href="../daily/2026-10-06.html">2026-10-06</a>
+        
+        <a href="../daily/2026-10-05.html">2026-10-05</a>
+        
+        <a href="../daily/2026-10-04.html">2026-10-04</a>
+        
+        <a href="../daily/2026-10-03.html">2026-10-03</a>
+        
+        <a href="../daily/2026-10-02.html">2026-10-02</a>
+        
+        <a href="../daily/2026-10-01.html">2026-10-01</a>
+        
+        <a href="../daily/2026-09-30.html">2026-09-30</a>
+        
+        <a href="../daily/2026-09-29.html">2026-09-29</a>
+        
+        <a href="../daily/2026-09-28.html">2026-09-28</a>
+        
+        <a href="../daily/2026-09-27.html">2026-09-27</a>
+        
+        <a href="../daily/2026-09-26.html">2026-09-26</a>
+        
+        <a href="../daily/2026-09-25.html">2026-09-25</a>
+        
+        <a href="../daily/2026-09-24.html">2026-09-24</a>
+        
+        <a href="../daily/2026-09-23.html">2026-09-23</a>
+        
+        <a href="../daily/2026-09-22.html">2026-09-22</a>
+        
+        <a href="../daily/2026-09-21.html">2026-09-21</a>
+        
+        <a href="../daily/2026-09-20.html">2026-09-20</a>
+        
+        <a href="../daily/2026-09-19.html">2026-09-19</a>
+        
+        <a href="../daily/2026-09-18.html">2026-09-18</a>
+        
+        <a href="../daily/2026-09-17.html">2026-09-17</a>
+        
+        <a href="../daily/2026-09-16.html">2026-09-16</a>
+        
+        <a href="../daily/2026-09-15.html">2026-09-15</a>
+        
+        <a href="../daily/2026-09-14.html">2026-09-14</a>
+        
+        <a href="../daily/2026-09-13.html">2026-09-13</a>
+        
+        <a href="../daily/2026-09-12.html">2026-09-12</a>
+        
+        <a href="../daily/2026-09-11.html">2026-09-11</a>
+        
+        <a href="../daily/2026-09-10.html">2026-09-10</a>
+        
+        <a href="../daily/2026-09-09.html">2026-09-09</a>
+        
+        <a href="../daily/2026-09-08.html">2026-09-08</a>
+        
+        <a href="../daily/2026-09-07.html">2026-09-07</a>
+        
+        <a href="../daily/2026-09-06.html">2026-09-06</a>
+        
+        <a href="../daily/2026-09-05.html">2026-09-05</a>
+        
+        <a href="../daily/2026-09-04.html">2026-09-04</a>
+        
+        <a href="../daily/2026-09-03.html">2026-09-03</a>
+        
+        <a href="../daily/2026-09-02.html">2026-09-02</a>
+        
+        <a href="../daily/2026-09-01.html">2026-09-01</a>
+        
+        <a href="../daily/2026-08-31.html">2026-08-31</a>
+        
+        <a href="../daily/2026-08-30.html">2026-08-30</a>
+        
+        <a href="../daily/2026-08-29.html">2026-08-29</a>
+        
+        <a href="../daily/2026-08-28.html">2026-08-28</a>
+        
+        <a href="../daily/2026-08-27.html">2026-08-27</a>
+        
+        <a href="../daily/2026-08-26.html">2026-08-26</a>
+        
+        <a href="../daily/2026-08-25.html">2026-08-25</a>
+        
+        <a href="../daily/2026-08-24.html">2026-08-24</a>
+        
+        <a href="../daily/2026-08-23.html">2026-08-23</a>
+        
+        <a href="../daily/2026-08-22.html">2026-08-22</a>
+        
+        <a href="../daily/2026-08-21.html">2026-08-21</a>
+        
+        <a href="../daily/2026-08-20.html">2026-08-20</a>
+        
+        <a href="../daily/2026-08-19.html">2026-08-19</a>
+        
+        <a href="../daily/2026-08-18.html">2026-08-18</a>
+        
+        <a href="../daily/2026-08-17.html">2026-08-17</a>
+        
+        <a href="../daily/2026-08-16.html">2026-08-16</a>
+        
+        <a href="../daily/2026-08-15.html">2026-08-15</a>
+        
+        <a href="../daily/2026-08-14.html">2026-08-14</a>
+        
+        <a href="../daily/2026-08-13.html">2026-08-13</a>
+        
+        <a href="../daily/2026-08-12.html">2026-08-12</a>
+        
+        <a href="../daily/2026-08-11.html">2026-08-11</a>
+        
+        <a href="../daily/2026-08-10.html">2026-08-10</a>
+        
+        <a href="../daily/2026-08-09.html">2026-08-09</a>
+        
+        <a href="../daily/2026-08-08.html">2026-08-08</a>
+        
+        <a href="../daily/2026-08-07.html">2026-08-07</a>
+        
+        <a href="../daily/2026-08-06.html">2026-08-06</a>
+        
+        <a href="../daily/2026-08-05.html">2026-08-05</a>
+        
+        <a href="../daily/2026-08-04.html">2026-08-04</a>
+        
+        <a href="../daily/2026-08-03.html">2026-08-03</a>
+        
+        <a href="../daily/2026-08-02.html">2026-08-02</a>
+        
+      
+    </div>
+    <article class="card">
+      <div class="muted">2026-12-05
+        <span class="badge b-daily">
+          每日報告
+        </span>
+      </div>
+      <h1 id="2026-12-05">金融重點報告 2026-12-05</h1>
+<blockquote>
+<p>產出時間: 2026-12-05 00:21（台灣時間）
+資料截止: 12-04 23:56（收錄庫最新事件，若久久未前進代表蒐集上游疑中斷）
+品質儀表板: 資料新鮮度 ≤31min | 去重率 28.5% | 最大來源佔 17.3% | 驗證覆蓋 25.4% | ⚠️疑似誤殺 175
+本報告由 AI 自動生成，僅供參考，不構成投資建議。</p>
+</blockquote>
+<h2 id="_1">📅 行事曆排期事件</h2>
+<blockquote>
+<p>下列為今日／近期已排定、可能影響市場的重要事件（法人預期供參考）：</p>
+</blockquote>
+<ul>
+<li>⭐ 今天 [中]主計總處：台灣 CPI 消費者物價指數(11月)</li>
+</ul>
+<hr />
+<h2 id="_2">🆕 本次新增事件（置頂：最新產出）</h2>
+<blockquote>
+<p>本次新增 <strong>60 筆</strong>，重要 58 筆</p>
+</blockquote>
+<p><strong>重要事件（severity ≥ 1）</strong>：</p>
+<ul>
+<li><strong>[12-04 23:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Teradyne sheds 8% amid broad technology and semiconductor declines <code>seekingalpha</code></li>
+<li><strong style="color:#174ea6">影響</strong>: Teradyne大跌8%，反映整體科技與半導體股面臨賣壓，連動台股半導體與設備供應鏈修正。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TER,NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[地緣政治][negative]</strong> Silicon Valley’s spying problem goes beyond Nvidia. <code>nytbusiness</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 矽谷資安與間諜問題延燒，超出輝達範圍，影響科技股合規與監管疑慮。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq slides as Nvidia, OpenAI fuel fresh AI jitters <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達與OpenAI疑慮再起，引發美股科技股與那斯達克指數下滑。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:33]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> Stocks slip, bonds rise amid soft U.S. jobs data, revived AI anxieties <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國勞動部NFP非農就業與失業率數據前夕，疊加軟性就業數據預期與AI焦慮，股市下滑、債市上揚。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:14]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 輝達傳延交季報！美股費半重挫逾6％ <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達面臨聽證會監管與財報傳言夾擊，加上OpenAI營收雜音，致費半重挫逾6%，連帶衝擊台股半導體供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,2330</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:54]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[地緣政治][negative]</strong> 共和黨參議員嗆黃仁勳與中國走太近：「現在根本就是戰爭」 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國參議員重砲抨擊輝達中國業務與國安風險，加劇美中科技戰與地緣政治壓力，直接打擊半導體板塊信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,2330</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:50]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return. <code>nytbusiness</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場資金由高成長科技股（如輝達）轉向防禦型價值股（如寶僑），顯示資金風險偏好降溫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,PG</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 非農就業爆冷減少與輝達傳延交季報雙重利空夾擊，美股科技股與費半重挫，美債殖利率滑落。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,SOX,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> OpenAI Revenue Concerns Trigger AI Stock Selloff - cwibc.co.id <code>google-news:stock market selloff</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: OpenAI營收疑慮引發AI股拋售，拖累那斯達克指數與相關AI硬體供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: S&amp;P 500, Nasdaq Fall as Nvidia, AMD &amp; Oracle Lead AI Selloff - Coinpaper <code>google-news:stock market selloff</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達、AMD與甲骨文領跌AI類股，引發美股標普500與那斯達克指數走跌，壓抑科技股氣氛。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AMD,ORCL,SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:11]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> U.S. job count flat in November as unemployment rate ticks down to 4.0 percent - Kiowa County Press <code>google-news:US unemployment rate</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月就業人數持平、失業率降至4.0%，勞動市場降溫但具韌性，牽動聯準會降息預期與美元走勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][neutral]</strong> UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 英國研擬調整風力發電交易以削減電網平衡成本，對整體能源與大宗商品市場影響有限。</p>
+</li>
+<li>
+<p><strong>[12-04 23:34]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][negative]</strong> Chile’s Soaring Labor Costs Deepen Monetary Policy Dilemma - Bloomberg.com <code>google-news:central bank policy</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 智利勞動成本飆升加深貨幣政策困境，對全球宏觀影響有限，主要影響拉美市場。</p>
+</li>
+<li>
+<p><strong>[12-04 23:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> The 10-Year Treasury Now Yields 5.08%, Raising the Bar for Dividend Stocks - 24/7 Wall St. <code>google-news:Treasury yields</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國10年期公債殖利率升至5.08%，顯著提高高股息股票的殖利率競爭門檻，資金分流至債市。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美債</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數- 不是一定要挺誰而是先保護自己跟家人- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 散戶投資情緒討論，反映市場對美股大跌與台股波動的恐慌與風險意識。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,台指期</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數- 大家看看，看趴數跌幅，美股大逃殺，在看看台指期，偷拉的有多誇... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台指期與美股跌幅出現背離討論，顯示內資或特定買盤在美股大跌時具備抗跌或拉抬意願。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>台指期,加權指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:57]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數- 做短線波段繳了無數次學費，安叔把這幾年的體悟濃縮成這3句話- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 投資人短線波段操作心得分享，對總體資本市場無實質驅動效果。</p>
+</li>
+<li>
+<p><strong>[12-04 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> TWA00 加權指數- 直擊黃仁勳聽證會：遭控為股市出賣國家！彷彿成華府最孤單的人- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 黃仁勳聽證會遭受政治指責，引發台股投資人對AI晶片鏈與加權指數的恐慌情緒蔓延。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:43]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數- 奇怪奇怪真奇怪，下週三準備變盤？ - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場討論台股下週三變盤契機，反映投資人面對國際變數時的觀望與籌碼調節心態。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:34]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數- 夜盤好猛啊- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台股夜盤出現劇烈波動討論，反映美股盤勢對台指期夜盤及隔日台股開盤的直接連動影響。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline <code>marketwatch</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達可能錯過10-Q申報期限，增加SEC會計審查疑慮，加劇市場對其公司治理與合規的擔憂。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Trump says told Republicans to do what they want to do on Nvidia’s Huang <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 川普對共和黨處理輝達黃仁勳態度放手，政策干擾不確定性降低，對半導體股屬中性偏多。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:23]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed <code>cnbc</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 11月非農就業減少6,000人遠低於預期，失業率持平於4%或4.1%，勞動市場急煞車，強化降息預期。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Edwards Lifesciences stock hits 52-week high at 108.02 USD <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 愛德華生命科學（Edwards Lifesciences）股價創52週新高，反映醫療器材產業基本面強勁。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>EW</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 比特幣因AI威脅加密安全的疑慮重挫跌向50,000美元，資金轉往量子安全資產。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>BTC</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Freedom Holding tumbles 25% amid SEC fraud charges against company and CEO <code>seekingalpha</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Freedom Holding遭美國證券交易委員會（SEC）詐欺指控，股價大跌25%，引發個股合規風險擔憂。</p>
+</li>
+<li>
+<p><strong>[12-04 23:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> Declining Payrolls and Falling Unemployment? Get Used to It. <code>nytbusiness</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 人口結構變化長期影響勞動力供給，對短期金融市場影響有限。</p>
+</li>
+<li>
+<p><strong>[12-04 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> AI與科技股占比低　倫敦FTSE 100首破1萬1千點 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 倫敦FTSE 100因科技股佔比低避開修正，盤中首破11000點新高，資金流向傳統價值股。</p>
+</li>
+<li>
+<p><strong>[12-04 22:59]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 黃仁勳風暴再發酵！美股開盤輝達重挫7.86%　費半崩逾6% <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達執行長參議院聽證會與傳出延後繳交10-Q財報，引發美股半導體重挫，費半跌逾6%，台積電ADR跌近4%。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,費半</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[地緣政治][positive]</strong> 川普力挺黃仁勳！稱聽證會沒看到犯罪行為 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國總統川普公開力挺輝達黃仁勳，認為聽證會未見犯罪行為，有助於降低政治打壓的系統性恐慌。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:51]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 輝達可能延後提交季度財報　開盤重挫逾7% <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達財報延遲與11月就業數據爆冷交織，科技股重挫拖累大盤，道瓊開盤變動不大但那斯達克走弱。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,道瓊,標普500</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 黃仁勳風波持續延燒！輝達傳延交季報 股價重挫逾7% <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達傳出延後向SEC提交10-Q財報，引發市場對其合規與晶片轉運問題的疑慮，盤中重挫逾7%。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> US job growth stalls in November as payrolls decline by 6,000; unemployment rate holds at 4% - Big News Network.com <code>google-news:US unemployment rate</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 11月非農就業大減6,000人、失業率4%，呼應勞動市場降溫，強化聯準會寬鬆政策空間。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:01]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 美國11月非農意外減少6,000人前兩月下修7.8萬人，製造業仍增1.3萬人 - 鉅亨網 <code>google-news:非農就業 就業報告</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業意外減少6,000人且前兩月大幅下修，引發市場對經濟放緩的擔憂。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,S&amp;P 500</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:01]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> US job growth stalls, complicating Fed’s inflation fight - WISH-TV <code>google-news:US unemployment rate</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 非農就業成長停滯使聯準會（Fed）在對抗通膨與支撐就業間陷入決策兩難。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:56]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> U.S. Employers Shed 6,000 Jobs in November as Unemployment Rate Edges Down to 4.0 Percent - Hunt Scanlon Media <code>google-news:US unemployment rate</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業減少6,000人，失業率降至4.0%，就業數據爆冷有效緩解市場對聯準會進一步升息的疑慮。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:13]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: Nasdaq Slides 2.48%, S&amp;P 500 Drops 1.25% as Chip Stocks Sink on OpenAI Worries - Around Prague <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 受OpenAI相關疑慮衝擊，晶片股與科技股重挫，那斯達克大跌2.48%、標普500跌1.25%。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,QQQ,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> Iran Claims Three More Tankers Hit Mines in Hormuz - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 荷姆茲海峽油輪觸雷事件加劇中東地緣政治緊張，推升原油供應風險溢價。</p>
+</li>
+<li>
+<p><strong>[12-04 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> NATO Divided Over Shooting Down Russian Missiles Over Ukraine - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 北約對是否擊落烏克蘭上空俄羅斯飛彈意見分歧，地緣政治風險維持高檔。</p>
+</li>
+<li>
+<p><strong>[12-04 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - 93.3 The Drive <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達（Nvidia）因財報延遲提交報導下跌，拖累那斯達克指數與標普500開低。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,QQQ,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:46]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - The Edge Malaysia <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 那斯達克與標普500因輝達財報延期報告開低，拖累整體科技權值股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,標普500</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - marketscreener.com <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達傳出延後申報財報導致那斯達克與標普五00開低，科技股賣壓擴散至整體大盤。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][positive]</strong> 愛德華瓊斯：通膨有望緩解！油價下跌、居住成本止穩，牛市第5年仍可延續？ - CMoney投資網誌 <code>google-news:油價</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 通膨預期緩解與油價下跌有利於維持股市多頭氣氛，支撐美股牛市延續。</p>
+</li>
+<li>
+<p><strong>[12-04 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next? - Barron's <code>google-news:Federal Reserve rate decision</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場預期12月聯準會利率決策，搭配最新就業數據，貨幣政策動向成為股債市最大變數。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美債,美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:45]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> 獲利年增104％！凱基金前三季EPS 2.26元釋喜訊仍遭倒三大法人狠砍「這檔面板」2.1萬張淪賣超王 - Yahoo股市 <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 凱基金前三季EPS表現亮眼但遭三大法人提款特定面板股，對台股金融與面板族群資金流向形成對比。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2883</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:47]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem <code>marketwatch</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場出現足夠的買進訊號可押注美股反彈，但仍存有潛在風險隱憂，對大盤影響中性。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,IVV</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:46]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> 串流轉虧為盈助攻 迪士尼股價表現傳自2018年首度超越三大美股指數 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 迪士尼因串流轉虧為盈與現金流增長，股價表現強勁超越三大美股指數，顯示個股基本面轉佳具吸引力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DIS</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:44]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> BofA’s Hartnett holds risk-off stance until Fed done, AI credit risks ease <code>seekingalpha</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美銀分析師Hartnett維持風險趨避（risk-off）立場，直到聯準會政策底定與AI信用風險緩解。</p>
+</li>
+<li>
+<p><strong>[12-04 22:42]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> 資產管理機構發布展望 籲投資人防範AI過度集中風險 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 資產管理機構Invesco提醒防範AI過度集中風險，建議投資人調整資產配置以應對總經與利率波動。</p>
+</li>
+<li>
+<p><strong>[12-04 22:42]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> Fed seen sticking to rate hike next week <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Fed持續預期升息，結合美國11月非農就業意外減少，加劇市場對滯脹與政策路徑的擔憂，利空美股與債市。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:43]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> 美國11月非農意外減少6,000人 前兩月下修7.8萬人，製造業仍增1.3萬人 - 優分析 UAnalyze <code>google-news:非農就業 就業報告</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業意外減少6,000人且前兩月大幅下修7.8萬人，顯示勞動市場急速降溫，強化降息預期，對債市有利、美元承壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> Soft November jobs report complicates Fed math - KELO-AM <code>google-news:nonfarm payrolls jobs report</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業報告軟弱，使聯準會政策決策複雜化，增添總體經濟的不確定性，股匯市波動加劇。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:33]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 美11月非農就業意外減少6000人 分析師仍預期Fed升息1碼 - 自由財經 <code>google-news:非農就業 就業報告</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業意外減少6000人，但分析師仍預期Fed升息1碼，數據與政策預期拉鋸，不利風險資產。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:46]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing By Reuters - Investing.com <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 那斯達克指數與S&amp;P 500因輝達財報遞延傳聞開低，拖累整體科技股情緒與晶片股估值。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - TradingView <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達（Nvidia）因財報延遲提交傳聞下跌，拖累那斯達克指數與標普500開低，半導體與科技股承壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,納斯達克</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> Gold Weekly Forecast: Fed policy decision, US CPI to dictate direction into year-end - FXStreet <code>google-news:inflation CPI</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Fed政策決議與美國CPI將左右年底前金價走向，貴金屬市場呈現觀望，波動率預期放大。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>黃金</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒 - 鉅亨網 <code>google-news:台股 大跌</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農爆冷減少及輝達傳延交季報，引發費半指數大跌5.9%與AI股沉重賣壓，台股供應鏈與台積電ADR面臨修正。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,SOXX</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 美股四大指數早盤1紅3黑「費半崩5.9%」！輝達重挫逾7%、META逆勢上漲 台積電ADR跌4% - FTNN新聞 <code>google-news:台股 大跌</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 費半指數崩跌5.9%，輝達重挫逾7%，台積電ADR跌4%，資金從AI硬體流出轉向META等個別防禦或防守型標的。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>NVDA,META,TSM,SOXX</code></li>
+</ul>
+<p><strong>其他同時段收錄（未分析，共 2 筆）</strong>：</p>
+<ul>
+<li><strong>[12-04 23:33]</strong> Apple Hospitality REIT Inc stock hits 52-week high at 20.26 USD（<code>investing-com</code>）</li>
+<li><strong>[12-04 23:31]</strong> How much ££ on a Secret Santa present?（<code>bbcbusiness</code>）</li>
+</ul>
+<hr />
+<h2 id="_3">市場行情快照</h2>
+<pre><code>加權指數            40,963.46    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-2.57%
+台積電              2,260.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.38%
+鴻海                 223.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.19%
+聯發科              3,850.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-3.63%
+台達電              1,200.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.83%
+富邦金                130.50  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-4.04%
+S&amp;P 500          7,322.30    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-1.13%
+納斯達克            24,260.85    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-2.07%
+費城半導體指數          9,413.49    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-5.89%
+道瓊              51,081.15    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.15%
+日經225           59,944.73    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-2.70%
+上證指數             3,618.69    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-1.24%
+Apple              348.21  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.39%
+Microsoft          452.65  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-3.10%
+NVIDIA             138.14  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-8.26%
+Amazon             254.26  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.75%
+Tesla              412.91  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.79%
+美元/日圓              160.61  JPY <span style="color:#c0392b;font-weight:bold">▲</span>+0.02%
+美元/台幣               33.02  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+0.18%
+歐元/美元                1.08  EUR <span style="color:#2e7d32;font-weight:bold">▼</span>-0.03%
+美元/人民幣               6.65  CNY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.10%
+WTI原油               82.22  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.54%
+布蘭特原油               87.88  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-5.44%
+黃金               3,777.40  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.17%
+美元指數DXY            104.84    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.19%
+美債10年殖利率             5.00    % <span style="color:#2e7d32;font-weight:bold">▼</span>-1.54%
+</code></pre>
+<blockquote>
+<p>（快照資料時間：2026-12-04 22:30，台股收盤為最近一個交易日）</p>
+</blockquote>
+<h2 id="severity-2">重大事件（severity ≥ 2）</h2>
+<ul>
+<li><strong>[12-04 23:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Teradyne sheds 8% amid broad technology and semiconductor declines</li>
+<li><strong style="color:#174ea6">影響</strong>: Teradyne大跌8%，反映整體科技與半導體股面臨賣壓，連動台股半導體與設備供應鏈修正。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TER,NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> OpenAI Revenue Concerns Trigger AI Stock Selloff - cwibc.co.id</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: OpenAI營收疑慮引發AI股拋售，拖累那斯達克指數與相關AI硬體供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq slides as Nvidia, OpenAI fuel fresh AI jitters</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達與OpenAI疑慮再起，引發美股科技股與那斯達克指數下滑。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:33]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> Stocks slip, bonds rise amid soft U.S. jobs data, revived AI anxieties</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國勞動部NFP非農就業與失業率數據前夕，疊加軟性就業數據預期與AI焦慮，股市下滑、債市上揚。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> The 10-Year Treasury Now Yields 5.08%, Raising the Bar for Dividend Stocks - 24/7 Wall St.</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國10年期公債殖利率升至5.08%，顯著提高高股息股票的殖利率競爭門檻，資金分流至債市。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美債</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: S&amp;P 500, Nasdaq Fall as Nvidia, AMD &amp; Oracle Lead AI Selloff - Coinpaper</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達、AMD與甲骨文領跌AI類股，引發美股標普500與那斯達克指數走跌，壓抑科技股氣氛。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AMD,ORCL,SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:23]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 11月非農就業減少6,000人遠低於預期，失業率持平於4%或4.1%，勞動市場急煞車，強化降息預期。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 比特幣因AI威脅加密安全的疑慮重挫跌向50,000美元，資金轉往量子安全資產。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>BTC</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next? - Barron's</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場預期12月聯準會利率決策，搭配最新就業數據，貨幣政策動向成為股債市最大變數。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美債,美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> US job growth stalls in November as payrolls decline by 6,000; unemployment rate holds at 4% - Big News Network.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 11月非農就業大減6,000人、失業率4%，呼應勞動市場降溫，強化聯準會寬鬆政策空間。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Freedom Holding tumbles 25% amid SEC fraud charges against company and CEO</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Freedom Holding遭美國證券交易委員會（SEC）詐欺指控，股價大跌25%，引發個股合規風險擔憂。</p>
+</li>
+<li>
+<p><strong>[12-04 23:14]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 輝達傳延交季報！美股費半重挫逾6％</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達面臨聽證會監管與財報傳言夾擊，加上OpenAI營收雜音，致費半重挫逾6%，連帶衝擊台股半導體供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,2330</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:13]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: Nasdaq Slides 2.48%, S&amp;P 500 Drops 1.25% as Chip Stocks Sink on OpenAI Worries - Around Prague</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 受OpenAI相關疑慮衝擊，晶片股與科技股重挫，那斯達克大跌2.48%、標普500跌1.25%。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,QQQ,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> Iran Claims Three More Tankers Hit Mines in Hormuz - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 荷姆茲海峽油輪觸雷事件加劇中東地緣政治緊張，推升原油供應風險溢價。</p>
+</li>
+<li>
+<p><strong>[12-04 23:11]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> U.S. job count flat in November as unemployment rate ticks down to 4.0 percent - Kiowa County Press</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月就業人數持平、失業率降至4.0%，勞動市場降溫但具韌性，牽動聯準會降息預期與美元走勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:01]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 美國11月非農意外減少6,000人前兩月下修7.8萬人，製造業仍增1.3萬人 - 鉅亨網</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業意外減少6,000人且前兩月大幅下修，引發市場對經濟放緩的擔憂。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,S&amp;P 500</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:01]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> US job growth stalls, complicating Fed’s inflation fight - WISH-TV</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 非農就業成長停滯使聯準會（Fed）在對抗通膨與支撐就業間陷入決策兩難。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> NATO Divided Over Shooting Down Russian Missiles Over Ukraine - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 北約對是否擊落烏克蘭上空俄羅斯飛彈意見分歧，地緣政治風險維持高檔。</p>
+</li>
+<li>
+<p><strong>[12-04 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - 93.3 The Drive</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達（Nvidia）因財報延遲提交報導下跌，拖累那斯達克指數與標普500開低。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,QQQ,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:59]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 黃仁勳風暴再發酵！美股開盤輝達重挫7.86%　費半崩逾6%</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達執行長參議院聽證會與傳出延後繳交10-Q財報，引發美股半導體重挫，費半跌逾6%，台積電ADR跌近4%。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,費半</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達可能錯過10-Q申報期限，增加SEC會計審查疑慮，加劇市場對其公司治理與合規的擔憂。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:56]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> U.S. Employers Shed 6,000 Jobs in November as Unemployment Rate Edges Down to 4.0 Percent - Hunt Scanlon Media</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業減少6,000人，失業率降至4.0%，就業數據爆冷有效緩解市場對聯準會進一步升息的疑慮。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:54]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[地緣政治][negative]</strong> 共和黨參議員嗆黃仁勳與中國走太近：「現在根本就是戰爭」</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國參議員重砲抨擊輝達中國業務與國安風險，加劇美中科技戰與地緣政治壓力，直接打擊半導體板塊信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,2330</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:51]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 輝達可能延後提交季度財報　開盤重挫逾7%</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達財報延遲與11月就業數據爆冷交織，科技股重挫拖累大盤，道瓊開盤變動不大但那斯達克走弱。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,道瓊,標普500</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 非農就業爆冷減少與輝達傳延交季報雙重利空夾擊，美股科技股與費半重挫，美債殖利率滑落。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,SOX,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒 - 鉅亨網</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農爆冷減少及輝達傳延交季報，引發費半指數大跌5.9%與AI股沉重賣壓，台股供應鏈與台積電ADR面臨修正。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,SOXX</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 美股四大指數早盤1紅3黑「費半崩5.9%」！輝達重挫逾7%、META逆勢上漲 台積電ADR跌4% - FTNN新聞</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 費半指數崩跌5.9%，輝達重挫逾7%，台積電ADR跌4%，資金從AI硬體流出轉向META等個別防禦或防守型標的。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,META,TSM,SOXX</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> TWA00 加權指數- 直擊黃仁勳聽證會：遭控為股市出賣國家！彷彿成華府最孤單的人- 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 黃仁勳聽證會遭受政治指責，引發台股投資人對AI晶片鏈與加權指數的恐慌情緒蔓延。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:46]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - The Edge Malaysia</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 那斯達克與標普500因輝達財報延期報告開低，拖累整體科技權值股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,標普500</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:46]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing By Reuters - Investing.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 那斯達克指數與S&amp;P 500因輝達財報遞延傳聞開低，拖累整體科技股情緒與晶片股估值。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:44]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> BofA’s Hartnett holds risk-off stance until Fed done, AI credit risks ease</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美銀分析師Hartnett維持風險趨避（risk-off）立場，直到聯準會政策底定與AI信用風險緩解。</p>
+</li>
+<li>
+<p><strong>[12-04 22:43]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> 美國11月非農意外減少6,000人 前兩月下修7.8萬人，製造業仍增1.3萬人 - 優分析 UAnalyze</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業意外減少6,000人且前兩月大幅下修7.8萬人，顯示勞動市場急速降溫，強化降息預期，對債市有利、美元承壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:42]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> Fed seen sticking to rate hike next week</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Fed持續預期升息，結合美國11月非農就業意外減少，加劇市場對滯脹與政策路徑的擔憂，利空美股與債市。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> Soft November jobs report complicates Fed math - KELO-AM</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業報告軟弱，使聯準會政策決策複雜化，增添總體經濟的不確定性，股匯市波動加劇。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 黃仁勳風波持續延燒！輝達傳延交季報 股價重挫逾7%</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達傳出延後向SEC提交10-Q財報，引發市場對其合規與晶片轉運問題的疑慮，盤中重挫逾7%。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - marketscreener.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達傳出延後申報財報導致那斯達克與標普五00開低，科技股賣壓擴散至整體大盤。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:33]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 美11月非農就業意外減少6000人 分析師仍預期Fed升息1碼 - 自由財經</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業意外減少6000人，但分析師仍預期Fed升息1碼，數據與政策預期拉鋸，不利風險資產。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> Gold Weekly Forecast: Fed policy decision, US CPI to dictate direction into year-end - FXStreet</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Fed政策決議與美國CPI將左右年底前金價走向，貴金屬市場呈現觀望，波動率預期放大。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>黃金</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - TradingView</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達（Nvidia）因財報延遲提交傳聞下跌，拖累那斯達克指數與標普500開低，半導體與科技股承壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,納斯達克</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][positive]</strong> TREASURIES-US Treasury yields fall after payrolls show unexpected decline - marketscreener.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 非農就業人數意外減少，推升聯準會降息預期，帶動美國公債殖利率下滑，債市獲得買盤支撐。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][neutral]</strong> Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 歐洲針對俄羅斯燃料供應及影子艦隊進行嚇阻會議，地緣政治風險對油價形成潛在支撐。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>原油</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:30]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> The stunning job loss suggests the labor market is cracking, but it could be a 'goldilocks pace' - Fortune</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 驚人的就業流失暗示勞動市場裂開，雖可能為金髮女孩經濟（適度降溫），但對股債市場短線衝擊顯著。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:22]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業(NFP)意外減少6,000人，勞動市場急速降溫，大幅增加聯準會降息預期，利好債市與股市評價。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債2年期,美債10年期</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:22]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> US unexpectedly sheds 6,000 jobs in November</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月非農就業意外減少6,000人，遠低於預期，強化Fed寬鬆貨幣政策預期，壓抑美元走勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債10年期</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:20]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> November Jobs Report Live Updates: U.S. Hiring Stalled as Labor Market Lost Steam - The New York Times</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 11月就業報告顯示美國招聘停滯、勞動市場失去動能，非農就業減少6,000人，強化聯準會寬鬆空間。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債10年期</code></p>
+</li>
+<li>
+<p><strong>[12-04 22:16]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq set for lower open as Nvidia falls on report of delayed quarterly filing - marketscreener.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達因財報申報延遲報導而下跌，拖累那斯達克期貨開盤走低，牽動AI供應鏈與台股半導體情緒。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>NVDA,QQQ,2330</code></li>
+</ul>
+<hr />
+<h2 id="_4">分類彙整</h2>
+<h3 id="35">股市（35）</h3>
+<ul>
+<li><strong>[12-04 23:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Teradyne sheds 8% amid broad technology and semiconductor declines</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Teradyne大跌8%，反映整體科技與半導體股面臨賣壓，連動台股半導體與設備供應鏈修正。</p>
+</li>
+<li>
+<p><strong>[12-04 23:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> OpenAI Revenue Concerns Trigger AI Stock Selloff - cwibc.co.id</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: OpenAI營收疑慮引發AI股拋售，拖累那斯達克指數與相關AI硬體供應鏈。</p>
+</li>
+<li>
+<p><strong>[12-04 23:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nasdaq slides as Nvidia, OpenAI fuel fresh AI jitters</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達與OpenAI疑慮再起，引發美股科技股與那斯達克指數下滑。</p>
+</li>
+<li>
+<p><strong>[12-04 23:33]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[positive]</strong> Apple Hospitality REIT Inc stock hits 52-week high at 20.26 USD</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Apple Hospitality REIT股價創52週新高，反映不動產投資信託在特定資金青睞下表現強韌。</p>
+</li>
+<li>
+<p><strong>[12-04 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Stock Market Today: S&amp;P 500, Nasdaq Fall as Nvidia, AMD &amp; Oracle Lead AI Selloff - Coinpaper</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達、AMD與甲骨文領跌AI類股，引發美股標普500與那斯達克指數走跌，壓抑科技股氣氛。</p>
+</li>
+<li>
+<p><strong>[12-04 23:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Trump says told Republicans to do what they want to do on Nvidia’s Huang</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普對共和黨處理輝達黃仁勳態度放手，政策干擾不確定性降低，對半導體股屬中性偏多。</p>
+</li>
+<li>
+<p><strong>[12-04 23:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Edwards Lifesciences stock hits 52-week high at 108.02 USD</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 愛德華生命科學（Edwards Lifesciences）股價創52週新高，反映醫療器材產業基本面強勁。</p>
+</li>
+<li>
+<p><strong>[12-04 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Freedom Holding tumbles 25% amid SEC fraud charges against company and CEO</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Freedom Holding遭美國證券交易委員會（SEC）詐欺指控，股價大跌25%，引發個股合規風險擔憂。</p>
+</li>
+<li>
+<p><strong>[12-04 23:14]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 輝達傳延交季報！美股費半重挫逾6％</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達面臨聽證會監管與財報傳言夾擊，加上OpenAI營收雜音，致費半重挫逾6%，連帶衝擊台股半導體供應鏈。</p>
+</li>
+<li>
+<p><strong>[12-04 23:13]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Stock Market Today: Nasdaq Slides 2.48%, S&amp;P 500 Drops 1.25% as Chip Stocks Sink on OpenAI Worries - Around Prague</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 受OpenAI相關疑慮衝擊，晶片股與科技股重挫，那斯達克大跌2.48%、標普500跌1.25%。</p>
+</li>
+<li>
+<p><strong>[12-04 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> AI與科技股占比低　倫敦FTSE 100首破1萬1千點</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 倫敦FTSE 100因科技股佔比低避開修正，盤中首破11000點新高，資金流向傳統價值股。</p>
+</li>
+<li>
+<p><strong>[12-04 23:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- 不是一定要挺誰而是先保護自己跟家人- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 散戶投資情緒討論，反映市場對美股大跌與台股波動的恐慌與風險意識。</p>
+</li>
+<li>
+<p><strong>[12-04 23:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- 大家看看，看趴數跌幅，美股大逃殺，在看看台指期，偷拉的有多誇... - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台指期與美股跌幅出現背離討論，顯示內資或特定買盤在美股大跌時具備抗跌或拉抬意願。</p>
+</li>
+<li>
+<p><strong>[12-04 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - 93.3 The Drive</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達（Nvidia）因財報延遲提交報導下跌，拖累那斯達克指數與標普500開低。</p>
+</li>
+<li>
+<p><strong>[12-04 22:59]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 黃仁勳風暴再發酵！美股開盤輝達重挫7.86%　費半崩逾6%</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達執行長參議院聽證會與傳出延後繳交10-Q財報，引發美股半導體重挫，費半跌逾6%，台積電ADR跌近4%。</p>
+</li>
+<li>
+<p><strong>[12-04 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達可能錯過10-Q申報期限，增加SEC會計審查疑慮，加劇市場對其公司治理與合規的擔憂。</p>
+</li>
+<li>
+<p><strong>[12-04 22:57]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- 做短線波段繳了無數次學費，安叔把這幾年的體悟濃縮成這3句話- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 投資人短線波段操作心得分享，對總體資本市場無實質驅動效果。</p>
+</li>
+<li>
+<p><strong>[12-04 22:51]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 輝達可能延後提交季度財報　開盤重挫逾7%</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達財報延遲與11月就業數據爆冷交織，科技股重挫拖累大盤，道瓊開盤變動不大但那斯達克走弱。</p>
+</li>
+<li>
+<p><strong>[12-04 22:50]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return.</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 市場資金由高成長科技股（如輝達）轉向防禦型價值股（如寶僑），顯示資金風險偏好降溫。</p>
+</li>
+<li>
+<p><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒 - 鉅亨網</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月非農爆冷減少及輝達傳延交季報，引發費半指數大跌5.9%與AI股沉重賣壓，台股供應鏈與台積電ADR面臨修正。</p>
+</li>
+<li>
+<p><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 美股四大指數早盤1紅3黑「費半崩5.9%」！輝達重挫逾7%、META逆勢上漲 台積電ADR跌4% - FTNN新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 費半指數崩跌5.9%，輝達重挫逾7%，台積電ADR跌4%，資金從AI硬體流出轉向META等個別防禦或防守型標的。</p>
+</li>
+<li>
+<p><strong>[12-04 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> TWA00 加權指數- 直擊黃仁勳聽證會：遭控為股市出賣國家！彷彿成華府最孤單的人- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 黃仁勳聽證會遭受政治指責，引發台股投資人對AI晶片鏈與加權指數的恐慌情緒蔓延。</p>
+</li>
+<li>
+<p><strong>[12-04 22:47]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 市場出現足夠的買進訊號可押注美股反彈，但仍存有潛在風險隱憂，對大盤影響中性。</p>
+</li>
+<li>
+<p><strong>[12-04 22:46]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - The Edge Malaysia</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 那斯達克與標普500因輝達財報延期報告開低，拖累整體科技權值股表現。</p>
+</li>
+<li>
+<p><strong>[12-04 22:46]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing By Reuters - Investing.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 那斯達克指數與S&amp;P 500因輝達財報遞延傳聞開低，拖累整體科技股情緒與晶片股估值。</p>
+</li>
+<li>
+<p><strong>[12-04 22:46]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 串流轉虧為盈助攻 迪士尼股價表現傳自2018年首度超越三大美股指數</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 迪士尼因串流轉虧為盈與現金流增長，股價表現強勁超越三大美股指數，顯示個股基本面轉佳具吸引力。</p>
+</li>
+<li>
+<p><strong>[12-04 22:45]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 獲利年增104％！凱基金前三季EPS 2.26元釋喜訊仍遭倒三大法人狠砍「這檔面板」2.1萬張淪賣超王 - Yahoo股市</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 凱基金前三季EPS表現亮眼但遭三大法人提款特定面板股，對台股金融與面板族群資金流向形成對比。</p>
+</li>
+<li>
+<p><strong>[12-04 22:43]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- 奇怪奇怪真奇怪，下週三準備變盤？ - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 市場討論台股下週三變盤契機，反映投資人面對國際變數時的觀望與籌碼調節心態。</p>
+</li>
+<li>
+<p><strong>[12-04 22:42]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 資產管理機構發布展望 籲投資人防範AI過度集中風險</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 資產管理機構Invesco提醒防範AI過度集中風險，建議投資人調整資產配置以應對總經與利率波動。</p>
+</li>
+<li>
+<p><strong>[12-04 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 黃仁勳風波持續延燒！輝達傳延交季報 股價重挫逾7%</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達傳出延後向SEC提交10-Q財報，引發市場對其合規與晶片轉運問題的疑慮，盤中重挫逾7%。</p>
+</li>
+<li>
+<p><strong>[12-04 22:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - marketscreener.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達傳出延後申報財報導致那斯達克與標普五00開低，科技股賣壓擴散至整體大盤。</p>
+</li>
+<li>
+<p><strong>[12-04 22:34]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- 夜盤好猛啊- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股夜盤出現劇烈波動討論，反映美股盤勢對台指期夜盤及隔日台股開盤的直接連動影響。</p>
+</li>
+<li>
+<p><strong>[12-04 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - TradingView</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達（Nvidia）因財報延遲提交傳聞下跌，拖累那斯達克指數與標普500開低，半導體與科技股承壓。</p>
+</li>
+<li>
+<p><strong>[12-04 22:29]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> A new memory stock could soon be headed to the U.S. market</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 日本鎧俠（Kioxia）計畫赴美上市，記憶體族群熱度再起，可能吸引資金關注美台相關記憶體供應鏈。</p>
+</li>
+<li>
+<p><strong>[12-04 22:16]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nasdaq set for lower open as Nvidia falls on report of delayed quarterly filing - marketscreener.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達因財報申報延遲報導而下跌，拖累那斯達克期貨開盤走低，牽動AI供應鏈與台股半導體情緒。</li>
+</ul>
+<h3 id="2">債市（2）</h3>
+<ul>
+<li><strong>[12-04 23:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> The 10-Year Treasury Now Yields 5.08%, Raising the Bar for Dividend Stocks - 24/7 Wall St.</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國10年期公債殖利率升至5.08%，顯著提高高股息股票的殖利率競爭門檻，資金分流至債市。</p>
+</li>
+<li>
+<p><strong>[12-04 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> TREASURIES-US Treasury yields fall after payrolls show unexpected decline - marketscreener.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 非農就業人數意外減少，推升聯準會降息預期，帶動美國公債殖利率下滑，債市獲得買盤支撐。</li>
+</ul>
+<h3 id="5">商品(油金)（5）</h3>
+<ul>
+<li><strong>[12-04 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost - Crude Oil Prices Today | OilPrice.com</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 英國研擬調整風力發電交易以削減電網平衡成本，對整體能源與大宗商品市場影響有限。</p>
+</li>
+<li>
+<p><strong>[12-04 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 比特幣因AI威脅加密安全的疑慮重挫跌向50,000美元，資金轉往量子安全資產。</p>
+</li>
+<li>
+<p><strong>[12-04 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Iran Claims Three More Tankers Hit Mines in Hormuz - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 荷姆茲海峽油輪觸雷事件加劇中東地緣政治緊張，推升原油供應風險溢價。</p>
+</li>
+<li>
+<p><strong>[12-04 22:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Gold Weekly Forecast: Fed policy decision, US CPI to dictate direction into year-end - FXStreet</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Fed政策決議與美國CPI將左右年底前金價走向，貴金屬市場呈現觀望，波動率預期放大。</p>
+</li>
+<li>
+<p><strong>[12-04 22:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - 24/7 Wall St.</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 分析WTI原油價格驅動因素，對整體商品與能源股帶來中性震盪影響。</li>
+</ul>
+<h3 id="5_1">地緣政治（5）</h3>
+<ul>
+<li><strong>[12-04 23:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Silicon Valley’s spying problem goes beyond Nvidia.</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 矽谷資安與間諜問題延燒，超出輝達範圍，影響科技股合規與監管疑慮。</p>
+</li>
+<li>
+<p><strong>[12-04 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> NATO Divided Over Shooting Down Russian Missiles Over Ukraine - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 北約對是否擊落烏克蘭上空俄羅斯飛彈意見分歧，地緣政治風險維持高檔。</p>
+</li>
+<li>
+<p><strong>[12-04 22:54]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 共和黨參議員嗆黃仁勳與中國走太近：「現在根本就是戰爭」</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國參議員重砲抨擊輝達中國業務與國安風險，加劇美中科技戰與地緣政治壓力，直接打擊半導體板塊信心。</p>
+</li>
+<li>
+<p><strong>[12-04 22:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 川普力挺黃仁勳！稱聽證會沒看到犯罪行為</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國總統川普公開力挺輝達黃仁勳，認為聽證會未見犯罪行為，有助於降低政治打壓的系統性恐慌。</p>
+</li>
+<li>
+<p><strong>[12-04 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 歐洲針對俄羅斯燃料供應及影子艦隊進行嚇阻會議，地緣政治風險對油價形成潛在支撐。</li>
+</ul>
+<h3 id="21">總體經濟（21）</h3>
+<ul>
+<li><strong>[12-04 23:34]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Chile’s Soaring Labor Costs Deepen Monetary Policy Dilemma - Bloomberg.com</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 智利勞動成本飆升加深貨幣政策困境，對全球宏觀影響有限，主要影響拉美市場。</p>
+</li>
+<li>
+<p><strong>[12-04 23:33]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> Stocks slip, bonds rise amid soft U.S. jobs data, revived AI anxieties</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國勞動部NFP非農就業與失業率數據前夕，疊加軟性就業數據預期與AI焦慮，股市下滑、債市上揚。</p>
+</li>
+<li>
+<p><strong>[12-04 23:23]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[positive]</strong> Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 11月非農就業減少6,000人遠低於預期，失業率持平於4%或4.1%，勞動市場急煞車，強化降息預期。</p>
+</li>
+<li>
+<p><strong>[12-04 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next? - Barron's</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 市場預期12月聯準會利率決策，搭配最新就業數據，貨幣政策動向成為股債市最大變數。</p>
+</li>
+<li>
+<p><strong>[12-04 23:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[positive]</strong> US job growth stalls in November as payrolls decline by 6,000; unemployment rate holds at 4% - Big News Network.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 11月非農就業大減6,000人、失業率4%，呼應勞動市場降溫，強化聯準會寬鬆政策空間。</p>
+</li>
+<li>
+<p><strong>[12-04 23:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Declining Payrolls and Falling Unemployment? Get Used to It.</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 人口結構變化長期影響勞動力供給，對短期金融市場影響有限。</p>
+</li>
+<li>
+<p><strong>[12-04 23:11]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> U.S. job count flat in November as unemployment rate ticks down to 4.0 percent - Kiowa County Press</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月就業人數持平、失業率降至4.0%，勞動市場降溫但具韌性，牽動聯準會降息預期與美元走勢。</p>
+</li>
+<li>
+<p><strong>[12-04 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 愛德華瓊斯：通膨有望緩解！油價下跌、居住成本止穩，牛市第5年仍可延續？ - CMoney投資網誌</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 通膨預期緩解與油價下跌有利於維持股市多頭氣氛，支撐美股牛市延續。</p>
+</li>
+<li>
+<p><strong>[12-04 23:01]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 美國11月非農意外減少6,000人前兩月下修7.8萬人，製造業仍增1.3萬人 - 鉅亨網</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月非農就業意外減少6,000人且前兩月大幅下修，引發市場對經濟放緩的擔憂。</p>
+</li>
+<li>
+<p><strong>[12-04 23:01]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> US job growth stalls, complicating Fed’s inflation fight - WISH-TV</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 非農就業成長停滯使聯準會（Fed）在對抗通膨與支撐就業間陷入決策兩難。</p>
+</li>
+<li>
+<p><strong>[12-04 22:56]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[positive]</strong> U.S. Employers Shed 6,000 Jobs in November as Unemployment Rate Edges Down to 4.0 Percent - Hunt Scanlon Media</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月非農就業減少6,000人，失業率降至4.0%，就業數據爆冷有效緩解市場對聯準會進一步升息的疑慮。</p>
+</li>
+<li>
+<p><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 非農就業爆冷減少與輝達傳延交季報雙重利空夾擊，美股科技股與費半重挫，美債殖利率滑落。</p>
+</li>
+<li>
+<p><strong>[12-04 22:44]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> BofA’s Hartnett holds risk-off stance until Fed done, AI credit risks ease</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美銀分析師Hartnett維持風險趨避（risk-off）立場，直到聯準會政策底定與AI信用風險緩解。</p>
+</li>
+<li>
+<p><strong>[12-04 22:43]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> 美國11月非農意外減少6,000人 前兩月下修7.8萬人，製造業仍增1.3萬人 - 優分析 UAnalyze</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月非農就業意外減少6,000人且前兩月大幅下修7.8萬人，顯示勞動市場急速降溫，強化降息預期，對債市有利、美元承壓。</p>
+</li>
+<li>
+<p><strong>[12-04 22:42]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Fed seen sticking to rate hike next week</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Fed持續預期升息，結合美國11月非農就業意外減少，加劇市場對滯脹與政策路徑的擔憂，利空美股與債市。</p>
+</li>
+<li>
+<p><strong>[12-04 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Soft November jobs report complicates Fed math - KELO-AM</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月非農就業報告軟弱，使聯準會政策決策複雜化，增添總體經濟的不確定性，股匯市波動加劇。</p>
+</li>
+<li>
+<p><strong>[12-04 22:33]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 美11月非農就業意外減少6000人 分析師仍預期Fed升息1碼 - 自由財經</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月非農就業意外減少6000人，但分析師仍預期Fed升息1碼，數據與政策預期拉鋸，不利風險資產。</p>
+</li>
+<li>
+<p><strong>[12-04 22:30]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> The stunning job loss suggests the labor market is cracking, but it could be a 'goldilocks pace' - Fortune</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 驚人的就業流失暗示勞動市場裂開，雖可能為金髮女孩經濟（適度降溫），但對股債市場短線衝擊顯著。</p>
+</li>
+<li>
+<p><strong>[12-04 22:22]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[positive]</strong> Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月非農就業(NFP)意外減少6,000人，勞動市場急速降溫，大幅增加聯準會降息預期，利好債市與股市評價。</p>
+</li>
+<li>
+<p><strong>[12-04 22:22]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[positive]</strong> US unexpectedly sheds 6,000 jobs in November</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月非農就業意外減少6,000人，遠低於預期，強化Fed寬鬆貨幣政策預期，壓抑美元走勢。</p>
+</li>
+<li>
+<p><strong>[12-04 22:20]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[positive]</strong> November Jobs Report Live Updates: U.S. Hiring Stalled as Labor Market Lost Steam - The New York Times</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 11月就業報告顯示美國招聘停滯、勞動市場失去動能，非農就業減少6,000人，強化聯準會寬鬆空間。</li>
+</ul>
+<h3 id="12">其他（12）</h3>
+<ul>
+<li><strong>[12-04 23:31]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> How much ££ on a Secret Santa present?</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 消費話題與市場總體經濟或金融資產價格無直接關聯。</p>
+</li>
+<li>
+<p><strong>[12-04 22:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> US Treasury yields fall after payrolls show unexpected decline - TradingView</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-04 22:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> BREAKING: US Non-Farm Payrolls and Unemployment Data Released: Here’s Bitcoin’s Initial Reaction - Cryptonews.net</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-04 22:27]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> US jobs market throws Fed a curveball as payrolls unexpectedly shrink - CNBC TV18</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-04 22:26]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Surprise 6,000 fall in US jobs in November ahead of Fed rate decision - Yahoo! Finance Canada</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-04 22:26]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 美國就業人數11月意外萎縮 投資人更篤定聯準會本月僅升息1碼 | 太報 - LINE TODAY</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-04 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss -- 2nd Update - marketscreener.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-04 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Labor Surprise as Jobs Market Sheds 6K Jobs, Unemployment Rate Drops | National News | U.S. News - U.S. News &amp; World Report</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-04 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> US November Nonfarm Payrolls Unexpectedly Contract; Unemployment Rate Falls to 4%, Clouding Federal Reserve's Rate Path - BigGo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-04 22:22]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Surprise 6,000 fall in US jobs in November ahead of Fed rate decision</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-04 22:22]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Why the Disappointing Jobs Report Could Set the Fed Up for 2 More Rate Hikes - Barron's</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-04 22:21]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 「讓他回去工作！」川普盼黃仁勳聽證落幕 稱未見犯罪情事</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 無</li>
+</ul>
+<hr />
+<h2 id="_5">全部事件</h2>
+<ul>
+<li><strong>[12-04 23:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Teradyne sheds 8% amid broad technology and semiconductor declines <code>seekingalpha</code></li>
+<li><strong>[12-04 23:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Silicon Valley’s spying problem goes beyond Nvidia. <code>nytbusiness</code></li>
+<li><strong>[12-04 23:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> OpenAI Revenue Concerns Trigger AI Stock Selloff - cwibc.co.id <code>google-news:stock market selloff</code></li>
+<li><strong>[12-04 23:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq slides as Nvidia, OpenAI fuel fresh AI jitters <code>investing-com</code></li>
+<li><strong>[12-04 23:34]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Chile’s Soaring Labor Costs Deepen Monetary Policy Dilemma - Bloomberg.com <code>google-news:central bank policy</code></li>
+<li><strong>[12-04 23:33]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Apple Hospitality REIT Inc stock hits 52-week high at 20.26 USD <code>investing-com</code></li>
+<li><strong>[12-04 23:33]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Stocks slip, bonds rise amid soft U.S. jobs data, revived AI anxieties <code>investing-com</code></li>
+<li><strong>[12-04 23:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> The 10-Year Treasury Now Yields 5.08%, Raising the Bar for Dividend Stocks - 24/7 Wall St. <code>google-news:Treasury yields</code></li>
+<li><strong>[12-04 23:31]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> How much ££ on a Secret Santa present? <code>bbcbusiness</code></li>
+<li><strong>[12-04 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: S&amp;P 500, Nasdaq Fall as Nvidia, AMD &amp; Oracle Lead AI Selloff - Coinpaper <code>google-news:stock market selloff</code></li>
+<li><strong>[12-04 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-04 23:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Trump says told Republicans to do what they want to do on Nvidia’s Huang <code>investing-com</code></li>
+<li><strong>[12-04 23:23]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed <code>cnbc</code></li>
+<li><strong>[12-04 23:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Edwards Lifesciences stock hits 52-week high at 108.02 USD <code>investing-com</code></li>
+<li><strong>[12-04 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets <code>investing-com</code></li>
+<li><strong>[12-04 23:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> US job growth stalls in November as payrolls decline by 6,000; unemployment rate holds at 4% - Big News Network.com <code>google-news:US unemployment rate</code></li>
+<li><strong>[12-04 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next? - Barron's <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-04 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Freedom Holding tumbles 25% amid SEC fraud charges against company and CEO <code>seekingalpha</code></li>
+<li><strong>[12-04 23:14]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 輝達傳延交季報！美股費半重挫逾6％ <code>yahoo-tw-finance</code></li>
+<li><strong>[12-04 23:13]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: Nasdaq Slides 2.48%, S&amp;P 500 Drops 1.25% as Chip Stocks Sink on OpenAI Worries - Around Prague <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-04 23:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Declining Payrolls and Falling Unemployment? Get Used to It. <code>nytbusiness</code></li>
+<li><strong>[12-04 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Iran Claims Three More Tankers Hit Mines in Hormuz - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-04 23:11]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> U.S. job count flat in November as unemployment rate ticks down to 4.0 percent - Kiowa County Press <code>google-news:US unemployment rate</code></li>
+<li><strong>[12-04 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> AI與科技股占比低　倫敦FTSE 100首破1萬1千點 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-04 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 愛德華瓊斯：通膨有望緩解！油價下跌、居住成本止穩，牛市第5年仍可延續？ - CMoney投資網誌 <code>google-news:油價</code></li>
+<li><strong>[12-04 23:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 不是一定要挺誰而是先保護自己跟家人- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-04 23:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 大家看看，看趴數跌幅，美股大逃殺，在看看台指期，偷拉的有多誇... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-04 23:01]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 美國11月非農意外減少6,000人前兩月下修7.8萬人，製造業仍增1.3萬人 - 鉅亨網 <code>google-news:非農就業 就業報告</code></li>
+<li><strong>[12-04 23:01]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> US job growth stalls, complicating Fed’s inflation fight - WISH-TV <code>google-news:US unemployment rate</code></li>
+<li><strong>[12-04 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> NATO Divided Over Shooting Down Russian Missiles Over Ukraine - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-04 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - 93.3 The Drive <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-04 22:59]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 黃仁勳風暴再發酵！美股開盤輝達重挫7.86%　費半崩逾6% <code>yahoo-tw-finance</code></li>
+<li><strong>[12-04 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline <code>marketwatch</code></li>
+<li><strong>[12-04 22:57]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 做短線波段繳了無數次學費，安叔把這幾年的體悟濃縮成這3句話- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-04 22:56]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> U.S. Employers Shed 6,000 Jobs in November as Unemployment Rate Edges Down to 4.0 Percent - Hunt Scanlon Media <code>google-news:US unemployment rate</code></li>
+<li><strong>[12-04 22:54]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 共和黨參議員嗆黃仁勳與中國走太近：「現在根本就是戰爭」 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-04 22:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 川普力挺黃仁勳！稱聽證會沒看到犯罪行為 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-04 22:51]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 輝達可能延後提交季度財報　開盤重挫逾7% <code>yahoo-tw-finance</code></li>
+<li><strong>[12-04 22:50]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Should You Buy Nvidia Shares? Other Stocks Offer a More Stable Return. <code>nytbusiness</code></li>
+<li><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 〈美股早盤〉非農爆冷也難止跌！輝達傳延交季報 AI股賣壓延燒 - 鉅亨網 <code>google-news:台股 大跌</code></li>
+<li><strong>[12-04 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 美股四大指數早盤1紅3黑「費半崩5.9%」！輝達重挫逾7%、META逆勢上漲 台積電ADR跌4% - FTNN新聞 <code>google-news:台股 大跌</code></li>
+<li><strong>[12-04 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數- 直擊黃仁勳聽證會：遭控為股市出賣國家！彷彿成華府最孤單的人- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-04 22:47]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem <code>marketwatch</code></li>
+<li><strong>[12-04 22:46]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - The Edge Malaysia <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-04 22:46]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing By Reuters - Investing.com <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-04 22:46]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 串流轉虧為盈助攻 迪士尼股價表現傳自2018年首度超越三大美股指數 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-04 22:45]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 獲利年增104％！凱基金前三季EPS 2.26元釋喜訊仍遭倒三大法人狠砍「這檔面板」2.1萬張淪賣超王 - Yahoo股市 <code>google-news:加權指數</code></li>
+<li><strong>[12-04 22:44]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> BofA’s Hartnett holds risk-off stance until Fed done, AI credit risks ease <code>seekingalpha</code></li>
+<li><strong>[12-04 22:43]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 美國11月非農意外減少6,000人 前兩月下修7.8萬人，製造業仍增1.3萬人 - 優分析 UAnalyze <code>google-news:非農就業 就業報告</code></li>
+<li><strong>[12-04 22:43]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 奇怪奇怪真奇怪，下週三準備變盤？ - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-04 22:42]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 資產管理機構發布展望 籲投資人防範AI過度集中風險 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-04 22:42]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Fed seen sticking to rate hike next week <code>investing-com</code></li>
+<li><strong>[12-04 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Soft November jobs report complicates Fed math - KELO-AM <code>google-news:nonfarm payrolls jobs report</code></li>
+<li><strong>[12-04 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 黃仁勳風波持續延燒！輝達傳延交季報 股價重挫逾7% <code>yahoo-tw-finance</code></li>
+<li><strong>[12-04 22:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - marketscreener.com <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-04 22:34]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 夜盤好猛啊- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-04 22:33]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 美11月非農就業意外減少6000人 分析師仍預期Fed升息1碼 - 自由財經 <code>google-news:非農就業 就業報告</code></li>
+<li><strong>[12-04 22:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Gold Weekly Forecast: Fed policy decision, US CPI to dictate direction into year-end - FXStreet <code>google-news:inflation CPI</code></li>
+<li><strong>[12-04 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq, S&amp;P 500 open lower as Nvidia falls on report of delayed quarterly filing - TradingView <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-04 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TREASURIES-US Treasury yields fall after payrolls show unexpected decline - marketscreener.com <code>google-news:Treasury yields</code></li>
+<li><strong>[12-04 22:30]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> The stunning job loss suggests the labor market is cracking, but it could be a 'goldilocks pace' - Fortune <code>google-news:US unemployment rate</code></li>
+<li><strong>[12-04 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-04 22:29]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> A new memory stock could soon be headed to the U.S. market <code>marketwatch</code></li>
+<li><strong>[12-04 22:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> US Treasury yields fall after payrolls show unexpected decline - TradingView <code>google-news:Treasury yields</code></li>
+<li><strong>[12-04 22:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> BREAKING: US Non-Farm Payrolls and Unemployment Data Released: Here’s Bitcoin’s Initial Reaction - Cryptonews.net <code>google-news:US unemployment rate</code></li>
+<li><strong>[12-04 22:27]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> US jobs market throws Fed a curveball as payrolls unexpectedly shrink - CNBC TV18 <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-04 22:26]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Surprise 6,000 fall in US jobs in November ahead of Fed rate decision - Yahoo! Finance Canada <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-04 22:26]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 美國就業人數11月意外萎縮 投資人更篤定聯準會本月僅升息1碼 | 太報 - LINE TODAY <code>google-news:非農就業 就業報告</code></li>
+<li><strong>[12-04 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss -- 2nd Update - marketscreener.com <code>google-news:Treasury yields</code></li>
+<li><strong>[12-04 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Labor Surprise as Jobs Market Sheds 6K Jobs, Unemployment Rate Drops | National News | U.S. News - U.S. News &amp; World Report <code>google-news:US unemployment rate</code></li>
+<li><strong>[12-04 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> US November Nonfarm Payrolls Unexpectedly Contract; Unemployment Rate Falls to 4%, Clouding Federal Reserve's Rate Path - BigGo Finance <code>google-news:nonfarm payrolls jobs report</code></li>
+<li><strong>[12-04 22:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next - 24/7 Wall St. <code>google-news:oil price crude</code></li>
+<li><strong>[12-04 22:22]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed <code>cnbc</code></li>
+<li><strong>[12-04 22:22]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Surprise 6,000 fall in US jobs in November ahead of Fed rate decision <code>bbcbusiness</code></li>
+<li><strong>[12-04 22:22]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> US unexpectedly sheds 6,000 jobs in November <code>bbcbusiness</code></li>
+<li><strong>[12-04 22:22]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Why the Disappointing Jobs Report Could Set the Fed Up for 2 More Rate Hikes - Barron's <code>google-news:US unemployment rate</code></li>
+<li><strong>[12-04 22:21]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 「讓他回去工作！」川普盼黃仁勳聽證落幕 稱未見犯罪情事 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-04 22:20]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> November Jobs Report Live Updates: U.S. Hiring Stalled as Labor Market Lost Steam - The New York Times <code>google-news:US unemployment rate</code></li>
+<li><strong>[12-04 22:16]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq set for lower open as Nvidia falls on report of delayed quarterly filing - marketscreener.com <code>google-news:S&amp;P 500 Nasdaq</code></li>
+</ul>
+    </article>
+  
+</div>
+<footer>由金融情報系統自動發佈 · 僅供參考，不構成投資建議</footer>
+<script>
+const WEEK = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function nowParts(tz){
+  const p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', month: 'short',
+    day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  }).formatToParts(new Date()).forEach(x => p[x.type] = x.value);
+  return p;
+}
+function marketOpen(tz, open, close){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  return wd>=1 && wd<=5 && m>=open && m<close;
+}
+// Taiwan index-futures night session 15:00 -> next-day 05:00 (crosses midnight):
+// 15:00-24:00 Mon-Fri, plus 00:00-05:00 Tue-Sat (Sat 00:00-05:00 is Fri night session).
+function nightOpen(tz){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  if (m >= 5*60 && m < 15*60) return false;   // 05:00-15:00 recess
+  if (m >= 15*60) return wd >= 1 && wd <= 5;   // 15:00-24:00 Mon-Fri
+  return wd >= 2 && wd <= 6;                   // 00:00-05:00 Tue-Sat
+}
+function pad(n){ return String(n).padStart(2,'0'); }
+function setMkt(id, open, label){
+  const el = document.getElementById(id);
+  el.className = 'mkt ' + (open ? 'open' : 'closed');
+  el.textContent = (label ? label + ' ' : '') + (open ? '開盤中' : '未開盤');
+}
+function tick(){
+  const tw = nowParts('Asia/Taipei');
+  const ny = nowParts('America/New_York');
+  document.getElementById('clk-tw').textContent = pad(tw.hour)+':'+pad(tw.minute)+':'+pad(tw.second);
+  document.getElementById('clk-ny').textContent = pad(ny.hour)+':'+pad(ny.minute)+':'+pad(ny.second);
+  // Taiwan: TWSE weighted index 09:00-13:30; TX futures day 08:45-13:45; TX night 15:00-05:00
+  setMkt('tw-idx',  marketOpen('Asia/Taipei', 9*60, 13*60+30), '加權');
+  setMkt('tx-day',  marketOpen('Asia/Taipei', 8*60+45, 13*60+45), '期日盤');
+  setMkt('tx-night', nightOpen('Asia/Taipei'), '期夜盤');
+  // US: regular session 09:30-16:00 ET; after-hours 16:00-20:00 ET
+  setMkt('ny-mkt',  marketOpen('America/New_York', 9*60+30, 16*60), '美股');
+  setMkt('ny-night', marketOpen('America/New_York', 16*60, 20*60), '美股夜');
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
