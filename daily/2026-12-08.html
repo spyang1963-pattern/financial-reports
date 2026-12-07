@@ -1,0 +1,1590 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日報告 2026-12-08</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; margin: 0;
+         background: #f5f6f8; color: #1c1e21; line-height: 1.7; }
+  header { background: #1b2a4a; color: #fff; padding: 14px 24px;
+           display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  header nav a { color: #cdd8ee; text-decoration: none; margin-left: 14px; font-size: 14px; }
+  header nav a:hover, header nav a.active { color: #fff; text-decoration: underline; }
+  #clock { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 13px; }
+  .clk { background: rgba(255,255,255,.08); border-radius: 6px; padding: 4px 10px; }
+  .clk-city { color: #9fb0cf; margin-right: 6px; }
+  .clk-time { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .mkt { margin-left: 8px; font-size: 12px; padding: 1px 7px; border-radius: 9px; }
+  .mkt.open { background: #2e7d32; color: #fff; }
+  .mkt.closed { background: #5a6474; color: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px; }
+  .card { background: #fff; border-radius: 8px; padding: 18px 22px; margin: 14px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .card h3 { margin: 0 0 6px; }
+  .card a { color: #1b2a4a; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  .muted { color: #666; font-size: 13px; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px;
+           color: #fff; margin-left: 6px; }
+  .b-daily { background: #2e7d32; }
+  .b-deep { background: #b45309; }
+  .day-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .day-nav a { font-size: 13px; padding: 3px 10px; background: #e8ecf3; border-radius: 12px;
+               color: #33415c; text-decoration: none; }
+  .day-nav a:hover { background: #d2dbea; }
+  article.card { line-height: 1.15; }
+  article.card p { margin: 3px 0; }
+  article.card ul, article.card ol { margin: 3px 0 6px; padding-left: 22px; }
+  article.card h1, article.card h2, article.card h3 { padding-bottom: 4px; }
+  article.card h1, article.card h2 { border-bottom: 2px solid #33415c; }
+  article.card h1 { font-size: 30px; margin-top: 8px; }
+  article.card h2 { font-size: 23px; margin-top: 12px; color: #1b2a4a;
+        border-left: 6px solid #1459c8; padding-left: 12px; }
+  article.card h3 { font-size: 19px; margin-top: 10px; color: #24365c;
+        background: #eef4fb; border-radius: 6px; padding: 4px 12px; }
+  article.card h4 { font-size: 17px; margin-top: 18px; color: #145c3a;
+        background: #e8f5ee; border-left: 4px solid #2e7d32;
+        padding: 5px 10px; border-radius: 4px; }
+  article.card h5 { font-size: 15px; margin-top: 14px; color: #4a5568;
+        font-weight: 600; }
+  article.card h4, article.card h5 { margin-bottom: 2px; }
+  article.card strong { font-weight: 700; }
+  article.card blockquote { border-left: 4px solid #9fb0cf; margin: 4px 0;
+        padding: 2px 12px; color: #4a5568; background: #f4f6fa; }
+  article.card hr { border: none; border-top: 1px dashed #c3ccdb; margin: 12px 0; }
+  article.card code { background: #eef0f4; padding: 1px 5px; border-radius: 4px;
+        font-size: 14px; font-family: Consolas, monospace; }
+  article.card pre { background: #1b2a4a; color: #e6ecf7; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  article.card pre code { background: transparent; color: inherit; padding: 0; }
+  article.card table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  article.card th, article.card td { border: 1px solid #d8dce3; padding: 6px 10px; }
+  article.card th { background: #eef1f6; }
+  article.card a { color: #1459c8; }
+  footer { text-align: center; color: #999; font-size: 12px; padding: 20px; }
+</style>
+</head>
+<body>
+  <header>
+  <h1>金融情報系統報告</h1>
+  <nav>
+    <a href="../index.html" class="">首頁</a>
+    <a href="../calendar.html" class="">行事曆</a>
+    <a href="../daily/2026-12-08.html" class="active">最新每日</a>
+    <a href="../deep/2026-12-07-am.html" class="">最新深度</a>
+  </nav>
+  <div id="clock">
+    <span class="clk"><span class="clk-city">台北</span><span class="clk-time" id="clk-tw">--:--:--</span><span class="mkt closed" id="tw-idx">…</span><span class="mkt closed" id="tx-day">…</span><span class="mkt closed" id="tx-night">…</span></span>
+    <span class="clk"><span class="clk-city">紐約</span><span class="clk-time" id="clk-ny">--:--:--</span><span class="mkt closed" id="ny-mkt">…</span><span class="mkt closed" id="ny-night">…</span></span>
+  </div>
+</header>
+<div class="wrap">
+  
+    <div class="day-nav">
+      <a href="../index.html">← 首頁</a>
+      
+        
+        <a href="../daily/2026-12-08.html">2026-12-08</a>
+        
+        <a href="../daily/2026-12-07.html">2026-12-07</a>
+        
+        <a href="../daily/2026-12-06.html">2026-12-06</a>
+        
+        <a href="../daily/2026-12-05.html">2026-12-05</a>
+        
+        <a href="../daily/2026-12-04.html">2026-12-04</a>
+        
+        <a href="../daily/2026-12-03.html">2026-12-03</a>
+        
+        <a href="../daily/2026-12-02.html">2026-12-02</a>
+        
+        <a href="../daily/2026-12-01.html">2026-12-01</a>
+        
+        <a href="../daily/2026-11-30.html">2026-11-30</a>
+        
+        <a href="../daily/2026-11-29.html">2026-11-29</a>
+        
+        <a href="../daily/2026-11-28.html">2026-11-28</a>
+        
+        <a href="../daily/2026-11-27.html">2026-11-27</a>
+        
+        <a href="../daily/2026-11-26.html">2026-11-26</a>
+        
+        <a href="../daily/2026-11-25.html">2026-11-25</a>
+        
+        <a href="../daily/2026-11-24.html">2026-11-24</a>
+        
+        <a href="../daily/2026-11-23.html">2026-11-23</a>
+        
+        <a href="../daily/2026-11-22.html">2026-11-22</a>
+        
+        <a href="../daily/2026-11-21.html">2026-11-21</a>
+        
+        <a href="../daily/2026-11-20.html">2026-11-20</a>
+        
+        <a href="../daily/2026-11-19.html">2026-11-19</a>
+        
+        <a href="../daily/2026-11-18.html">2026-11-18</a>
+        
+        <a href="../daily/2026-11-17.html">2026-11-17</a>
+        
+        <a href="../daily/2026-11-16.html">2026-11-16</a>
+        
+        <a href="../daily/2026-11-15.html">2026-11-15</a>
+        
+        <a href="../daily/2026-11-14.html">2026-11-14</a>
+        
+        <a href="../daily/2026-11-13.html">2026-11-13</a>
+        
+        <a href="../daily/2026-11-12.html">2026-11-12</a>
+        
+        <a href="../daily/2026-11-11.html">2026-11-11</a>
+        
+        <a href="../daily/2026-11-10.html">2026-11-10</a>
+        
+        <a href="../daily/2026-11-09.html">2026-11-09</a>
+        
+        <a href="../daily/2026-11-08.html">2026-11-08</a>
+        
+        <a href="../daily/2026-11-07.html">2026-11-07</a>
+        
+        <a href="../daily/2026-11-06.html">2026-11-06</a>
+        
+        <a href="../daily/2026-11-05.html">2026-11-05</a>
+        
+        <a href="../daily/2026-11-04.html">2026-11-04</a>
+        
+        <a href="../daily/2026-11-03.html">2026-11-03</a>
+        
+        <a href="../daily/2026-11-02.html">2026-11-02</a>
+        
+        <a href="../daily/2026-11-01.html">2026-11-01</a>
+        
+        <a href="../daily/2026-10-31.html">2026-10-31</a>
+        
+        <a href="../daily/2026-10-30.html">2026-10-30</a>
+        
+        <a href="../daily/2026-10-29.html">2026-10-29</a>
+        
+        <a href="../daily/2026-10-28.html">2026-10-28</a>
+        
+        <a href="../daily/2026-10-27.html">2026-10-27</a>
+        
+        <a href="../daily/2026-10-26.html">2026-10-26</a>
+        
+        <a href="../daily/2026-10-25.html">2026-10-25</a>
+        
+        <a href="../daily/2026-10-24.html">2026-10-24</a>
+        
+        <a href="../daily/2026-10-23.html">2026-10-23</a>
+        
+        <a href="../daily/2026-10-22.html">2026-10-22</a>
+        
+        <a href="../daily/2026-10-21.html">2026-10-21</a>
+        
+        <a href="../daily/2026-10-20.html">2026-10-20</a>
+        
+        <a href="../daily/2026-10-19.html">2026-10-19</a>
+        
+        <a href="../daily/2026-10-18.html">2026-10-18</a>
+        
+        <a href="../daily/2026-10-17.html">2026-10-17</a>
+        
+        <a href="../daily/2026-10-16.html">2026-10-16</a>
+        
+        <a href="../daily/2026-10-15.html">2026-10-15</a>
+        
+        <a href="../daily/2026-10-14.html">2026-10-14</a>
+        
+        <a href="../daily/2026-10-13.html">2026-10-13</a>
+        
+        <a href="../daily/2026-10-12.html">2026-10-12</a>
+        
+        <a href="../daily/2026-10-11.html">2026-10-11</a>
+        
+        <a href="../daily/2026-10-10.html">2026-10-10</a>
+        
+        <a href="../daily/2026-10-09.html">2026-10-09</a>
+        
+        <a href="../daily/2026-10-08.html">2026-10-08</a>
+        
+        <a href="../daily/2026-10-07.html">2026-10-07</a>
+        
+        <a href="../daily/2026-10-06.html">2026-10-06</a>
+        
+        <a href="../daily/2026-10-05.html">2026-10-05</a>
+        
+        <a href="../daily/2026-10-04.html">2026-10-04</a>
+        
+        <a href="../daily/2026-10-03.html">2026-10-03</a>
+        
+        <a href="../daily/2026-10-02.html">2026-10-02</a>
+        
+        <a href="../daily/2026-10-01.html">2026-10-01</a>
+        
+        <a href="../daily/2026-09-30.html">2026-09-30</a>
+        
+        <a href="../daily/2026-09-29.html">2026-09-29</a>
+        
+        <a href="../daily/2026-09-28.html">2026-09-28</a>
+        
+        <a href="../daily/2026-09-27.html">2026-09-27</a>
+        
+        <a href="../daily/2026-09-26.html">2026-09-26</a>
+        
+        <a href="../daily/2026-09-25.html">2026-09-25</a>
+        
+        <a href="../daily/2026-09-24.html">2026-09-24</a>
+        
+        <a href="../daily/2026-09-23.html">2026-09-23</a>
+        
+        <a href="../daily/2026-09-22.html">2026-09-22</a>
+        
+        <a href="../daily/2026-09-21.html">2026-09-21</a>
+        
+        <a href="../daily/2026-09-20.html">2026-09-20</a>
+        
+        <a href="../daily/2026-09-19.html">2026-09-19</a>
+        
+        <a href="../daily/2026-09-18.html">2026-09-18</a>
+        
+        <a href="../daily/2026-09-17.html">2026-09-17</a>
+        
+        <a href="../daily/2026-09-16.html">2026-09-16</a>
+        
+        <a href="../daily/2026-09-15.html">2026-09-15</a>
+        
+        <a href="../daily/2026-09-14.html">2026-09-14</a>
+        
+        <a href="../daily/2026-09-13.html">2026-09-13</a>
+        
+        <a href="../daily/2026-09-12.html">2026-09-12</a>
+        
+        <a href="../daily/2026-09-11.html">2026-09-11</a>
+        
+        <a href="../daily/2026-09-10.html">2026-09-10</a>
+        
+        <a href="../daily/2026-09-09.html">2026-09-09</a>
+        
+        <a href="../daily/2026-09-08.html">2026-09-08</a>
+        
+        <a href="../daily/2026-09-07.html">2026-09-07</a>
+        
+        <a href="../daily/2026-09-06.html">2026-09-06</a>
+        
+        <a href="../daily/2026-09-05.html">2026-09-05</a>
+        
+        <a href="../daily/2026-09-04.html">2026-09-04</a>
+        
+        <a href="../daily/2026-09-03.html">2026-09-03</a>
+        
+        <a href="../daily/2026-09-02.html">2026-09-02</a>
+        
+        <a href="../daily/2026-09-01.html">2026-09-01</a>
+        
+        <a href="../daily/2026-08-31.html">2026-08-31</a>
+        
+        <a href="../daily/2026-08-30.html">2026-08-30</a>
+        
+        <a href="../daily/2026-08-29.html">2026-08-29</a>
+        
+        <a href="../daily/2026-08-28.html">2026-08-28</a>
+        
+        <a href="../daily/2026-08-27.html">2026-08-27</a>
+        
+        <a href="../daily/2026-08-26.html">2026-08-26</a>
+        
+        <a href="../daily/2026-08-25.html">2026-08-25</a>
+        
+        <a href="../daily/2026-08-24.html">2026-08-24</a>
+        
+        <a href="../daily/2026-08-23.html">2026-08-23</a>
+        
+        <a href="../daily/2026-08-22.html">2026-08-22</a>
+        
+        <a href="../daily/2026-08-21.html">2026-08-21</a>
+        
+        <a href="../daily/2026-08-20.html">2026-08-20</a>
+        
+        <a href="../daily/2026-08-19.html">2026-08-19</a>
+        
+        <a href="../daily/2026-08-18.html">2026-08-18</a>
+        
+        <a href="../daily/2026-08-17.html">2026-08-17</a>
+        
+        <a href="../daily/2026-08-16.html">2026-08-16</a>
+        
+        <a href="../daily/2026-08-15.html">2026-08-15</a>
+        
+        <a href="../daily/2026-08-14.html">2026-08-14</a>
+        
+        <a href="../daily/2026-08-13.html">2026-08-13</a>
+        
+        <a href="../daily/2026-08-12.html">2026-08-12</a>
+        
+        <a href="../daily/2026-08-11.html">2026-08-11</a>
+        
+        <a href="../daily/2026-08-10.html">2026-08-10</a>
+        
+        <a href="../daily/2026-08-09.html">2026-08-09</a>
+        
+        <a href="../daily/2026-08-08.html">2026-08-08</a>
+        
+        <a href="../daily/2026-08-07.html">2026-08-07</a>
+        
+        <a href="../daily/2026-08-06.html">2026-08-06</a>
+        
+        <a href="../daily/2026-08-05.html">2026-08-05</a>
+        
+        <a href="../daily/2026-08-04.html">2026-08-04</a>
+        
+        <a href="../daily/2026-08-03.html">2026-08-03</a>
+        
+        <a href="../daily/2026-08-02.html">2026-08-02</a>
+        
+      
+    </div>
+    <article class="card">
+      <div class="muted">2026-12-08
+        <span class="badge b-daily">
+          每日報告
+        </span>
+      </div>
+      <h1 id="2026-12-08">金融重點報告 2026-12-08</h1>
+<blockquote>
+<p>產出時間: 2026-12-08 00:21（台灣時間）
+資料截止: 12-07 23:56（收錄庫最新事件，若久久未前進代表蒐集上游疑中斷）
+品質儀表板: 資料新鮮度 ≤29min | 去重率 28.5% | 最大來源佔 17.4% | 驗證覆蓋 25.7% | ⚠️疑似誤殺 178
+本報告由 AI 自動生成，僅供參考，不構成投資建議。</p>
+</blockquote>
+<h2 id="_1">📅 行事曆排期事件</h2>
+<blockquote>
+<p>下列為今日／近期已排定、可能影響市場的重要事件（法人預期供參考）：</p>
+</blockquote>
+<ul>
+<li>⭐ 今天 [中]財政部：海關出口統計(11月)</li>
+<li>📅 2026-12-09 [高]聯準會 FOMC：利率決策 + 經濟預測(SEP/點陣圖)<blockquote>
+<p>法人預期：年終會議附SEP/點陣圖，為2027年利率路徑定調，法人視為觀察降息循環是否結束的關鍵。</p>
+</blockquote>
+</li>
+</ul>
+<hr />
+<h2 id="_2">🆕 本次新增事件（置頂：最新產出）</h2>
+<blockquote>
+<p>本次新增 <strong>60 筆</strong>，重要 42 筆</p>
+</blockquote>
+<p><strong>重要事件（severity ≥ 1）</strong>：</p>
+<ul>
+<li><strong>[12-07 23:51]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][positive]</strong> Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says <code>marketwatch</code></li>
+<li><strong style="color:#174ea6">影響</strong>: 摩根士丹利指出市場已提前收緊金融條件、完成聯準會工作，建議逢低買進FOMC會後回檔。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nvidia’s stock drops as 10-Q delay raises fresh questions for investors <code>marketwatch</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達因10-Q財報延遲提交引發投資人疑慮，股價承壓，短線可能影響AI類股信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> 美半導體恐缺工近16萬人 社區大學推免學費速成班搶救 <code>yahoo-tw-stock</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國半導體製造缺工推動培訓班，短期對建廠進度無立即影響，中長期有助於緩解美國本土晶片廠勞動力瓶頸。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSM,INTC</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:40]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> 筆電變身迷你資料中心 澳洲新創獲 760 萬美元種子輪融資 <code>yahoo-tw-stock</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 澳洲新創將筆電變身資料中心獲融資，反映邊緣運算與在地AI部署需求增長。</p>
+</li>
+<li>
+<p><strong>[12-07 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> Report calls for government spending transparency <code>bbcbusiness</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 政府支出透明度報告呼籲加強財政公開，對宏觀經濟與金融市場直接影響較小。</p>
+</li>
+<li>
+<p><strong>[12-07 23:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[債市][negative]</strong> Notable ETF Outflow Detected - SPHY - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: SPHY(SPDR Portfolio High Yield Bond ETF)偵測到顯著資金外流，顯示高收益債買氣降溫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPHY</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> 5 Things Gold Investors Should Watch at the Fed's Final Meeting - U.S. Gold Bureau <code>google-news:Federal Reserve rate decision</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 聯準會今年最後一次會議在即，黃金投資人聚焦利率動向與美元走勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>黃金</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:16]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[匯市][neutral]</strong> 全球去美元化浪潮升溫 加密貨幣挑戰跨國結算媒介地位 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 去美元化浪潮與加密貨幣討論升溫，但實質清算地位短期內仍難撼動美元，對匯市影響有限。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 slip as AI growth worries mount; Tesla tumbles <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI成長疑慮再起加上特斯拉重挫，美股期貨與現貨走低，市場觀望情緒濃厚。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:56]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> AI疑慮揮之不去　美股多開低那指跌逾1% <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI疑慮未除且等待聯準會最後一次利率會議，美股開低那指跌逾1%。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:56]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 市場重新評估AI前景！美股開盤漲跌互見　那指跌逾1％ <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 投資人重新評估AI前景並迎逢聯準會決議，科技股遭到拋售，那指跌逾1%，拖累全球股市風險偏好。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][negative]</strong> 能源成本高漲　調查：歐盟6成受訪民眾坦言購買力下滑 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 能源成本高漲導致6成歐盟民眾購買力下滑，壓抑歐洲地區消費與經濟成長動能。</p>
+</li>
+<li>
+<p><strong>[12-07 22:46]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 台指期夜盤急挫逾300點 陷39K保衛戰 費半崩跌5％ <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達延遲提交財報加上美股重挫，台股現貨暴跌逾兩千點後，夜盤再度急挫逾300點陷入39K保衛戰。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>台指期,2330</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:13]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: Nasdaq Falls 1.2%, S&amp;P 500 Slips 0.7% as Nvidia and Tesla Drag Ahead of Fed Decision - Around Prague <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達與特斯拉領跌，拖累那斯達克跌1.2%、S&amp;P 500跌0.7%，反映市場在聯準會決策前對AI成長疑慮與高估值進行修正。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:09]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 slip as AI growth worries mount; Tesla tumbles - marketscreener.com <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI投資熱度遭重新評估，特斯拉等科技巨頭下跌拖累大盤，避險情緒升溫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:09]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> S&amp;P 500 Opens Lower as Nasdaq Leads Tech Selloff on December 7 - 24/7 Wall St. <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 科技股領跌導致S&amp;P 500開低，投資人降低風險胃納。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:36]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - The Killeen Daily Herald <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場動盪再度襲擊科技股，那指下跌1.3%且特斯拉重挫12%，顯示風險資產正遭受全面拋售。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][neutral]</strong> CIA Warns Ukraine War Will Drag On Through Winter - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: CIA預警烏克蘭戰爭將持續過冬，地緣政治僵局對原油價格形成一定支撐。</p>
+</li>
+<li>
+<p><strong>[12-07 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> S&amp;P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - FOREX.com <code>google-news:Federal Reserve rate decision</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI擔憂疊加FOMC利率決策前夕，S&amp;P 500指數承壓下挫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:55]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 台指期夜盤失守39K！美股4大指數「走勢分歧」 費半重挫4% - TVBS新聞 <code>google-news:台股 收盤</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數走勢分歧、費半重挫4%，直接衝擊台指期夜盤失守39K關卡，台股面臨沈重修正壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>台指期,NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> TWA00 加權指數- 網銀新制與穩定幣齊發！金融業拚造護國群山- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 網銀新制與穩定幣齊發激勵金融業轉型，為台股金融族群帶來政策利多與題材面支撐。</p>
+</li>
+<li>
+<p><strong>[12-07 22:53]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 美股四大指數全數走低！與SpaceX合併案告吹「特斯拉崩12%」 輝達續挫8%、台積電ADR跌5% - Yahoo股市 <code>google-news:台股 大跌</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 特斯拉與SpaceX合併案告吹致特斯拉崩跌12%，輝達續挫8%、台積電ADR跌5%，美股全面走低，重創全球半導體與電動車供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 特斯拉與SpaceX合併案告吹、輝達領跌 美股週一開盤下跌 - Yahoo股市 <code>google-news:台股 大跌</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 特斯拉併購案告吹及輝達領跌引發美股週一開盤下挫，加劇市場對高估值科技股的疑慮。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:53]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][neutral]</strong> Sherritt secures C$50M in interim funding to survive Cuba sanctions <code>seekingalpha</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Sherritt獲C$50M融資應對古巴制裁，對全球大宗商品市場影響有限，僅限個股流動性。</p>
+</li>
+<li>
+<p><strong>[12-07 22:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX <code>marketwatch</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Blue Origin獲Nvidia與OpenAI等逾10億美元融資挑戰SpaceX，帶動相關AI與半導體供應鏈話題。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:23]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 馬斯克世紀合併案告吹！特斯拉盤前重挫11％、台指期夜盤失守39K <code>yahoo-tw-stock</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 馬斯克世紀合併案告吹，特斯拉盤前重挫11％並拖累台指期夜盤失守39000點。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 台灣石化業寒冬？知名化工廠驚傳裁員　政府親揭背後真相 <code>yahoo-tw-stock</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 中東局勢衝擊石化產業鏈，台灣石化廠傳出裁員與營運寒冬，拖累塑化類股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>1301,1303,1326</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:00]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 11月非農少6千人仍難擋Fed升息！失業率降至4% 美國就業到底好不好？ <code>yahoo-tw-stock</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月非農就業減少6千人但失業率降至4%，市場預期Fed本周將升息1碼，股債市面臨緊縮壓力與波動。</p>
+</li>
+<li>
+<p><strong>[12-07 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation <code>nytbusiness</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 特斯拉與SpaceX合併談判因估值分歧破局，引發市場對特斯拉治理與估值的擔憂，衝擊股價。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - The Tribune-Democrat <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 科技股遭遇亂流，納斯達克指數跌1.3%，特斯拉大跌12%，拖累整體美股科技氣氛。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,IXIC</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:29]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares <code>nytbusiness</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 黃仁勳利用規劃工具避開鉅額Nvidia持股的遺產稅，屬個人財務規劃，對Nvidia股價直接影響不大。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:20]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股面臨AI概念股帶動的賣壓後，市場高度聚焦聯準會利率決策與總體經濟數據表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:15]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - Yahoo Finance <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股三大指數開盤聚焦，市場交投謹慎，觀望後續總經數據與央行動向。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DJI,SPX,IXIC</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][positive]</strong> U.S. Diesel Prices Dip Below $5.50 for First Time Since August - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國柴油價格8月以來首度跌破5.50美元，有助減緩運輸成本與通膨壓力。</p>
+</li>
+<li>
+<p><strong>[12-07 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Rand steadies, eyes on US Fed, inflation - thenational.co.za <code>google-news:Federal Reserve rate decision</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 南非蘭德走穩，市場聚焦美國聯準會政策與通膨數據，匯市維持觀望態勢。</p>
+</li>
+<li>
+<p><strong>[12-07 22:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> Gold retreats from two-week high; Fed rate decision in focus - Reuters <code>google-news:Federal Reserve rate decision</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 金價自兩週高點回落，市場焦點轉向即將到來的聯準會利率決策，壓抑貴金屬表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> 網銀金融資安連環爆 金管會：強化生物辨識、簡訊OTP明年第1季底起漸退場 - 台灣好新聞 <code>google-news:金管會</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 金管會強化資安並退場簡訊OTP，短期有利資安與生物辨識概念股，對整體金融市場影響有限。</p>
+</li>
+<li>
+<p><strong>[12-07 22:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> Standard of living drops in retirement as emergency savings lag and costs climb <code>marketwatch</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 退休生活水準下降、應急儲蓄不足與成本攀升的研究，顯示美國基層與退休族群財務壓力仍在，對總體消費動能帶來隱憂。</p>
+</li>
+<li>
+<p><strong>[12-07 22:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Penguin Solutions 推出支援 DDR4 的 CXL 記憶體擴充卡 協助緩解 AI 資料中心記憶體短缺 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Penguin Solutions推出支援DDR4的CXL記憶體擴充卡，緩解AI資料中心記憶體瓶頸，利好相關硬體供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>PENG</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq Futures Slide on Nvidia, Tesla Headlines - Schaeffer's Investment Research <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達與特斯拉相關負面消息拖累那斯達克期貨走低，科技與成長股賣壓沈重。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:15]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St. <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股三大指數開盤表現受市場多空交織影響，投資人持續評估總經風險。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DJI,SPX,IXIC</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:03]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 12/07台股盤後解析｜史上第4大收盤跌點，AI權值失守引爆全面性賣壓 - 聚財網 <code>google-news:台股 收盤</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台股創下史上第4大收盤跌點，AI權值股失守引爆全面性賣壓，外資與多殺多壓力沈重。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>2330,2454,2317</code></li>
+</ul>
+<p><strong>其他同時段收錄（未分析，共 18 筆）</strong>：</p>
+<ul>
+<li><strong>[12-07 23:44]</strong> Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.（<code>marketwatch</code>）</li>
+<li><strong>[12-07 23:28]</strong> 特斯拉與SpaceX合併談崩　美股早盤股價暴跌（<code>yahoo-tw-stock</code>）</li>
+<li><strong>[12-07 22:46]</strong> 台指期夜盤震盪逾1000點 陷39K保衛戰 費半崩跌5％（<code>yahoo-tw-stock</code>）</li>
+<li><strong>[12-07 22:45]</strong> 烏克蘭攻擊煉油廠 俄副總理：國內燃料市場形勢相當嚴峻（<code>yahoo-tw-stock</code>）</li>
+<li><strong>[12-07 22:42]</strong> 〈美股早盤〉輝達與特斯拉雙雙承壓！那指跌約1% 市場緊盯Fed（<code>yahoo-tw-stock</code>）</li>
+<li><strong>[12-07 23:30]</strong> A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million（<code>nytbusiness</code>）</li>
+<li><strong>[12-07 23:20]</strong> S&amp;P 500 Movers: BE, FTNT - Nasdaq（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-07 23:13]</strong> Tech wreck drags on Nasdaq, S&amp;P 500 - TradingView（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-07 22:36]</strong> Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - Oskaloosa Herald（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-07 23:30]</strong> Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea - Crude Oil Prices Today | OilPrice.com（<code>google-news:oil price crude</code>）</li>
+<li><strong>[12-07 23:04]</strong> Treasury Yields Steady Ahead of Fed Rate Decision - JournalArta（<code>google-news:Treasury yields</code>）</li>
+<li><strong>[12-07 22:24]</strong> U.S. Treasury, Eurozone Yields Drop as Dollar Slips Before Fed - JournalArta（<code>google-news:Treasury yields</code>）</li>
+<li><strong>[12-07 22:01]</strong> Gold Price Today: Why Gold Prices Are Falling Ahead of Fed Meeting - TradingView（<code>google-news:Federal Reserve rate decision</code>）</li>
+<li><strong>[12-07 22:33]</strong> TWA00 加權指數- 要設損剛開盤震盪大- 股市爆料同學會 - CMoney（<code>google-news:加權指數</code>）</li>
+<li><strong>[12-07 22:32]</strong> 台股20倍本益比上看6萬點 張錫：AI進入檢驗期 緊抱龍頭賺耐心財（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-07 22:25]</strong> Nasdaq Futures Slide on Nvidia, Tesla Headlines - Finviz（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-07 22:17]</strong> Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance（<code>google-news:Federal Reserve rate decision</code>）</li>
+<li><strong>[12-07 22:06]</strong> What does Bezos investment mean for Liverpool?（<code>bbcbusiness</code>）</li>
+</ul>
+<hr />
+<h2 id="_3">市場行情快照</h2>
+<pre><code>加權指數            38,886.28    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-5.07%
+台積電              2,140.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-5.31%
+鴻海                 214.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-4.04%
+聯發科              3,725.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-3.25%
+台達電              1,080.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-10.00%
+富邦金                125.50  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-3.83%
+S&amp;P 500          7,224.94    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.99%
+納斯達克            23,829.83    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-1.48%
+費城半導體指數          8,953.19    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-4.37%
+道瓊              50,518.85    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.48%
+日經225           59,623.36    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.54%
+上證指數             3,600.62    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.50%
+Apple              346.90  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.30%
+Microsoft          453.63  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.81%
+NVIDIA             131.49  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-5.27%
+Amazon             255.72  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.47%
+Tesla              367.25  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-10.57%
+美元/日圓              160.32  JPY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.38%
+美元/台幣               32.95  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+0.09%
+歐元/美元                1.09  EUR <span style="color:#c0392b;font-weight:bold">▲</span>+0.54%
+美元/人民幣               6.66  CNY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.06%
+WTI原油               82.86  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.35%
+布蘭特原油               91.48  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.16%
+黃金               3,780.20  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.08%
+美元指數DXY            104.64    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.25%
+美債10年殖利率             5.02    % <span style="color:#2e7d32;font-weight:bold">▼</span>-0.12%
+</code></pre>
+<blockquote>
+<p>（快照資料時間：2026-12-08 00:21，台股收盤為最近一個交易日）</p>
+</blockquote>
+<h2 id="severity-2">重大事件（severity ≥ 2）</h2>
+<ul>
+<li><strong>[12-07 23:51]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][positive]</strong> Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says</li>
+<li><strong style="color:#174ea6">影響</strong>: 摩根士丹利指出市場已提前收緊金融條件、完成聯準會工作，建議逢低買進FOMC會後回檔。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nvidia’s stock drops as 10-Q delay raises fresh questions for investors</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達因10-Q財報延遲提交引發投資人疑慮，股價承壓，短線可能影響AI類股信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> 5 Things Gold Investors Should Watch at the Fed's Final Meeting - U.S. Gold Bureau</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 聯準會今年最後一次會議在即，黃金投資人聚焦利率動向與美元走勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>黃金</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:13]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: Nasdaq Falls 1.2%, S&amp;P 500 Slips 0.7% as Nvidia and Tesla Drag Ahead of Fed Decision - Around Prague</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達與特斯拉領跌，拖累那斯達克跌1.2%、S&amp;P 500跌0.7%，反映市場在聯準會決策前對AI成長疑慮與高估值進行修正。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 slip as AI growth worries mount; Tesla tumbles</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI成長疑慮再起加上特斯拉重挫，美股期貨與現貨走低，市場觀望情緒濃厚。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:09]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 slip as AI growth worries mount; Tesla tumbles - marketscreener.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI投資熱度遭重新評估，特斯拉等科技巨頭下跌拖累大盤，避險情緒升溫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:09]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> S&amp;P 500 Opens Lower as Nasdaq Leads Tech Selloff on December 7 - 24/7 Wall St.</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 科技股領跌導致S&amp;P 500開低，投資人降低風險胃納。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> S&amp;P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - FOREX.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI擔憂疊加FOMC利率決策前夕，S&amp;P 500指數承壓下挫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:56]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> AI疑慮揮之不去　美股多開低那指跌逾1%</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI疑慮未除且等待聯準會最後一次利率會議，美股開低那指跌逾1%。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:56]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 市場重新評估AI前景！美股開盤漲跌互見　那指跌逾1％</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 投資人重新評估AI前景並迎逢聯準會決議，科技股遭到拋售，那指跌逾1%，拖累全球股市風險偏好。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:55]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 台指期夜盤失守39K！美股4大指數「走勢分歧」 費半重挫4% - TVBS新聞</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數走勢分歧、費半重挫4%，直接衝擊台指期夜盤失守39K關卡，台股面臨沈重修正壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>台指期,NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:53]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 美股四大指數全數走低！與SpaceX合併案告吹「特斯拉崩12%」 輝達續挫8%、台積電ADR跌5% - Yahoo股市</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 特斯拉與SpaceX合併案告吹致特斯拉崩跌12%，輝達續挫8%、台積電ADR跌5%，美股全面走低，重創全球半導體與電動車供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 特斯拉與SpaceX合併案告吹、輝達領跌 美股週一開盤下跌 - Yahoo股市</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 特斯拉併購案告吹及輝達領跌引發美股週一開盤下挫，加劇市場對高估值科技股的疑慮。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:46]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 台指期夜盤急挫逾300點 陷39K保衛戰 費半崩跌5％</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達延遲提交財報加上美股重挫，台股現貨暴跌逾兩千點後，夜盤再度急挫逾300點陷入39K保衛戰。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>台指期,2330</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 特斯拉與SpaceX合併談判因估值分歧破局，引發市場對特斯拉治理與估值的擔憂，衝擊股價。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Blue Origin獲Nvidia與OpenAI等逾10億美元融資挑戰SpaceX，帶動相關AI與半導體供應鏈話題。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:36]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - The Killeen Daily Herald</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場動盪再度襲擊科技股，那指下跌1.3%且特斯拉重挫12%，顯示風險資產正遭受全面拋售。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - The Tribune-Democrat</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 科技股遭遇亂流，納斯達克指數跌1.3%，特斯拉大跌12%，拖累整體美股科技氣氛。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,IXIC</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Rand steadies, eyes on US Fed, inflation - thenational.co.za</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 南非蘭德走穩，市場聚焦美國聯準會政策與通膨數據，匯市維持觀望態勢。</p>
+</li>
+<li>
+<p><strong>[12-07 22:23]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 馬斯克世紀合併案告吹！特斯拉盤前重挫11％、台指期夜盤失守39K</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 馬斯克世紀合併案告吹，特斯拉盤前重挫11％並拖累台指期夜盤失守39000點。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> Gold retreats from two-week high; Fed rate decision in focus - Reuters</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 金價自兩週高點回落，市場焦點轉向即將到來的聯準會利率決策，壓抑貴金屬表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:20]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股面臨AI概念股帶動的賣壓後，市場高度聚焦聯準會利率決策與總體經濟數據表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq Futures Slide on Nvidia, Tesla Headlines - Schaeffer's Investment Research</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達與特斯拉相關負面消息拖累那斯達克期貨走低，科技與成長股賣壓沈重。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 台灣石化業寒冬？知名化工廠驚傳裁員　政府親揭背後真相</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 中東局勢衝擊石化產業鏈，台灣石化廠傳出裁員與營運寒冬，拖累塑化類股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>1301,1303,1326</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:03]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 12/07台股盤後解析｜史上第4大收盤跌點，AI權值失守引爆全面性賣壓 - 聚財網</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台股創下史上第4大收盤跌點，AI權值股失守引爆全面性賣壓，外資與多殺多壓力沈重。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,2454,2317</code></p>
+</li>
+<li>
+<p><strong>[12-07 22:00]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 11月非農少6千人仍難擋Fed升息！失業率降至4% 美國就業到底好不好？</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月非農就業減少6千人但失業率降至4%，市場預期Fed本周將升息1碼，股債市面臨緊縮壓力與波動。</p>
+</li>
+<li>
+<p><strong>[12-07 21:58]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 市場震盪、AI支出狂燒 高盛策略師：雲端巨頭憑什麼相對抗震？</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 高盛指出雲端巨頭為抗震防禦標的，但若AI支出縮減將衝擊資料中心與晶片供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 21:55]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Trump demands 'giant' Fed rate cut three days before central bank's expected hike - CEO Economy</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普要求Fed大幅降息，正值央行利率決策前夕，干預言論加劇市場對貨幣政策獨立性的討論與匯市波動。</p>
+</li>
+<li>
+<p><strong>[12-07 21:55]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 set for lower open on AI growth concerns; Tesla slides - Yahoo Finance</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 受AI成長疑慮與特斯拉股價下滑拖累，美股Nasdaq與S&amp;P 500期指開盤走低，科技股承受回檔壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 21:53]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - Investing.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股迎來Fed利率決策週，此前遭遇AI相關類股拉回修正，市場觀望情緒濃厚，對科技股賣壓加劇。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-07 21:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> U.S. yields  steady after recent surge; braces for Fed and supply test</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美債殖利率在近期飆升後持平，市場正蓄勢等待聯準會（Fed）利率決議與美國公債標售考驗。</p>
+</li>
+<li>
+<p><strong>[12-07 21:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - Investing.com UK</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數面臨AI概念股賣壓修正，市場高度聚焦即將到來的聯準會（Fed）利率決議。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-07 21:50]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> Taiwan Strait looms as shipping’s next geopolitical tinderbox - Lloyd's List</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台灣海峽被視為全球航運與地緣政治的下一個引爆點，對區域供應鏈與航運股產生潛在風險溢價。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-07 21:46]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股三大指數週報顯示，AI板塊遭拋售後，市場交投轉趨謹慎以迎接Fed決議。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>QQQ,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-07 21:42]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 與SpaceX世紀合併案破局！ 特斯拉盤前重挫11％ 台指期夜盤翻黑失守39K</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 特斯拉與SpaceX合併案破局，盤前重挫11%，拖累台指期夜盤失守39K，衝擊市場信心與科技股評價。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,台指期</code></p>
+</li>
+<li>
+<p><strong>[12-07 21:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a ‘Giant’ Fed Rate Cut — MOD - Benzinga</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普呼籲Fed進行「巨大」降息，美股期指表現分歧，市場關注政治力對央行獨立性的干擾。</p>
+</li>
+<li>
+<p><strong>[12-07 21:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Nasdaq, S&amp;P 500 futures fall on AI concerns before Fed meet; Tesla slides - Kitco</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股期指受AI擔憂與特斯拉重挫拖累走低，市場在Fed會議前風險意識升高。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-07 21:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> Gold, silver price outlook: Can the recent rebound continue? Key levels to watch as Fed decision, US inflation data loom - Livemint</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 黃金與白銀價格反彈能否持續，取決於即將到來的Fed決議與美國通膨數據表現。</p>
+</li>
+<li>
+<p><strong>[12-07 21:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> Gold (XAUUSD) Price Forecast: Can the Rebound Survive the Fed and CPI? - FXEmpire</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 黃金價格受聯準會政策預期與即將公布的CPI數據牽動，市場觀望氣氛濃厚，短線震盪。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>XAUUSD</code></li>
+</ul>
+<hr />
+<h2 id="_4">分類彙整</h2>
+<h3 id="39">股市（39）</h3>
+<ul>
+<li><strong>[12-07 23:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 美半導體恐缺工近16萬人 社區大學推免學費速成班搶救</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國半導體製造缺工推動培訓班，短期對建廠進度無立即影響，中長期有助於緩解美國本土晶片廠勞動力瓶頸。</p>
+</li>
+<li>
+<p><strong>[12-07 23:40]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 筆電變身迷你資料中心 澳洲新創獲 760 萬美元種子輪融資</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 澳洲新創將筆電變身資料中心獲融資，反映邊緣運算與在地AI部署需求增長。</p>
+</li>
+<li>
+<p><strong>[12-07 23:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nvidia’s stock drops as 10-Q delay raises fresh questions for investors</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達因10-Q財報延遲提交引發投資人疑慮，股價承壓，短線可能影響AI類股信心。</p>
+</li>
+<li>
+<p><strong>[12-07 23:13]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Stock Market Today: Nasdaq Falls 1.2%, S&amp;P 500 Slips 0.7% as Nvidia and Tesla Drag Ahead of Fed Decision - Around Prague</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達與特斯拉領跌，拖累那斯達克跌1.2%、S&amp;P 500跌0.7%，反映市場在聯準會決策前對AI成長疑慮與高估值進行修正。</p>
+</li>
+<li>
+<p><strong>[12-07 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nasdaq, S&amp;P 500 slip as AI growth worries mount; Tesla tumbles</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI成長疑慮再起加上特斯拉重挫，美股期貨與現貨走低，市場觀望情緒濃厚。</p>
+</li>
+<li>
+<p><strong>[12-07 23:09]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nasdaq, S&amp;P 500 slip as AI growth worries mount; Tesla tumbles - marketscreener.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI投資熱度遭重新評估，特斯拉等科技巨頭下跌拖累大盤，避險情緒升溫。</p>
+</li>
+<li>
+<p><strong>[12-07 23:09]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> S&amp;P 500 Opens Lower as Nasdaq Leads Tech Selloff on December 7 - 24/7 Wall St.</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 科技股領跌導致S&amp;P 500開低，投資人降低風險胃納。</p>
+</li>
+<li>
+<p><strong>[12-07 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> S&amp;P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - FOREX.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI擔憂疊加FOMC利率決策前夕，S&amp;P 500指數承壓下挫。</p>
+</li>
+<li>
+<p><strong>[12-07 22:56]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> AI疑慮揮之不去　美股多開低那指跌逾1%</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI疑慮未除且等待聯準會最後一次利率會議，美股開低那指跌逾1%。</p>
+</li>
+<li>
+<p><strong>[12-07 22:56]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 市場重新評估AI前景！美股開盤漲跌互見　那指跌逾1％</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 投資人重新評估AI前景並迎逢聯準會決議，科技股遭到拋售，那指跌逾1%，拖累全球股市風險偏好。</p>
+</li>
+<li>
+<p><strong>[12-07 22:55]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 台指期夜盤失守39K！美股4大指數「走勢分歧」 費半重挫4% - TVBS新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股四大指數走勢分歧、費半重挫4%，直接衝擊台指期夜盤失守39K關卡，台股面臨沈重修正壓力。</p>
+</li>
+<li>
+<p><strong>[12-07 22:53]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 美股四大指數全數走低！與SpaceX合併案告吹「特斯拉崩12%」 輝達續挫8%、台積電ADR跌5% - Yahoo股市</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 特斯拉與SpaceX合併案告吹致特斯拉崩跌12%，輝達續挫8%、台積電ADR跌5%，美股全面走低，重創全球半導體與電動車供應鏈。</p>
+</li>
+<li>
+<p><strong>[12-07 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 特斯拉與SpaceX合併案告吹、輝達領跌 美股週一開盤下跌 - Yahoo股市</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 特斯拉併購案告吹及輝達領跌引發美股週一開盤下挫，加劇市場對高估值科技股的疑慮。</p>
+</li>
+<li>
+<p><strong>[12-07 22:46]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 台指期夜盤急挫逾300點 陷39K保衛戰 費半崩跌5％</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達延遲提交財報加上美股重挫，台股現貨暴跌逾兩千點後，夜盤再度急挫逾300點陷入39K保衛戰。</p>
+</li>
+<li>
+<p><strong>[12-07 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 特斯拉與SpaceX合併談判因估值分歧破局，引發市場對特斯拉治理與估值的擔憂，衝擊股價。</p>
+</li>
+<li>
+<p><strong>[12-07 22:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Blue Origin獲Nvidia與OpenAI等逾10億美元融資挑戰SpaceX，帶動相關AI與半導體供應鏈話題。</p>
+</li>
+<li>
+<p><strong>[12-07 22:36]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - The Killeen Daily Herald</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 市場動盪再度襲擊科技股，那指下跌1.3%且特斯拉重挫12%，顯示風險資產正遭受全面拋售。</p>
+</li>
+<li>
+<p><strong>[12-07 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - The Tribune-Democrat</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 科技股遭遇亂流，納斯達克指數跌1.3%，特斯拉大跌12%，拖累整體美股科技氣氛。</p>
+</li>
+<li>
+<p><strong>[12-07 22:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> TWA00 加權指數- 網銀新制與穩定幣齊發！金融業拚造護國群山- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 網銀新制與穩定幣齊發激勵金融業轉型，為台股金融族群帶來政策利多與題材面支撐。</p>
+</li>
+<li>
+<p><strong>[12-07 22:29]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 黃仁勳利用規劃工具避開鉅額Nvidia持股的遺產稅，屬個人財務規劃，對Nvidia股價直接影響不大。</p>
+</li>
+<li>
+<p><strong>[12-07 22:23]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 馬斯克世紀合併案告吹！特斯拉盤前重挫11％、台指期夜盤失守39K</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 馬斯克世紀合併案告吹，特斯拉盤前重挫11％並拖累台指期夜盤失守39000點。</p>
+</li>
+<li>
+<p><strong>[12-07 22:20]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股面臨AI概念股帶動的賣壓後，市場高度聚焦聯準會利率決策與總體經濟數據表現。</p>
+</li>
+<li>
+<p><strong>[12-07 22:15]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股三大指數開盤聚焦，市場交投謹慎，觀望後續總經數據與央行動向。</p>
+</li>
+<li>
+<p><strong>[12-07 22:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nasdaq Futures Slide on Nvidia, Tesla Headlines - Schaeffer's Investment Research</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達與特斯拉相關負面消息拖累那斯達克期貨走低，科技與成長股賣壓沈重。</p>
+</li>
+<li>
+<p><strong>[12-07 22:15]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股三大指數開盤表現受市場多空交織影響，投資人持續評估總經風險。</p>
+</li>
+<li>
+<p><strong>[12-07 22:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 台灣石化業寒冬？知名化工廠驚傳裁員　政府親揭背後真相</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東局勢衝擊石化產業鏈，台灣石化廠傳出裁員與營運寒冬，拖累塑化類股表現。</p>
+</li>
+<li>
+<p><strong>[12-07 22:03]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 12/07台股盤後解析｜史上第4大收盤跌點，AI權值失守引爆全面性賣壓 - 聚財網</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股創下史上第4大收盤跌點，AI權值股失守引爆全面性賣壓，外資與多殺多壓力沈重。</p>
+</li>
+<li>
+<p><strong>[12-07 22:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 網銀金融資安連環爆 金管會：強化生物辨識、簡訊OTP明年第1季底起漸退場 - 台灣好新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 金管會強化資安並退場簡訊OTP，短期有利資安與生物辨識概念股，對整體金融市場影響有限。</p>
+</li>
+<li>
+<p><strong>[12-07 22:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Penguin Solutions 推出支援 DDR4 的 CXL 記憶體擴充卡 協助緩解 AI 資料中心記憶體短缺</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Penguin Solutions推出支援DDR4的CXL記憶體擴充卡，緩解AI資料中心記憶體瓶頸，利好相關硬體供應鏈。</p>
+</li>
+<li>
+<p><strong>[12-07 21:59]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 買在高點，跌到谷底- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 散戶情緒抒發與討論，無實質宏觀或基本面重大改變，對台股加權指數無直接影響。</p>
+</li>
+<li>
+<p><strong>[12-07 21:58]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 市場震盪、AI支出狂燒 高盛策略師：雲端巨頭憑什麼相對抗震？</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 高盛指出雲端巨頭為抗震防禦標的，但若AI支出縮減將衝擊資料中心與晶片供應鏈。</p>
+</li>
+<li>
+<p><strong>[12-07 21:55]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nasdaq, S&amp;P 500 set for lower open on AI growth concerns; Tesla slides - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 受AI成長疑慮與特斯拉股價下滑拖累，美股Nasdaq與S&amp;P 500期指開盤走低，科技股承受回檔壓力。</p>
+</li>
+<li>
+<p><strong>[12-07 21:53]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - Investing.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股迎來Fed利率決策週，此前遭遇AI相關類股拉回修正，市場觀望情緒濃厚，對科技股賣壓加劇。</p>
+</li>
+<li>
+<p><strong>[12-07 21:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - Investing.com UK</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股四大指數面臨AI概念股賣壓修正，市場高度聚焦即將到來的聯準會（Fed）利率決議。</p>
+</li>
+<li>
+<p><strong>[12-07 21:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 特斯拉因與SpaceX合併談話告吹導致股價下跌，市場對其估值溢價看法分歧。</p>
+</li>
+<li>
+<p><strong>[12-07 21:46]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股三大指數週報顯示，AI板塊遭拋售後，市場交投轉趨謹慎以迎接Fed決議。</p>
+</li>
+<li>
+<p><strong>[12-07 21:42]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 與SpaceX世紀合併案破局！ 特斯拉盤前重挫11％ 台指期夜盤翻黑失守39K</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 特斯拉與SpaceX合併案破局，盤前重挫11%，拖累台指期夜盤失守39K，衝擊市場信心與科技股評價。</p>
+</li>
+<li>
+<p><strong>[12-07 21:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Nasdaq, S&amp;P 500 futures fall on AI concerns before Fed meet; Tesla slides - Kitco</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股期指受AI擔憂與特斯拉重挫拖累走低，市場在Fed會議前風險意識升高。</p>
+</li>
+<li>
+<p><strong>[12-07 21:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> TWA00 加權指數- AI助攻半導體封測業營收創高，大廠擴充產能- 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI需求強勁帶動半導體封測業營收創高，大廠持續擴產，對台股相關供應鏈基本面形成實質支撐。</li>
+</ul>
+<h3 id="3">債市（3）</h3>
+<ul>
+<li><strong>[12-07 23:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Notable ETF Outflow Detected - SPHY - Nasdaq</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: SPHY(SPDR Portfolio High Yield Bond ETF)偵測到顯著資金外流，顯示高收益債買氣降溫。</p>
+</li>
+<li>
+<p><strong>[12-07 21:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> U.S. yields  steady after recent surge; braces for Fed and supply test</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美債殖利率在近期飆升後持平，市場正蓄勢等待聯準會（Fed）利率決議與美國公債標售考驗。</p>
+</li>
+<li>
+<p><strong>[12-07 21:44]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 【公告】P15兆豐銀2訂於12月8日起發行買賣</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 兆豐銀發行54億元無擔保一般順位金融債券，有助於充實中長期資金及提升資本適足率，對債市流動性影響有限。</li>
+</ul>
+<h3 id="2">匯市（2）</h3>
+<ul>
+<li><strong>[12-07 23:16]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 全球去美元化浪潮升溫 加密貨幣挑戰跨國結算媒介地位</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 去美元化浪潮與加密貨幣討論升溫，但實質清算地位短期內仍難撼動美元，對匯市影響有限。</p>
+</li>
+<li>
+<p><strong>[12-07 21:46]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> South African rand firms as focus turns to Fed rates decision - Reuters</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場聚焦Fed利率動態，南非蘭德等新興市場貨幣因美元預期波動而出現短暫走勢變化。</li>
+</ul>
+<h3 id="7">商品(油金)（7）</h3>
+<ul>
+<li><strong>[12-07 23:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 5 Things Gold Investors Should Watch at the Fed's Final Meeting - U.S. Gold Bureau</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 聯準會今年最後一次會議在即，黃金投資人聚焦利率動向與美元走勢。</p>
+</li>
+<li>
+<p><strong>[12-07 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> CIA Warns Ukraine War Will Drag On Through Winter - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: CIA預警烏克蘭戰爭將持續過冬，地緣政治僵局對原油價格形成一定支撐。</p>
+</li>
+<li>
+<p><strong>[12-07 22:53]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Sherritt secures C$50M in interim funding to survive Cuba sanctions</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Sherritt獲C$50M融資應對古巴制裁，對全球大宗商品市場影響有限，僅限個股流動性。</p>
+</li>
+<li>
+<p><strong>[12-07 22:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> U.S. Diesel Prices Dip Below $5.50 for First Time Since August - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國柴油價格8月以來首度跌破5.50美元，有助減緩運輸成本與通膨壓力。</p>
+</li>
+<li>
+<p><strong>[12-07 22:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Gold retreats from two-week high; Fed rate decision in focus - Reuters</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 金價自兩週高點回落，市場焦點轉向即將到來的聯準會利率決策，壓抑貴金屬表現。</p>
+</li>
+<li>
+<p><strong>[12-07 21:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Gold, silver price outlook: Can the recent rebound continue? Key levels to watch as Fed decision, US inflation data loom - Livemint</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 黃金與白銀價格反彈能否持續，取決於即將到來的Fed決議與美國通膨數據表現。</p>
+</li>
+<li>
+<p><strong>[12-07 21:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Gold (XAUUSD) Price Forecast: Can the Rebound Survive the Fed and CPI? - FXEmpire</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 黃金價格受聯準會政策預期與即將公布的CPI數據牽動，市場觀望氣氛濃厚，短線震盪。</li>
+</ul>
+<h3 id="1">地緣政治（1）</h3>
+<ul>
+<li><strong>[12-07 21:50]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Taiwan Strait looms as shipping’s next geopolitical tinderbox - Lloyd's List</li>
+<li><strong style="color:#174ea6">影響</strong>: 台灣海峽被視為全球航運與地緣政治的下一個引爆點，對區域供應鏈與航運股產生潛在風險溢價。</li>
+</ul>
+<h3 id="8">總體經濟（8）</h3>
+<ul>
+<li><strong>[12-07 23:51]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 摩根士丹利指出市場已提前收緊金融條件、完成聯準會工作，建議逢低買進FOMC會後回檔。</p>
+</li>
+<li>
+<p><strong>[12-07 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Report calls for government spending transparency</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 政府支出透明度報告呼籲加強財政公開，對宏觀經濟與金融市場直接影響較小。</p>
+</li>
+<li>
+<p><strong>[12-07 22:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> 能源成本高漲　調查：歐盟6成受訪民眾坦言購買力下滑</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 能源成本高漲導致6成歐盟民眾購買力下滑，壓抑歐洲地區消費與經濟成長動能。</p>
+</li>
+<li>
+<p><strong>[12-07 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Rand steadies, eyes on US Fed, inflation - thenational.co.za</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 南非蘭德走穩，市場聚焦美國聯準會政策與通膨數據，匯市維持觀望態勢。</p>
+</li>
+<li>
+<p><strong>[12-07 22:00]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 11月非農少6千人仍難擋Fed升息！失業率降至4% 美國就業到底好不好？</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月非農就業減少6千人但失業率降至4%，市場預期Fed本周將升息1碼，股債市面臨緊縮壓力與波動。</p>
+</li>
+<li>
+<p><strong>[12-07 22:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Standard of living drops in retirement as emergency savings lag and costs climb</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 退休生活水準下降、應急儲蓄不足與成本攀升的研究，顯示美國基層與退休族群財務壓力仍在，對總體消費動能帶來隱憂。</p>
+</li>
+<li>
+<p><strong>[12-07 21:55]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Trump demands 'giant' Fed rate cut three days before central bank's expected hike - CEO Economy</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普要求Fed大幅降息，正值央行利率決策前夕，干預言論加劇市場對貨幣政策獨立性的討論與匯市波動。</p>
+</li>
+<li>
+<p><strong>[12-07 21:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a ‘Giant’ Fed Rate Cut — MOD - Benzinga</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 川普呼籲Fed進行「巨大」降息，美股期指表現分歧，市場關注政治力對央行獨立性的干擾。</li>
+</ul>
+<h3 id="20">其他（20）</h3>
+<ul>
+<li><strong>[12-07 23:44]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 探討適度飲酒與壽命及財富關係的研究，對金融與資本市場無直接影響。</p>
+</li>
+<li>
+<p><strong>[12-07 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 23:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 特斯拉與SpaceX合併談崩　美股早盤股價暴跌</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 23:20]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> S&amp;P 500 Movers: BE, FTNT - Nasdaq</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 23:13]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Tech wreck drags on Nasdaq, S&amp;P 500 - TradingView</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 23:04]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Treasury Yields Steady Ahead of Fed Rate Decision - JournalArta</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 22:46]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 台指期夜盤震盪逾1000點 陷39K保衛戰 費半崩跌5％</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 烏克蘭攻擊煉油廠 俄副總理：國內燃料市場形勢相當嚴峻</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 22:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 〈美股早盤〉輝達與特斯拉雙雙承壓！那指跌約1% 市場緊盯Fed</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 22:36]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - Oskaloosa Herald</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 22:33]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 要設損剛開盤震盪大- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 22:32]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 台股20倍本益比上看6萬點 張錫：AI進入檢驗期 緊抱龍頭賺耐心財</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Nasdaq Futures Slide on Nvidia, Tesla Headlines - Finviz</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 22:24]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> U.S. Treasury, Eurozone Yields Drop as Dollar Slips Before Fed - JournalArta</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 22:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 22:06]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> What does Bezos investment mean for Liverpool?</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 體育投資新聞，對全球金融、股市與總體經濟無直接影響。</p>
+</li>
+<li>
+<p><strong>[12-07 22:01]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Gold Price Today: Why Gold Prices Are Falling Ahead of Fed Meeting - TradingView</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 21:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 如果回到7年前拿100萬重來，我會強迫自己先學會這8 件事- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-07 21:36]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Stock Market Today: Nasdaq, S&amp;P 500 Futures Slide as Nvidia Leads Chip Stock Sell-Off, Tesla Plunges - Yahoo Finance</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 無</li>
+</ul>
+<hr />
+<h2 id="_5">全部事件</h2>
+<ul>
+<li><strong>[12-07 23:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 美半導體恐缺工近16萬人 社區大學推免學費速成班搶救 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-07 23:51]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says <code>marketwatch</code></li>
+<li><strong>[12-07 23:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Notable ETF Outflow Detected - SPHY - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 23:44]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine. <code>marketwatch</code></li>
+<li><strong>[12-07 23:40]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 筆電變身迷你資料中心 澳洲新創獲 760 萬美元種子輪融資 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-07 23:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nvidia’s stock drops as 10-Q delay raises fresh questions for investors <code>marketwatch</code></li>
+<li><strong>[12-07 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Report calls for government spending transparency <code>bbcbusiness</code></li>
+<li><strong>[12-07 23:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 5 Things Gold Investors Should Watch at the Fed's Final Meeting - U.S. Gold Bureau <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-07 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> A24, the Studio Behind ‘You Can See Everything,’ Raises $400 Million <code>nytbusiness</code></li>
+<li><strong>[12-07 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-07 23:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 特斯拉與SpaceX合併談崩　美股早盤股價暴跌 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-07 23:20]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> S&amp;P 500 Movers: BE, FTNT - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 23:16]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 全球去美元化浪潮升溫 加密貨幣挑戰跨國結算媒介地位 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-07 23:13]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Tech wreck drags on Nasdaq, S&amp;P 500 - TradingView <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 23:13]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: Nasdaq Falls 1.2%, S&amp;P 500 Slips 0.7% as Nvidia and Tesla Drag Ahead of Fed Decision - Around Prague <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq, S&amp;P 500 slip as AI growth worries mount; Tesla tumbles <code>investing-com</code></li>
+<li><strong>[12-07 23:09]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq, S&amp;P 500 slip as AI growth worries mount; Tesla tumbles - marketscreener.com <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 23:09]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> S&amp;P 500 Opens Lower as Nasdaq Leads Tech Selloff on December 7 - 24/7 Wall St. <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> S&amp;P 500 Forecast: SPX falls as AI worries weigh ahead of Fed rate decisions. - FOREX.com <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-07 23:04]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Treasury Yields Steady Ahead of Fed Rate Decision - JournalArta <code>google-news:Treasury yields</code></li>
+<li><strong>[12-07 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> CIA Warns Ukraine War Will Drag On Through Winter - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-07 22:56]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> AI疑慮揮之不去　美股多開低那指跌逾1% <code>yahoo-tw-finance</code></li>
+<li><strong>[12-07 22:56]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 市場重新評估AI前景！美股開盤漲跌互見　那指跌逾1％ <code>yahoo-tw-finance</code></li>
+<li><strong>[12-07 22:55]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 台指期夜盤失守39K！美股4大指數「走勢分歧」 費半重挫4% - TVBS新聞 <code>google-news:台股 收盤</code></li>
+<li><strong>[12-07 22:53]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Sherritt secures C$50M in interim funding to survive Cuba sanctions <code>seekingalpha</code></li>
+<li><strong>[12-07 22:53]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 美股四大指數全數走低！與SpaceX合併案告吹「特斯拉崩12%」 輝達續挫8%、台積電ADR跌5% - Yahoo股市 <code>google-news:台股 大跌</code></li>
+<li><strong>[12-07 22:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 能源成本高漲　調查：歐盟6成受訪民眾坦言購買力下滑 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-07 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 特斯拉與SpaceX合併案告吹、輝達領跌 美股週一開盤下跌 - Yahoo股市 <code>google-news:台股 大跌</code></li>
+<li><strong>[12-07 22:46]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 台指期夜盤震盪逾1000點 陷39K保衛戰 費半崩跌5％ <code>yahoo-tw-stock</code></li>
+<li><strong>[12-07 22:46]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 台指期夜盤急挫逾300點 陷39K保衛戰 費半崩跌5％ <code>yahoo-tw-finance</code></li>
+<li><strong>[12-07 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 烏克蘭攻擊煉油廠 俄副總理：國內燃料市場形勢相當嚴峻 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-07 22:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 〈美股早盤〉輝達與特斯拉雙雙承壓！那指跌約1% 市場緊盯Fed <code>yahoo-tw-stock</code></li>
+<li><strong>[12-07 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation <code>nytbusiness</code></li>
+<li><strong>[12-07 22:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX <code>marketwatch</code></li>
+<li><strong>[12-07 22:36]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - Oskaloosa Herald <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 22:36]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - The Killeen Daily Herald <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Market turmoil hits tech again as Nasdaq slides 1.3% and Tesla tumbles 12% - The Tribune-Democrat <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 22:33]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 要設損剛開盤震盪大- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-07 22:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 網銀新制與穩定幣齊發！金融業拚造護國群山- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-07 22:32]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 台股20倍本益比上看6萬點 張錫：AI進入檢驗期 緊抱龍頭賺耐心財 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-07 22:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> U.S. Diesel Prices Dip Below $5.50 for First Time Since August - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-07 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Rand steadies, eyes on US Fed, inflation - thenational.co.za <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-07 22:29]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares <code>nytbusiness</code></li>
+<li><strong>[12-07 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Nasdaq Futures Slide on Nvidia, Tesla Headlines - Finviz <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 22:24]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> U.S. Treasury, Eurozone Yields Drop as Dollar Slips Before Fed - JournalArta <code>google-news:Treasury yields</code></li>
+<li><strong>[12-07 22:23]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 馬斯克世紀合併案告吹！特斯拉盤前重挫11％、台指期夜盤失守39K <code>yahoo-tw-stock</code></li>
+<li><strong>[12-07 22:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Gold retreats from two-week high; Fed rate decision in focus - Reuters <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-07 22:20]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - StreetInsider <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 22:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Wall Street Futures Fall Sharply as Tesla and Nvidia Decline Ahead of Federal Reserve Rate Decision: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-07 22:15]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - Yahoo Finance <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 22:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq Futures Slide on Nvidia, Tesla Headlines - Schaeffer's Investment Research <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 22:15]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St. <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 22:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 台灣石化業寒冬？知名化工廠驚傳裁員　政府親揭背後真相 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-07 22:06]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> What does Bezos investment mean for Liverpool? <code>bbcbusiness</code></li>
+<li><strong>[12-07 22:03]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 12/07台股盤後解析｜史上第4大收盤跌點，AI權值失守引爆全面性賣壓 - 聚財網 <code>google-news:台股 收盤</code></li>
+<li><strong>[12-07 22:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 網銀金融資安連環爆 金管會：強化生物辨識、簡訊OTP明年第1季底起漸退場 - 台灣好新聞 <code>google-news:金管會</code></li>
+<li><strong>[12-07 22:01]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Gold Price Today: Why Gold Prices Are Falling Ahead of Fed Meeting - TradingView <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-07 22:00]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 11月非農少6千人仍難擋Fed升息！失業率降至4% 美國就業到底好不好？ <code>yahoo-tw-stock</code></li>
+<li><strong>[12-07 22:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Standard of living drops in retirement as emergency savings lag and costs climb <code>marketwatch</code></li>
+<li><strong>[12-07 22:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Penguin Solutions 推出支援 DDR4 的 CXL 記憶體擴充卡 協助緩解 AI 資料中心記憶體短缺 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-07 21:59]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 買在高點，跌到谷底- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-07 21:58]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 市場震盪、AI支出狂燒 高盛策略師：雲端巨頭憑什麼相對抗震？ <code>yahoo-tw-stock</code></li>
+<li><strong>[12-07 21:55]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Trump demands 'giant' Fed rate cut three days before central bank's expected hike - CEO Economy <code>google-news:central bank policy</code></li>
+<li><strong>[12-07 21:55]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq, S&amp;P 500 set for lower open on AI growth concerns; Tesla slides - Yahoo Finance <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 21:53]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - Investing.com <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 21:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> U.S. yields  steady after recent surge; braces for Fed and supply test <code>investing-com</code></li>
+<li><strong>[12-07 21:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff - Investing.com UK <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 21:50]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Taiwan Strait looms as shipping’s next geopolitical tinderbox - Lloyd's List <code>google-news:Taiwan strait</code></li>
+<li><strong>[12-07 21:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’ <code>marketwatch</code></li>
+<li><strong>[12-07 21:46]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> South African rand firms as focus turns to Fed rates decision - Reuters <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-07 21:46]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Dow Jones, Nasdaq, S&amp;P 500 weekly preview: Fed decision looms after AI-led selloff <code>investing-com</code></li>
+<li><strong>[12-07 21:44]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 【公告】P15兆豐銀2訂於12月8日起發行買賣 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-07 21:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 如果回到7年前拿100萬重來，我會強迫自己先學會這8 件事- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-07 21:42]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 與SpaceX世紀合併案破局！ 特斯拉盤前重挫11％ 台指期夜盤翻黑失守39K <code>yahoo-tw-finance</code></li>
+<li><strong>[12-07 21:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: Dow, S&amp;P 500, Nasdaq Futures Mixed After Trump Calls for a ‘Giant’ Fed Rate Cut — MOD - Benzinga <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 21:36]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Stock Market Today: Nasdaq, S&amp;P 500 Futures Slide as Nvidia Leads Chip Stock Sell-Off, Tesla Plunges - Yahoo Finance <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 21:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq, S&amp;P 500 futures fall on AI concerns before Fed meet; Tesla slides - Kitco <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-07 21:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Gold, silver price outlook: Can the recent rebound continue? Key levels to watch as Fed decision, US inflation data loom - Livemint <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-07 21:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- AI助攻半導體封測業營收創高，大廠擴充產能- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-07 21:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Gold (XAUUSD) Price Forecast: Can the Rebound Survive the Fed and CPI? - FXEmpire <code>google-news:inflation CPI</code></li>
+</ul>
+    </article>
+  
+</div>
+<footer>由金融情報系統自動發佈 · 僅供參考，不構成投資建議</footer>
+<script>
+const WEEK = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function nowParts(tz){
+  const p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', month: 'short',
+    day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  }).formatToParts(new Date()).forEach(x => p[x.type] = x.value);
+  return p;
+}
+function marketOpen(tz, open, close){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  return wd>=1 && wd<=5 && m>=open && m<close;
+}
+// Taiwan index-futures night session 15:00 -> next-day 05:00 (crosses midnight):
+// 15:00-24:00 Mon-Fri, plus 00:00-05:00 Tue-Sat (Sat 00:00-05:00 is Fri night session).
+function nightOpen(tz){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  if (m >= 5*60 && m < 15*60) return false;   // 05:00-15:00 recess
+  if (m >= 15*60) return wd >= 1 && wd <= 5;   // 15:00-24:00 Mon-Fri
+  return wd >= 2 && wd <= 6;                   // 00:00-05:00 Tue-Sat
+}
+function pad(n){ return String(n).padStart(2,'0'); }
+function setMkt(id, open, label){
+  const el = document.getElementById(id);
+  el.className = 'mkt ' + (open ? 'open' : 'closed');
+  el.textContent = (label ? label + ' ' : '') + (open ? '開盤中' : '未開盤');
+}
+function tick(){
+  const tw = nowParts('Asia/Taipei');
+  const ny = nowParts('America/New_York');
+  document.getElementById('clk-tw').textContent = pad(tw.hour)+':'+pad(tw.minute)+':'+pad(tw.second);
+  document.getElementById('clk-ny').textContent = pad(ny.hour)+':'+pad(ny.minute)+':'+pad(ny.second);
+  // Taiwan: TWSE weighted index 09:00-13:30; TX futures day 08:45-13:45; TX night 15:00-05:00
+  setMkt('tw-idx',  marketOpen('Asia/Taipei', 9*60, 13*60+30), '加權');
+  setMkt('tx-day',  marketOpen('Asia/Taipei', 8*60+45, 13*60+45), '期日盤');
+  setMkt('tx-night', nightOpen('Asia/Taipei'), '期夜盤');
+  // US: regular session 09:30-16:00 ET; after-hours 16:00-20:00 ET
+  setMkt('ny-mkt',  marketOpen('America/New_York', 9*60+30, 16*60), '美股');
+  setMkt('ny-night', marketOpen('America/New_York', 16*60, 20*60), '美股夜');
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
