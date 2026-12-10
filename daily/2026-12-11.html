@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日報告 2026-12-11</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; margin: 0;
+         background: #f5f6f8; color: #1c1e21; line-height: 1.7; }
+  header { background: #1b2a4a; color: #fff; padding: 14px 24px;
+           display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  header nav a { color: #cdd8ee; text-decoration: none; margin-left: 14px; font-size: 14px; }
+  header nav a:hover, header nav a.active { color: #fff; text-decoration: underline; }
+  #clock { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 13px; }
+  .clk { background: rgba(255,255,255,.08); border-radius: 6px; padding: 4px 10px; }
+  .clk-city { color: #9fb0cf; margin-right: 6px; }
+  .clk-time { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .mkt { margin-left: 8px; font-size: 12px; padding: 1px 7px; border-radius: 9px; }
+  .mkt.open { background: #2e7d32; color: #fff; }
+  .mkt.closed { background: #5a6474; color: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px; }
+  .card { background: #fff; border-radius: 8px; padding: 18px 22px; margin: 14px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .card h3 { margin: 0 0 6px; }
+  .card a { color: #1b2a4a; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  .muted { color: #666; font-size: 13px; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px;
+           color: #fff; margin-left: 6px; }
+  .b-daily { background: #2e7d32; }
+  .b-deep { background: #b45309; }
+  .day-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .day-nav a { font-size: 13px; padding: 3px 10px; background: #e8ecf3; border-radius: 12px;
+               color: #33415c; text-decoration: none; }
+  .day-nav a:hover { background: #d2dbea; }
+  article.card { line-height: 1.15; }
+  article.card p { margin: 3px 0; }
+  article.card ul, article.card ol { margin: 3px 0 6px; padding-left: 22px; }
+  article.card h1, article.card h2, article.card h3 { padding-bottom: 4px; }
+  article.card h1, article.card h2 { border-bottom: 2px solid #33415c; }
+  article.card h1 { font-size: 30px; margin-top: 8px; }
+  article.card h2 { font-size: 23px; margin-top: 12px; color: #1b2a4a;
+        border-left: 6px solid #1459c8; padding-left: 12px; }
+  article.card h3 { font-size: 19px; margin-top: 10px; color: #24365c;
+        background: #eef4fb; border-radius: 6px; padding: 4px 12px; }
+  article.card h4 { font-size: 17px; margin-top: 18px; color: #145c3a;
+        background: #e8f5ee; border-left: 4px solid #2e7d32;
+        padding: 5px 10px; border-radius: 4px; }
+  article.card h5 { font-size: 15px; margin-top: 14px; color: #4a5568;
+        font-weight: 600; }
+  article.card h4, article.card h5 { margin-bottom: 2px; }
+  article.card strong { font-weight: 700; }
+  article.card blockquote { border-left: 4px solid #9fb0cf; margin: 4px 0;
+        padding: 2px 12px; color: #4a5568; background: #f4f6fa; }
+  article.card hr { border: none; border-top: 1px dashed #c3ccdb; margin: 12px 0; }
+  article.card code { background: #eef0f4; padding: 1px 5px; border-radius: 4px;
+        font-size: 14px; font-family: Consolas, monospace; }
+  article.card pre { background: #1b2a4a; color: #e6ecf7; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  article.card pre code { background: transparent; color: inherit; padding: 0; }
+  article.card table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  article.card th, article.card td { border: 1px solid #d8dce3; padding: 6px 10px; }
+  article.card th { background: #eef1f6; }
+  article.card a { color: #1459c8; }
+  footer { text-align: center; color: #999; font-size: 12px; padding: 20px; }
+</style>
+</head>
+<body>
+  <header>
+  <h1>金融情報系統報告</h1>
+  <nav>
+    <a href="../index.html" class="">首頁</a>
+    <a href="../calendar.html" class="">行事曆</a>
+    <a href="../daily/2026-12-11.html" class="active">最新每日</a>
+    <a href="../deep/2026-12-10-am.html" class="">最新深度</a>
+  </nav>
+  <div id="clock">
+    <span class="clk"><span class="clk-city">台北</span><span class="clk-time" id="clk-tw">--:--:--</span><span class="mkt closed" id="tw-idx">…</span><span class="mkt closed" id="tx-day">…</span><span class="mkt closed" id="tx-night">…</span></span>
+    <span class="clk"><span class="clk-city">紐約</span><span class="clk-time" id="clk-ny">--:--:--</span><span class="mkt closed" id="ny-mkt">…</span><span class="mkt closed" id="ny-night">…</span></span>
+  </div>
+</header>
+<div class="wrap">
+  
+    <div class="day-nav">
+      <a href="../index.html">← 首頁</a>
+      
+        
+        <a href="../daily/2026-12-11.html">2026-12-11</a>
+        
+        <a href="../daily/2026-12-10.html">2026-12-10</a>
+        
+        <a href="../daily/2026-12-09.html">2026-12-09</a>
+        
+        <a href="../daily/2026-12-08.html">2026-12-08</a>
+        
+        <a href="../daily/2026-12-07.html">2026-12-07</a>
+        
+        <a href="../daily/2026-12-06.html">2026-12-06</a>
+        
+        <a href="../daily/2026-12-05.html">2026-12-05</a>
+        
+        <a href="../daily/2026-12-04.html">2026-12-04</a>
+        
+        <a href="../daily/2026-12-03.html">2026-12-03</a>
+        
+        <a href="../daily/2026-12-02.html">2026-12-02</a>
+        
+        <a href="../daily/2026-12-01.html">2026-12-01</a>
+        
+        <a href="../daily/2026-11-30.html">2026-11-30</a>
+        
+        <a href="../daily/2026-11-29.html">2026-11-29</a>
+        
+        <a href="../daily/2026-11-28.html">2026-11-28</a>
+        
+        <a href="../daily/2026-11-27.html">2026-11-27</a>
+        
+        <a href="../daily/2026-11-26.html">2026-11-26</a>
+        
+        <a href="../daily/2026-11-25.html">2026-11-25</a>
+        
+        <a href="../daily/2026-11-24.html">2026-11-24</a>
+        
+        <a href="../daily/2026-11-23.html">2026-11-23</a>
+        
+        <a href="../daily/2026-11-22.html">2026-11-22</a>
+        
+        <a href="../daily/2026-11-21.html">2026-11-21</a>
+        
+        <a href="../daily/2026-11-20.html">2026-11-20</a>
+        
+        <a href="../daily/2026-11-19.html">2026-11-19</a>
+        
+        <a href="../daily/2026-11-18.html">2026-11-18</a>
+        
+        <a href="../daily/2026-11-17.html">2026-11-17</a>
+        
+        <a href="../daily/2026-11-16.html">2026-11-16</a>
+        
+        <a href="../daily/2026-11-15.html">2026-11-15</a>
+        
+        <a href="../daily/2026-11-14.html">2026-11-14</a>
+        
+        <a href="../daily/2026-11-13.html">2026-11-13</a>
+        
+        <a href="../daily/2026-11-12.html">2026-11-12</a>
+        
+        <a href="../daily/2026-11-11.html">2026-11-11</a>
+        
+        <a href="../daily/2026-11-10.html">2026-11-10</a>
+        
+        <a href="../daily/2026-11-09.html">2026-11-09</a>
+        
+        <a href="../daily/2026-11-08.html">2026-11-08</a>
+        
+        <a href="../daily/2026-11-07.html">2026-11-07</a>
+        
+        <a href="../daily/2026-11-06.html">2026-11-06</a>
+        
+        <a href="../daily/2026-11-05.html">2026-11-05</a>
+        
+        <a href="../daily/2026-11-04.html">2026-11-04</a>
+        
+        <a href="../daily/2026-11-03.html">2026-11-03</a>
+        
+        <a href="../daily/2026-11-02.html">2026-11-02</a>
+        
+        <a href="../daily/2026-11-01.html">2026-11-01</a>
+        
+        <a href="../daily/2026-10-31.html">2026-10-31</a>
+        
+        <a href="../daily/2026-10-30.html">2026-10-30</a>
+        
+        <a href="../daily/2026-10-29.html">2026-10-29</a>
+        
+        <a href="../daily/2026-10-28.html">2026-10-28</a>
+        
+        <a href="../daily/2026-10-27.html">2026-10-27</a>
+        
+        <a href="../daily/2026-10-26.html">2026-10-26</a>
+        
+        <a href="../daily/2026-10-25.html">2026-10-25</a>
+        
+        <a href="../daily/2026-10-24.html">2026-10-24</a>
+        
+        <a href="../daily/2026-10-23.html">2026-10-23</a>
+        
+        <a href="../daily/2026-10-22.html">2026-10-22</a>
+        
+        <a href="../daily/2026-10-21.html">2026-10-21</a>
+        
+        <a href="../daily/2026-10-20.html">2026-10-20</a>
+        
+        <a href="../daily/2026-10-19.html">2026-10-19</a>
+        
+        <a href="../daily/2026-10-18.html">2026-10-18</a>
+        
+        <a href="../daily/2026-10-17.html">2026-10-17</a>
+        
+        <a href="../daily/2026-10-16.html">2026-10-16</a>
+        
+        <a href="../daily/2026-10-15.html">2026-10-15</a>
+        
+        <a href="../daily/2026-10-14.html">2026-10-14</a>
+        
+        <a href="../daily/2026-10-13.html">2026-10-13</a>
+        
+        <a href="../daily/2026-10-12.html">2026-10-12</a>
+        
+        <a href="../daily/2026-10-11.html">2026-10-11</a>
+        
+        <a href="../daily/2026-10-10.html">2026-10-10</a>
+        
+        <a href="../daily/2026-10-09.html">2026-10-09</a>
+        
+        <a href="../daily/2026-10-08.html">2026-10-08</a>
+        
+        <a href="../daily/2026-10-07.html">2026-10-07</a>
+        
+        <a href="../daily/2026-10-06.html">2026-10-06</a>
+        
+        <a href="../daily/2026-10-05.html">2026-10-05</a>
+        
+        <a href="../daily/2026-10-04.html">2026-10-04</a>
+        
+        <a href="../daily/2026-10-03.html">2026-10-03</a>
+        
+        <a href="../daily/2026-10-02.html">2026-10-02</a>
+        
+        <a href="../daily/2026-10-01.html">2026-10-01</a>
+        
+        <a href="../daily/2026-09-30.html">2026-09-30</a>
+        
+        <a href="../daily/2026-09-29.html">2026-09-29</a>
+        
+        <a href="../daily/2026-09-28.html">2026-09-28</a>
+        
+        <a href="../daily/2026-09-27.html">2026-09-27</a>
+        
+        <a href="../daily/2026-09-26.html">2026-09-26</a>
+        
+        <a href="../daily/2026-09-25.html">2026-09-25</a>
+        
+        <a href="../daily/2026-09-24.html">2026-09-24</a>
+        
+        <a href="../daily/2026-09-23.html">2026-09-23</a>
+        
+        <a href="../daily/2026-09-22.html">2026-09-22</a>
+        
+        <a href="../daily/2026-09-21.html">2026-09-21</a>
+        
+        <a href="../daily/2026-09-20.html">2026-09-20</a>
+        
+        <a href="../daily/2026-09-19.html">2026-09-19</a>
+        
+        <a href="../daily/2026-09-18.html">2026-09-18</a>
+        
+        <a href="../daily/2026-09-17.html">2026-09-17</a>
+        
+        <a href="../daily/2026-09-16.html">2026-09-16</a>
+        
+        <a href="../daily/2026-09-15.html">2026-09-15</a>
+        
+        <a href="../daily/2026-09-14.html">2026-09-14</a>
+        
+        <a href="../daily/2026-09-13.html">2026-09-13</a>
+        
+        <a href="../daily/2026-09-12.html">2026-09-12</a>
+        
+        <a href="../daily/2026-09-11.html">2026-09-11</a>
+        
+        <a href="../daily/2026-09-10.html">2026-09-10</a>
+        
+        <a href="../daily/2026-09-09.html">2026-09-09</a>
+        
+        <a href="../daily/2026-09-08.html">2026-09-08</a>
+        
+        <a href="../daily/2026-09-07.html">2026-09-07</a>
+        
+        <a href="../daily/2026-09-06.html">2026-09-06</a>
+        
+        <a href="../daily/2026-09-05.html">2026-09-05</a>
+        
+        <a href="../daily/2026-09-04.html">2026-09-04</a>
+        
+        <a href="../daily/2026-09-03.html">2026-09-03</a>
+        
+        <a href="../daily/2026-09-02.html">2026-09-02</a>
+        
+        <a href="../daily/2026-09-01.html">2026-09-01</a>
+        
+        <a href="../daily/2026-08-31.html">2026-08-31</a>
+        
+        <a href="../daily/2026-08-30.html">2026-08-30</a>
+        
+        <a href="../daily/2026-08-29.html">2026-08-29</a>
+        
+        <a href="../daily/2026-08-28.html">2026-08-28</a>
+        
+        <a href="../daily/2026-08-27.html">2026-08-27</a>
+        
+        <a href="../daily/2026-08-26.html">2026-08-26</a>
+        
+        <a href="../daily/2026-08-25.html">2026-08-25</a>
+        
+        <a href="../daily/2026-08-24.html">2026-08-24</a>
+        
+        <a href="../daily/2026-08-23.html">2026-08-23</a>
+        
+        <a href="../daily/2026-08-22.html">2026-08-22</a>
+        
+        <a href="../daily/2026-08-21.html">2026-08-21</a>
+        
+        <a href="../daily/2026-08-20.html">2026-08-20</a>
+        
+        <a href="../daily/2026-08-19.html">2026-08-19</a>
+        
+        <a href="../daily/2026-08-18.html">2026-08-18</a>
+        
+        <a href="../daily/2026-08-17.html">2026-08-17</a>
+        
+        <a href="../daily/2026-08-16.html">2026-08-16</a>
+        
+        <a href="../daily/2026-08-15.html">2026-08-15</a>
+        
+        <a href="../daily/2026-08-14.html">2026-08-14</a>
+        
+        <a href="../daily/2026-08-13.html">2026-08-13</a>
+        
+        <a href="../daily/2026-08-12.html">2026-08-12</a>
+        
+        <a href="../daily/2026-08-11.html">2026-08-11</a>
+        
+        <a href="../daily/2026-08-10.html">2026-08-10</a>
+        
+        <a href="../daily/2026-08-09.html">2026-08-09</a>
+        
+        <a href="../daily/2026-08-08.html">2026-08-08</a>
+        
+        <a href="../daily/2026-08-07.html">2026-08-07</a>
+        
+        <a href="../daily/2026-08-06.html">2026-08-06</a>
+        
+        <a href="../daily/2026-08-05.html">2026-08-05</a>
+        
+        <a href="../daily/2026-08-04.html">2026-08-04</a>
+        
+        <a href="../daily/2026-08-03.html">2026-08-03</a>
+        
+        <a href="../daily/2026-08-02.html">2026-08-02</a>
+        
+      
+    </div>
+    <article class="card">
+      <div class="muted">2026-12-11
+        <span class="badge b-daily">
+          每日報告
+        </span>
+      </div>
+      <h1 id="2026-12-11">金融重點報告 2026-12-11</h1>
+<blockquote>
+<p>產出時間: 2026-12-11 00:21（台灣時間）
+資料截止: 12-10 23:56（收錄庫最新事件，若久久未前進代表蒐集上游疑中斷）
+品質儀表板: 資料新鮮度 ≤29min | 去重率 28.6% | 最大來源佔 17.4% | 驗證覆蓋 25.6% | ⚠️疑似誤殺 189
+本報告由 AI 自動生成，僅供參考，不構成投資建議。</p>
+</blockquote>
+<h2 id="_1">🆕 本次新增事件（置頂：最新產出）</h2>
+<blockquote>
+<p>本次新增 <strong>60 筆</strong>，重要 45 筆</p>
+</blockquote>
+<p><strong>重要事件（severity ≥ 1）</strong>：</p>
+<ul>
+<li><strong>[12-10 23:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> IBM sees $30 billion in annual quantum revenue potential within a decade <code>cnbc</code></li>
+<li><strong style="color:#174ea6">影響</strong>: IBM公布量子運算長期營收潛力，增添科技股題材，對整體美股大盤影響有限。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>IBM</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:52]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> U.S. stocks are lower as consumer inflation proves persistent <code>seekingalpha</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國公布11月CPI通膨數據顯示黏著度高，引發聯準會持續鷹派疑慮，美股走低。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ,DIA</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:40]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> 元大看盤室／台股感覺多頭不夠強 為何？Fed升息一碼！關鍵在『明年續鷹』 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Fed續採鷹派立場，台股多頭力道受抑，市場擔憂資金成本維持高檔影響科技股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,台股</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> Mapping Nvidia's China problem: A visualization from the indictments <code>cnbc</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達晶片流向中國的調查與地緣政治風波浮現，增添供應鏈與合規風險。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 駐星代表童振源：台積電Q3市占74％創新高  一強主導格局鮮明 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: TrendForce統計顯示台積電Q3市占率達74%創新高，彰顯其在晶圓代工市場的絕對主導地位，對台股半導體類股具正面支撐。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:08]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 美國通膨數據再引發升息預期　華爾街股市開低 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI年增3.7%、月減0.1%，數據高於預期盲點，激化Fed升息預期，華爾街股市開低。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites <code>cnbc</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 亞馬遜(AMZN)尋求供應商多元化，攜手Relativity Space發射次世代網際網路衛星，強化衛星通訊布局。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>AMZN</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:25]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> Inflation Data Ignites Rate-Hike Expectations as US Stocks Open Lower, Dow Falls More Than 400 Points - BigGo Finance <code>google-news:US CPI inflation data</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據公布，引發聯準會升息預期，美股開低，道瓊下跌逾400點，債市賣壓湧現，殖利率走高。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,道瓊斯</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:20]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 11月CPI：聯準會升息之際 通膨仍居高不下 - 新聞與統計 - IndexBox <code>google-news:美國 CPI 通膨</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 11月CPI顯示通膨居高不下，加劇市場對聯準會進一步升息的擔憂，打擊股債雙市表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Three Reasons Why US Stock Market Is Crashing: Dow Plunges 1,000 Points, Nasdaq Sinks 1.5% - NDTV Profit <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股受通膨與利率擔憂衝擊重挫，道瓊大跌千點，納指下跌1.5%，市場恐慌情緒升溫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DIA,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Why Cooling US Inflation Failed to Lift Nasdaq and S&amp;P 500 Futures - Investing.com <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 通膨降溫力道不足以支撐科技股期貨與標普500期貨，市場情緒轉趨保守，指數承壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>QQQ,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][negative]</strong> Rystad Sees Global LNG Output Jumping 66 Million Tonnes in 2027 - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 預期2027年全球LNG產量大增6600萬噸，對能源價格形成長期供給壓力。</p>
+</li>
+<li>
+<p><strong>[12-10 23:41]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> Consumer Price Index: Inflation at 3.7% in November - Advisor Perspectives <code>google-news:inflation CPI</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI消費者物價指數報3.7%，高於市場預期，確認通膨頑固，打擊降息預期。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:36]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[匯市][positive]</strong> Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets - Bloomberg.com <code>google-news:inflation CPI</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國勞工部公布11月CPI數據後，市場對升息預期升溫，推動美元指數飆升至20個月高點，對非美貨幣與新興市場資產造成壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][neutral]</strong> Russia's Baltic Crude Oil Exports Rise 7.3% as Refining Slumps - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄羅斯波羅的海原油出口因煉油量下滑而增加7.3%，對國際油價供給面產生輕微調節，但未造成劇烈波動。</p>
+</li>
+<li>
+<p><strong>[12-10 23:26]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> NEC Director Kevin Hassett on November CPI: ‘This is a fantastic inflation number’ - CNBC <code>google-news:inflation CPI</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國勞工部公布11月CPI數據，NEC主任Kevin Hassett稱之為fantastic inflation number，舒緩通膨焦慮，帶動美股風險偏好。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:25]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> Cooler inflation data 'a welcome breather', but Fed pressure remains - InvestmentNews <code>google-news:inflation CPI</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI等通膨數據降溫提供喘息機會，但市場對聯準會的壓力仍在，公債殖利率與股市面臨多空交織。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,US10Y</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:15]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Stock Market Today: Major Indexes Slide as CPI Report Shows Continued Inflation Pressure; Nvidia Shares Drop - Investopedia <code>google-news:inflation CPI</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: CPI報告顯示通膨壓力持續，美股主要指數全面下滑，輝達(NVDA)股價同步走跌。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> Retirees Can Lock In Treasury Yields of 5.31% for 30 Years, but There’s a Trade-Off - 24/7 Wall St. <code>google-news:Treasury yields</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 30年期美債殖利率達5.31%，提供退休族群高固定收益選擇，吸引資金配置債市。</p>
+</li>
+<li>
+<p><strong>[12-10 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> Putin backs central bank chief staying on to handle war-hit economy - The Mighty 790 KFGO <code>google-news:central bank policy</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄羅斯總統普丁支持央行總裁留任以應對戰時經濟，對整體國際金融市場影響有限，主要影響俄國國內經濟政策穩定。</p>
+</li>
+<li>
+<p><strong>[12-10 23:26]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> Turkish central bank keeps key rate at 36%, notes weakening domestic demand | Gulf Times - Gulf Times <code>google-news:central bank policy</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 土耳其央行維持基準利率於36%不變，並指出國內需求減弱，對全球宏觀市場連動性低，主要影響土耳其國內債匯市。</p>
+</li>
+<li>
+<p><strong>[12-10 23:05]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[債市][negative]</strong> 10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC <code>google-news:Treasury yields</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 通膨僵固使利率風險居高不下，市場甚至討論美國10年期公債殖利率觸及6%的可能性，債市面臨極大拋售壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>US10Y</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:13]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 結合美國11月CPI與聯準會升息預期，美股道瓊跌破5萬點，AI融資憂慮與通膨壓力重創華爾街信心，連動台股電子權值股面臨修正壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,2330,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Why is NVIDIA stock sliding today? <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: NVIDIA股價下滑加劇科技股賣壓，拖累整體半導體族群表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:12]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> S&amp;P 500, Dow fall as rate-hike bets build; Broadcom-led chip gains cap losses <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 聯準會升息預期升溫與輝達警訊夾擊，美股主指下跌，僅博通(Broadcom)等少數晶片股逆勢支撐，減緩跌幅。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>AVGO,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[匯市][negative]</strong> Bitcoin dips to $47k as post-Fed rebound stalls; Inflation data edges lower <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據與Fed升息後續效應使比特幣跌回4.7萬美元，風險資產普遍承壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:02]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> 美股開盤道瓊重挫逾500點！台指期夜盤搭上過山車黑翻紅 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI月減0.1%為今年首見下降，核心CPI年增2.9%符合預期，但通膨高位使美股早盤分歧。</p>
+</li>
+<li>
+<p><strong>[12-10 22:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 美11月CPI年增符預期！美股早盤漲跌互見 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美11月CPI年增符預期但未能激勵美股，早盤漲跌互見，市場焦點轉向輝達執行長國會閉門聽證會。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 美股早盤／通膨仍偏高但博通財報傳佳音費半回神| 全球財經| 全球 - UDN <code>google-news:美國 CPI 通膨</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI通膨仍偏高，但博通財報傳佳音激勵費半回神，美股早盤震盪。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:00]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> CPI report today: November’s inflation reading has failed to take the pressure off the Fed — live updates - MarketWatch <code>google-news:US CPI inflation data</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 11月CPI通膨數據未能減輕聯準會的降息壓力，市場對高利率環境保持戒心。</p>
+</li>
+<li>
+<p><strong>[12-10 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> 標題 : 油價回升衝擊市場！中東油輪遭襲風險抵銷供應利空，布蘭特重返90美元關卡 - CMoney投資網誌 <code>google-news:油價</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東油輪遭襲地緣政治風險升溫，抵銷供應利空，推升布蘭特原油重返90美元，加劇通膨壓力。</p>
+</li>
+<li>
+<p><strong>[12-10 23:06]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> November CPI: Gas Price Down But Core Services Comes in Warm - Jared Bernstein | Substack <code>google-news:inflation CPI</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI雖受汽油價格下跌影響，但核心服務通膨表現仍溫熱(warm)，強化聯準會鷹派立場與升息預期。</p>
+</li>
+<li>
+<p><strong>[12-10 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][positive]</strong> Canada Commodities: Crude Oil Prices Edge Higher Mid-Morning Thursday - marketscreener.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 加拿大原油價格在週四中場微幅走高，商品市場受到部分供應面干擾支撐。</p>
+</li>
+<li>
+<p><strong>[12-10 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> Iran Shuts Down Public Institutions as Energy Crisis Deepens - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 伊朗因能源危機加劇而關閉公共機構，凸顯中東能源供應與基礎設施的不穩定性。</p>
+</li>
+<li>
+<p><strong>[12-10 23:11]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> The Fed rate hike means for credit cards, mortgages and savings - USA Today <code>google-news:Federal Reserve rate decision</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 聯準會升息直接推升信用卡、房貸與儲蓄利率，加重美國消費者與企業財務負擔，壓抑消費動能與房市。</p>
+</li>
+<li>
+<p><strong>[12-10 23:04]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[地緣政治][neutral]</strong> Putin backs central bank chief staying on to handle war-hit economy - Internazionale <code>google-news:central bank policy</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄羅斯總統普丁支持央行總裁留任以應對戰時經濟，對全球金融市場直接影響有限。</p>
+</li>
+<li>
+<p><strong>[12-10 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> 輝達財報來了！台股漲246點 台積電小跌5元 - 東森新聞 <code>google-news:台股 大漲</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台股在輝達財報前夕漲246點，台積電小跌5元，顯示資金在大盤輪動中保持韌性。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-10 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 美股開盤慘綠！3大指數走跌 道瓊下挫逾424點 - Yahoo股市 <code>google-news:台股 大跌</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 受美國通膨數據與市場觀望情緒影響，美股開盤三大指數走跌，道瓊下挫逾424點。</p>
+</li>
+<li>
+<p><strong>[12-10 22:55]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[匯市][negative]</strong> Japanese Yen weakens as US CPI data validates Fed’s restrictive policy stance - www.tmgm.com <code>google-news:US CPI inflation data</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據公布，確認聯準會維持緊縮立場，美元走強壓抑日圓等非美貨幣持續走弱。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,日圓</code></p>
+</li>
+<li>
+<p><strong>[12-10 22:54]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Gatwick Airport announces £7bn investment <code>bbcbusiness</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 蓋特威機場宣布70億英鎊投資，為史上最大規模，對英國地區基礎建設與相關供應鏈帶來正面助益。</p>
+</li>
+<li>
+<p><strong>[12-10 22:53]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[匯市][negative]</strong> US CPI data affirms Fed’s restrictive policy stance as Japanese Yen retreats - www.tmgm.com <code>google-news:inflation CPI</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI證實聯準會將維持限制性貨幣政策，導致日圓再度走跌。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,日圓</code></p>
+</li>
+<li>
+<p><strong>[12-10 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> US CPI eases but broad inflation pressures likely to keep Fed on rate-hike path - Invezz <code>google-news:inflation CPI</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI雖溫和但通膨壓力廣泛，市場對聯準會未來政策路徑保持警戒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-10 22:48]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[匯市][negative]</strong> Japanese Yen weakens as US CPI data validates Fed’s restrictive policy stance - FXStreet <code>google-news:inflation CPI</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據出爐驗證聯準會緊縮政策，美元支撐下日圓走貶。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,日圓</code></p>
+</li>
+<li>
+<p><strong>[12-10 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][neutral]</strong> U.S. stocks are mixed as consumer inflation proves persistent - TradingView <code>google-news:inflation CPI</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國消費者通膨顯示持續性，美股早盤表現分歧，反映市場對利率路徑的拉鋸。</p>
+</li>
+<li>
+<p><strong>[12-10 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][neutral]</strong> 美股早盤／美國11月CPI符預期！四大指數漲跌各半 博通大漲6.8%、台積電ADR小跌0.4% - FTNN 新聞網 <code>google-news:台股 大跌</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI符合預期，美股早盤四大指數漲跌互見，博通大漲帶動半導體，台積電ADR小跌。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>TSM,AVGO,2330</code></li>
+</ul>
+<p><strong>其他同時段收錄（未分析，共 15 筆）</strong>：</p>
+<ul>
+<li><strong>[12-10 23:32]</strong> Woman claims £12m lottery prize after ticket thrown in bin（<code>bbcbusiness</code>）</li>
+<li><strong>[12-10 22:47]</strong> What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge（<code>cnbc</code>）</li>
+<li><strong>[12-10 22:42]</strong> 「他不想跟理事會對著幹」 川普不滿 Fed 升息仍替華許緩頰（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-10 22:45]</strong> Stock market today: Dow slides, Nasdaq rises with CPI inflation report, Jensen Huang's congressional hearing in focus - Yahoo Finance（<code>google-news:inflation CPI</code>）</li>
+<li><strong>[12-10 23:00]</strong> Millions of taxpayers still haven’t received their refunds this year, just weeks before the new filing season starts（<code>marketwatch</code>）</li>
+<li><strong>[12-10 22:53]</strong> 逾半消費者靠AI輔助購物 零售業搜尋排名優勢面臨洗牌（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-10 22:49]</strong> 資安股齊亮燈卻藏地雷？專家點名2大選股方向：守住獲利（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-10 22:43]</strong> 快訊》台指期夜盤急殺350點 CPI難改升息路徑 道指狠摔500點（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-10 22:42]</strong> 〈美股早盤〉Fed剛升息市場又承壓！CPI難讓投資人安心 主要指數漲跌互現 - 鉅亨網（<code>google-news:美國 CPI 通膨</code>）</li>
+<li><strong>[12-10 22:51]</strong> November CPI inflation rating edges lower as energy costs fall - Quartz（<code>google-news:inflation CPI</code>）</li>
+<li><strong>[12-10 22:50]</strong> Why A Hot November Core CPI Tees Up A January Fed Rate Hike - Seeking Alpha（<code>google-news:inflation CPI</code>）</li>
+<li><strong>[12-10 22:47]</strong> US CPI eases but broad inflation pressures likely to keep Fed on rate-hike path - Invezz（<code>google-news:inflation CPI</code>）</li>
+<li><strong>[12-10 22:45]</strong> Consumer prices dip in November but remain elevated over the last year, CPI report shows - Fox Business（<code>google-news:inflation CPI</code>）</li>
+<li><strong>[12-10 22:43]</strong> US CPI Falls In November As Gas Prices Tumble — Bullard Says Decision On January Fed Rate Hike A ‘Close Call’ - TradingView（<code>google-news:inflation CPI</code>）</li>
+<li><strong>[12-10 22:49]</strong> 快訊／美股4大指數漲跌互見！道瓊跌537點 那指、費半逆勢翻紅 - TVBS新聞（<code>google-news:台股 大漲</code>）</li>
+</ul>
+<hr />
+<h2 id="_2">市場行情快照</h2>
+<pre><code>加權指數            38,880.12    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.64%
+台積電              2,110.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.47%
+鴻海                 213.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.16%
+聯發科              3,795.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+5.27%
+台達電              1,045.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+0.48%
+富邦金                123.00  TWD ―+0.00%
+S&amp;P 500          7,136.81    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-1.67%
+納斯達克            23,684.29    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-1.58%
+費城半導體指數          9,012.79    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-2.33%
+道瓊              49,665.84    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-2.11%
+日經225           59,814.04    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.77%
+上證指數             3,652.71    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.49%
+Apple              346.20  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.72%
+Microsoft          452.02  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.28%
+NVIDIA             127.76  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-3.81%
+Amazon             252.62  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.91%
+Tesla              352.24  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.92%
+美元/日圓              161.63  JPY <span style="color:#c0392b;font-weight:bold">▲</span>+0.56%
+美元/台幣               33.05  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+0.26%
+歐元/美元                1.08  EUR <span style="color:#2e7d32;font-weight:bold">▼</span>-0.62%
+美元/人民幣               6.67  CNY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.11%
+WTI原油               81.62  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.48%
+布蘭特原油               89.49  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.23%
+黃金               3,776.80  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.66%
+美元指數DXY            105.44    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.75%
+美債10年殖利率             4.93    % <span style="color:#2e7d32;font-weight:bold">▼</span>-0.12%
+</code></pre>
+<blockquote>
+<p>（快照資料時間：2026-12-10 22:30，台股收盤為最近一個交易日）</p>
+</blockquote>
+<h2 id="severity-2">重大事件（severity ≥ 2）</h2>
+<ul>
+<li><strong>[12-10 23:52]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> U.S. stocks are lower as consumer inflation proves persistent</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國公布11月CPI通膨數據顯示黏著度高，引發聯準會持續鷹派疑慮，美股走低。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ,DIA</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Three Reasons Why US Stock Market Is Crashing: Dow Plunges 1,000 Points, Nasdaq Sinks 1.5% - NDTV Profit</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股受通膨與利率擔憂衝擊重挫，道瓊大跌千點，納指下跌1.5%，市場恐慌情緒升溫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DIA,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> Retirees Can Lock In Treasury Yields of 5.31% for 30 Years, but There’s a Trade-Off - 24/7 Wall St.</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 30年期美債殖利率達5.31%，提供退休族群高固定收益選擇，吸引資金配置債市。</p>
+</li>
+<li>
+<p><strong>[12-10 23:41]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> Consumer Price Index: Inflation at 3.7% in November - Advisor Perspectives</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI消費者物價指數報3.7%，高於市場預期，確認通膨頑固，打擊降息預期。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:40]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> 元大看盤室／台股感覺多頭不夠強 為何？Fed升息一碼！關鍵在『明年續鷹』</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Fed續採鷹派立場，台股多頭力道受抑，市場擔憂資金成本維持高檔影響科技股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,台股</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> Mapping Nvidia's China problem: A visualization from the indictments</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達晶片流向中國的調查與地緣政治風波浮現，增添供應鏈與合規風險。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:36]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[匯市][positive]</strong> Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets - Bloomberg.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國勞工部公布11月CPI數據後，市場對升息預期升溫，推動美元指數飆升至20個月高點，對非美貨幣與新興市場資產造成壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 駐星代表童振源：台積電Q3市占74％創新高  一強主導格局鮮明</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: TrendForce統計顯示台積電Q3市占率達74%創新高，彰顯其在晶圓代工市場的絕對主導地位，對台股半導體類股具正面支撐。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:26]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> NEC Director Kevin Hassett on November CPI: ‘This is a fantastic inflation number’ - CNBC</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國勞工部公布11月CPI數據，NEC主任Kevin Hassett稱之為fantastic inflation number，舒緩通膨焦慮，帶動美股風險偏好。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:25]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> Cooler inflation data 'a welcome breather', but Fed pressure remains - InvestmentNews</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI等通膨數據降溫提供喘息機會，但市場對聯準會的壓力仍在，公債殖利率與股市面臨多空交織。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,US10Y</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:25]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> Inflation Data Ignites Rate-Hike Expectations as US Stocks Open Lower, Dow Falls More Than 400 Points - BigGo Finance</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據公布，引發聯準會升息預期，美股開低，道瓊下跌逾400點，債市賣壓湧現，殖利率走高。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,道瓊斯</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Why Cooling US Inflation Failed to Lift Nasdaq and S&amp;P 500 Futures - Investing.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 通膨降溫力道不足以支撐科技股期貨與標普500期貨，市場情緒轉趨保守，指數承壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>QQQ,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:20]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 11月CPI：聯準會升息之際 通膨仍居高不下 - 新聞與統計 - IndexBox</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 11月CPI顯示通膨居高不下，加劇市場對聯準會進一步升息的擔憂，打擊股債雙市表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:15]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Stock Market Today: Major Indexes Slide as CPI Report Shows Continued Inflation Pressure; Nvidia Shares Drop - Investopedia</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: CPI報告顯示通膨壓力持續，美股主要指數全面下滑，輝達(NVDA)股價同步走跌。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:13]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 結合美國11月CPI與聯準會升息預期，美股道瓊跌破5萬點，AI融資憂慮與通膨壓力重創華爾街信心，連動台股電子權值股面臨修正壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,2330,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Why is NVIDIA stock sliding today?</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: NVIDIA股價下滑加劇科技股賣壓，拖累整體半導體族群表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:12]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> S&amp;P 500, Dow fall as rate-hike bets build; Broadcom-led chip gains cap losses</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 聯準會升息預期升溫與輝達警訊夾擊，美股主指下跌，僅博通(Broadcom)等少數晶片股逆勢支撐，減緩跌幅。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>AVGO,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:11]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> The Fed rate hike means for credit cards, mortgages and savings - USA Today</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 聯準會升息直接推升信用卡、房貸與儲蓄利率，加重美國消費者與企業財務負擔，壓抑消費動能與房市。</p>
+</li>
+<li>
+<p><strong>[12-10 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[匯市][negative]</strong> Bitcoin dips to $47k as post-Fed rebound stalls; Inflation data edges lower</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據與Fed升息後續效應使比特幣跌回4.7萬美元，風險資產普遍承壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> 標題 : 油價回升衝擊市場！中東油輪遭襲風險抵銷供應利空，布蘭特重返90美元關卡 - CMoney投資網誌</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東油輪遭襲地緣政治風險升溫，抵銷供應利空，推升布蘭特原油重返90美元，加劇通膨壓力。</p>
+</li>
+<li>
+<p><strong>[12-10 23:08]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 美國通膨數據再引發升息預期　華爾街股市開低</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI年增3.7%、月減0.1%，數據高於預期盲點，激化Fed升息預期，華爾街股市開低。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:06]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> November CPI: Gas Price Down But Core Services Comes in Warm - Jared Bernstein | Substack</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI雖受汽油價格下跌影響，但核心服務通膨表現仍溫熱(warm)，強化聯準會鷹派立場與升息預期。</p>
+</li>
+<li>
+<p><strong>[12-10 23:05]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[債市][negative]</strong> 10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 通膨僵固使利率風險居高不下，市場甚至討論美國10年期公債殖利率觸及6%的可能性，債市面臨極大拋售壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>US10Y</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 美股早盤／通膨仍偏高但博通財報傳佳音費半回神| 全球財經| 全球 - UDN</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI通膨仍偏高，但博通財報傳佳音激勵費半回神，美股早盤震盪。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-10 23:02]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> 美股開盤道瓊重挫逾500點！台指期夜盤搭上過山車黑翻紅</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI月減0.1%為今年首見下降，核心CPI年增2.9%符合預期，但通膨高位使美股早盤分歧。</p>
+</li>
+<li>
+<p><strong>[12-10 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> Iran Shuts Down Public Institutions as Energy Crisis Deepens - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 伊朗因能源危機加劇而關閉公共機構，凸顯中東能源供應與基礎設施的不穩定性。</p>
+</li>
+<li>
+<p><strong>[12-10 23:00]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> CPI report today: November’s inflation reading has failed to take the pressure off the Fed — live updates - MarketWatch</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 11月CPI通膨數據未能減輕聯準會的降息壓力，市場對高利率環境保持戒心。</p>
+</li>
+<li>
+<p><strong>[12-10 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 美股開盤慘綠！3大指數走跌 道瓊下挫逾424點 - Yahoo股市</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 受美國通膨數據與市場觀望情緒影響，美股開盤三大指數走跌，道瓊下挫逾424點。</p>
+</li>
+<li>
+<p><strong>[12-10 22:55]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[匯市][negative]</strong> Japanese Yen weakens as US CPI data validates Fed’s restrictive policy stance - www.tmgm.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據公布，確認聯準會維持緊縮立場，美元走強壓抑日圓等非美貨幣持續走弱。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,日圓</code></p>
+</li>
+<li>
+<p><strong>[12-10 22:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 美11月CPI年增符預期！美股早盤漲跌互見</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美11月CPI年增符預期但未能激勵美股，早盤漲跌互見，市場焦點轉向輝達執行長國會閉門聽證會。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-10 22:53]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[匯市][negative]</strong> US CPI data affirms Fed’s restrictive policy stance as Japanese Yen retreats - www.tmgm.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI證實聯準會將維持限制性貨幣政策，導致日圓再度走跌。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,日圓</code></p>
+</li>
+<li>
+<p><strong>[12-10 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> US CPI eases but broad inflation pressures likely to keep Fed on rate-hike path - Invezz</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI雖溫和但通膨壓力廣泛，市場對聯準會未來政策路徑保持警戒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-10 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][neutral]</strong> 美股早盤／美國11月CPI符預期！四大指數漲跌各半 博通大漲6.8%、台積電ADR小跌0.4% - FTNN 新聞網</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI符合預期，美股早盤四大指數漲跌互見，博通大漲帶動半導體，台積電ADR小跌。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSM,AVGO,2330</code></p>
+</li>
+<li>
+<p><strong>[12-10 22:48]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[匯市][negative]</strong> Japanese Yen weakens as US CPI data validates Fed’s restrictive policy stance - FXStreet</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據出爐驗證聯準會緊縮政策，美元支撐下日圓走貶。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,日圓</code></p>
+</li>
+<li>
+<p><strong>[12-10 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][neutral]</strong> U.S. stocks are mixed as consumer inflation proves persistent - TradingView</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國消費者通膨顯示持續性，美股早盤表現分歧，反映市場對利率路徑的拉鋸。</p>
+</li>
+<li>
+<p><strong>[12-10 22:40]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> Michael Faulkender breaks down the November CPI report - Fox Business</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 專家深入解析美國11月CPI報告，通膨數據牽動聯準會後續利率決策與市場風險偏好。</p>
+</li>
+<li>
+<p><strong>[12-10 22:38]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> US Stock Market Today: Dow Plunges 450 Points In Post-Fed Hike Bear Attack; S&amp;P 500, Nasdaq In Red - NDTV Profit</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國聯準會釋出鷹派升息訊號搭配高於預期的11月CPI數據，引發美股三大指數重挫，道瓊大跌450點，標普與那斯達克全面收黑。</p>
+</li>
+<li>
+<p><strong>[12-10 22:36]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[債市][negative]</strong> Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed’s Hawkish Shift, CPI Data - WSJ</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI高於預期加上聯準會鷹派轉向，推動美國公債殖利率走高，殖利率曲線進一步緊繃，與歐元區債券走勢分歧。</p>
+</li>
+<li>
+<p><strong>[12-10 22:34]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> Stock Market Today: Dow Drops at Open After November Inflation Remains High — Live Updates - WSJ</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 11月美國消費者物價指數（CPI）通膨數據持續居高不下，令市場失望，直接打擊美股開盤表現並推升降息預期降溫。</p>
+</li>
+<li>
+<p><strong>[12-10 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][positive]</strong> Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 荷姆茲海峽外圍轉運風險升溫，油輪業者越發謹慎，推升原油運輸與供應鏈風險溢價。</p>
+</li>
+<li>
+<p><strong>[12-10 22:26]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普評論Fed主席Warsh對董事會的掌控力，牽動市場對未來貨幣政策獨立性與利率路徑的預期，影響美元與美債表現。</p>
+</li>
+<li>
+<p><strong>[12-10 22:25]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> 聯準會預告續升息、澳洲央行醞釀降息，全球利率循環走向分歧 - BigGo 財經</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 聯準會預告續升息對抗高通膨，與澳洲央行醞釀降息形成強烈對比，全球主要央行貨幣政策循環走向分歧，牽動匯市資金流向。</p>
+</li>
+<li>
+<p><strong>[12-10 22:23]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][negative]</strong> Treasury Yield Curve Narrows to Two-Year Tightest as Fed Rate Hikes Raise Slowdown Fears - IndexBox</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 聯準會升息預期推動美債殖利率曲線收窄至兩年來最緊繃狀態，市場對經濟成長放緩的擔憂情緒急劇升溫。</p>
+</li>
+<li>
+<p><strong>[12-10 22:21]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> Latest consumer prices continue to disappoint, contradicting Trump’s inflation claims - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 最新公布的美國消費者物價指數（CPI）持續令市場失望，顯示通膨未如預期降溫，打臉政治人物的通膨降溫說法。</p>
+</li>
+<li>
+<p><strong>[12-10 22:15]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> November CPI: Headline Inflation Still Hot Despite Lower Energy Prices (DJI) - Seeking Alpha</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國勞工部公布11月CPI顯示儘管能源價格下跌，整體通膨仍處高位，美國11月CPI數據高於預期加劇通膨黏滯疑慮，衝擊股市與債市。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>DJI,SPY,QQQ</code></li>
+</ul>
+<hr />
+<h2 id="_3">分類彙整</h2>
+<h3 id="19">股市（19）</h3>
+<ul>
+<li><strong>[12-10 23:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> IBM sees $30 billion in annual quantum revenue potential within a decade</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: IBM公布量子運算長期營收潛力，增添科技股題材，對整體美股大盤影響有限。</p>
+</li>
+<li>
+<p><strong>[12-10 23:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Three Reasons Why US Stock Market Is Crashing: Dow Plunges 1,000 Points, Nasdaq Sinks 1.5% - NDTV Profit</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股受通膨與利率擔憂衝擊重挫，道瓊大跌千點，納指下跌1.5%，市場恐慌情緒升溫。</p>
+</li>
+<li>
+<p><strong>[12-10 23:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 駐星代表童振源：台積電Q3市占74％創新高  一強主導格局鮮明</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: TrendForce統計顯示台積電Q3市占率達74%創新高，彰顯其在晶圓代工市場的絕對主導地位，對台股半導體類股具正面支撐。</p>
+</li>
+<li>
+<p><strong>[12-10 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Why Cooling US Inflation Failed to Lift Nasdaq and S&amp;P 500 Futures - Investing.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 通膨降溫力道不足以支撐科技股期貨與標普500期貨，市場情緒轉趨保守，指數承壓。</p>
+</li>
+<li>
+<p><strong>[12-10 23:15]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Stock Market Today: Major Indexes Slide as CPI Report Shows Continued Inflation Pressure; Nvidia Shares Drop - Investopedia</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: CPI報告顯示通膨壓力持續，美股主要指數全面下滑，輝達(NVDA)股價同步走跌。</p>
+</li>
+<li>
+<p><strong>[12-10 23:13]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 結合美國11月CPI與聯準會升息預期，美股道瓊跌破5萬點，AI融資憂慮與通膨壓力重創華爾街信心，連動台股電子權值股面臨修正壓力。</p>
+</li>
+<li>
+<p><strong>[12-10 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Why is NVIDIA stock sliding today?</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: NVIDIA股價下滑加劇科技股賣壓，拖累整體半導體族群表現。</p>
+</li>
+<li>
+<p><strong>[12-10 23:12]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> S&amp;P 500, Dow fall as rate-hike bets build; Broadcom-led chip gains cap losses</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 聯準會升息預期升溫與輝達警訊夾擊，美股主指下跌，僅博通(Broadcom)等少數晶片股逆勢支撐，減緩跌幅。</p>
+</li>
+<li>
+<p><strong>[12-10 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 美股早盤／通膨仍偏高但博通財報傳佳音費半回神| 全球財經| 全球 - UDN</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI通膨仍偏高，但博通財報傳佳音激勵費半回神，美股早盤震盪。</p>
+</li>
+<li>
+<p><strong>[12-10 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 輝達財報來了！台股漲246點 台積電小跌5元 - 東森新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股在輝達財報前夕漲246點，台積電小跌5元，顯示資金在大盤輪動中保持韌性。</p>
+</li>
+<li>
+<p><strong>[12-10 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 亞馬遜(AMZN)尋求供應商多元化，攜手Relativity Space發射次世代網際網路衛星，強化衛星通訊布局。</p>
+</li>
+<li>
+<p><strong>[12-10 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 美股開盤慘綠！3大指數走跌 道瓊下挫逾424點 - Yahoo股市</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 受美國通膨數據與市場觀望情緒影響，美股開盤三大指數走跌，道瓊下挫逾424點。</p>
+</li>
+<li>
+<p><strong>[12-10 22:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 美11月CPI年增符預期！美股早盤漲跌互見</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美11月CPI年增符預期但未能激勵美股，早盤漲跌互見，市場焦點轉向輝達執行長國會閉門聽證會。</p>
+</li>
+<li>
+<p><strong>[12-10 22:54]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Gatwick Airport announces £7bn investment</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 蓋特威機場宣布70億英鎊投資，為史上最大規模，對英國地區基礎建設與相關供應鏈帶來正面助益。</p>
+</li>
+<li>
+<p><strong>[12-10 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> 美股早盤／美國11月CPI符預期！四大指數漲跌各半 博通大漲6.8%、台積電ADR小跌0.4% - FTNN 新聞網</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI符合預期，美股早盤四大指數漲跌互見，博通大漲帶動半導體，台積電ADR小跌。</p>
+</li>
+<li>
+<p><strong>[12-10 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> U.S. stocks are mixed as consumer inflation proves persistent - TradingView</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國消費者通膨顯示持續性，美股早盤表現分歧，反映市場對利率路徑的拉鋸。</p>
+</li>
+<li>
+<p><strong>[12-10 22:38]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> US Stock Market Today: Dow Plunges 450 Points In Post-Fed Hike Bear Attack; S&amp;P 500, Nasdaq In Red - NDTV Profit</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國聯準會釋出鷹派升息訊號搭配高於預期的11月CPI數據，引發美股三大指數重挫，道瓊大跌450點，標普與那斯達克全面收黑。</p>
+</li>
+<li>
+<p><strong>[12-10 22:31]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Why Gen Z is choosing screen-free gifts this holiday season</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Z世代消費者在假期展現尋求無螢幕、懷舊禮物的趨勢，對特定實體零售或玩具產業帶來結構性偏好轉變。</p>
+</li>
+<li>
+<p><strong>[12-10 22:23]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Google's AI-powered smart glasses go on sale through Gentle Monster, Warby Parker</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Google AI智慧眼鏡透過Gentle Monster與Warby Parker等通路開賣，有利推動穿戴式硬體與AI軟體變現，對Google股價具正面利多。</li>
+</ul>
+<h3 id="4">債市（4）</h3>
+<ul>
+<li><strong>[12-10 23:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Retirees Can Lock In Treasury Yields of 5.31% for 30 Years, but There’s a Trade-Off - 24/7 Wall St.</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 30年期美債殖利率達5.31%，提供退休族群高固定收益選擇，吸引資金配置債市。</p>
+</li>
+<li>
+<p><strong>[12-10 23:05]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 通膨僵固使利率風險居高不下，市場甚至討論美國10年期公債殖利率觸及6%的可能性，債市面臨極大拋售壓力。</p>
+</li>
+<li>
+<p><strong>[12-10 22:36]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed’s Hawkish Shift, CPI Data - WSJ</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI高於預期加上聯準會鷹派轉向，推動美國公債殖利率走高，殖利率曲線進一步緊繃，與歐元區債券走勢分歧。</p>
+</li>
+<li>
+<p><strong>[12-10 22:23]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Treasury Yield Curve Narrows to Two-Year Tightest as Fed Rate Hikes Raise Slowdown Fears - IndexBox</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 聯準會升息預期推動美債殖利率曲線收窄至兩年來最緊繃狀態，市場對經濟成長放緩的擔憂情緒急劇升溫。</li>
+</ul>
+<h3 id="5">匯市（5）</h3>
+<ul>
+<li><strong>[12-10 23:36]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[positive]</strong> Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets - Bloomberg.com</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國勞工部公布11月CPI數據後，市場對升息預期升溫，推動美元指數飆升至20個月高點，對非美貨幣與新興市場資產造成壓力。</p>
+</li>
+<li>
+<p><strong>[12-10 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Bitcoin dips to $47k as post-Fed rebound stalls; Inflation data edges lower</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據與Fed升息後續效應使比特幣跌回4.7萬美元，風險資產普遍承壓。</p>
+</li>
+<li>
+<p><strong>[12-10 22:55]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Japanese Yen weakens as US CPI data validates Fed’s restrictive policy stance - www.tmgm.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據公布，確認聯準會維持緊縮立場，美元走強壓抑日圓等非美貨幣持續走弱。</p>
+</li>
+<li>
+<p><strong>[12-10 22:53]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> US CPI data affirms Fed’s restrictive policy stance as Japanese Yen retreats - www.tmgm.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI證實聯準會將維持限制性貨幣政策，導致日圓再度走跌。</p>
+</li>
+<li>
+<p><strong>[12-10 22:48]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Japanese Yen weakens as US CPI data validates Fed’s restrictive policy stance - FXStreet</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據出爐驗證聯準會緊縮政策，美元支撐下日圓走貶。</li>
+</ul>
+<h3 id="5_1">商品(油金)（5）</h3>
+<ul>
+<li><strong>[12-10 23:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Rystad Sees Global LNG Output Jumping 66 Million Tonnes in 2027 - Crude Oil Prices Today | OilPrice.com</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 預期2027年全球LNG產量大增6600萬噸，對能源價格形成長期供給壓力。</p>
+</li>
+<li>
+<p><strong>[12-10 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Russia's Baltic Crude Oil Exports Rise 7.3% as Refining Slumps - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄羅斯波羅的海原油出口因煉油量下滑而增加7.3%，對國際油價供給面產生輕微調節，但未造成劇烈波動。</p>
+</li>
+<li>
+<p><strong>[12-10 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 標題 : 油價回升衝擊市場！中東油輪遭襲風險抵銷供應利空，布蘭特重返90美元關卡 - CMoney投資網誌</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東油輪遭襲地緣政治風險升溫，抵銷供應利空，推升布蘭特原油重返90美元，加劇通膨壓力。</p>
+</li>
+<li>
+<p><strong>[12-10 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Canada Commodities: Crude Oil Prices Edge Higher Mid-Morning Thursday - marketscreener.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 加拿大原油價格在週四中場微幅走高，商品市場受到部分供應面干擾支撐。</p>
+</li>
+<li>
+<p><strong>[12-10 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 荷姆茲海峽外圍轉運風險升溫，油輪業者越發謹慎，推升原油運輸與供應鏈風險溢價。</li>
+</ul>
+<h3 id="3">地緣政治（3）</h3>
+<ul>
+<li><strong>[12-10 23:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Mapping Nvidia's China problem: A visualization from the indictments</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達晶片流向中國的調查與地緣政治風波浮現，增添供應鏈與合規風險。</p>
+</li>
+<li>
+<p><strong>[12-10 23:04]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Putin backs central bank chief staying on to handle war-hit economy - Internazionale</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄羅斯總統普丁支持央行總裁留任以應對戰時經濟，對全球金融市場直接影響有限。</p>
+</li>
+<li>
+<p><strong>[12-10 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Iran Shuts Down Public Institutions as Energy Crisis Deepens - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 伊朗因能源危機加劇而關閉公共機構，凸顯中東能源供應與基礎設施的不穩定性。</li>
+</ul>
+<h3 id="21">總體經濟（21）</h3>
+<ul>
+<li><strong>[12-10 23:52]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> U.S. stocks are lower as consumer inflation proves persistent</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國公布11月CPI通膨數據顯示黏著度高，引發聯準會持續鷹派疑慮，美股走低。</p>
+</li>
+<li>
+<p><strong>[12-10 23:41]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Consumer Price Index: Inflation at 3.7% in November - Advisor Perspectives</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI消費者物價指數報3.7%，高於市場預期，確認通膨頑固，打擊降息預期。</p>
+</li>
+<li>
+<p><strong>[12-10 23:40]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 元大看盤室／台股感覺多頭不夠強 為何？Fed升息一碼！關鍵在『明年續鷹』</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Fed續採鷹派立場，台股多頭力道受抑，市場擔憂資金成本維持高檔影響科技股表現。</p>
+</li>
+<li>
+<p><strong>[12-10 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Putin backs central bank chief staying on to handle war-hit economy - The Mighty 790 KFGO</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄羅斯總統普丁支持央行總裁留任以應對戰時經濟，對整體國際金融市場影響有限，主要影響俄國國內經濟政策穩定。</p>
+</li>
+<li>
+<p><strong>[12-10 23:26]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[positive]</strong> NEC Director Kevin Hassett on November CPI: ‘This is a fantastic inflation number’ - CNBC</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國勞工部公布11月CPI數據，NEC主任Kevin Hassett稱之為fantastic inflation number，舒緩通膨焦慮，帶動美股風險偏好。</p>
+</li>
+<li>
+<p><strong>[12-10 23:26]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Turkish central bank keeps key rate at 36%, notes weakening domestic demand | Gulf Times - Gulf Times</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 土耳其央行維持基準利率於36%不變，並指出國內需求減弱，對全球宏觀市場連動性低，主要影響土耳其國內債匯市。</p>
+</li>
+<li>
+<p><strong>[12-10 23:25]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[positive]</strong> Cooler inflation data 'a welcome breather', but Fed pressure remains - InvestmentNews</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI等通膨數據降溫提供喘息機會，但市場對聯準會的壓力仍在，公債殖利率與股市面臨多空交織。</p>
+</li>
+<li>
+<p><strong>[12-10 23:25]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Inflation Data Ignites Rate-Hike Expectations as US Stocks Open Lower, Dow Falls More Than 400 Points - BigGo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI數據公布，引發聯準會升息預期，美股開低，道瓊下跌逾400點，債市賣壓湧現，殖利率走高。</p>
+</li>
+<li>
+<p><strong>[12-10 23:20]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 11月CPI：聯準會升息之際 通膨仍居高不下 - 新聞與統計 - IndexBox</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 11月CPI顯示通膨居高不下，加劇市場對聯準會進一步升息的擔憂，打擊股債雙市表現。</p>
+</li>
+<li>
+<p><strong>[12-10 23:11]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> The Fed rate hike means for credit cards, mortgages and savings - USA Today</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 聯準會升息直接推升信用卡、房貸與儲蓄利率，加重美國消費者與企業財務負擔，壓抑消費動能與房市。</p>
+</li>
+<li>
+<p><strong>[12-10 23:08]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 美國通膨數據再引發升息預期　華爾街股市開低</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI年增3.7%、月減0.1%，數據高於預期盲點，激化Fed升息預期，華爾街股市開低。</p>
+</li>
+<li>
+<p><strong>[12-10 23:06]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> November CPI: Gas Price Down But Core Services Comes in Warm - Jared Bernstein | Substack</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI雖受汽油價格下跌影響，但核心服務通膨表現仍溫熱(warm)，強化聯準會鷹派立場與升息預期。</p>
+</li>
+<li>
+<p><strong>[12-10 23:02]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> 美股開盤道瓊重挫逾500點！台指期夜盤搭上過山車黑翻紅</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI月減0.1%為今年首見下降，核心CPI年增2.9%符合預期，但通膨高位使美股早盤分歧。</p>
+</li>
+<li>
+<p><strong>[12-10 23:00]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> CPI report today: November’s inflation reading has failed to take the pressure off the Fed — live updates - MarketWatch</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 11月CPI通膨數據未能減輕聯準會的降息壓力，市場對高利率環境保持戒心。</p>
+</li>
+<li>
+<p><strong>[12-10 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> US CPI eases but broad inflation pressures likely to keep Fed on rate-hike path - Invezz</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國11月CPI雖溫和但通膨壓力廣泛，市場對聯準會未來政策路徑保持警戒。</p>
+</li>
+<li>
+<p><strong>[12-10 22:40]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> Michael Faulkender breaks down the November CPI report - Fox Business</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 專家深入解析美國11月CPI報告，通膨數據牽動聯準會後續利率決策與市場風險偏好。</p>
+</li>
+<li>
+<p><strong>[12-10 22:34]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Stock Market Today: Dow Drops at Open After November Inflation Remains High — Live Updates - WSJ</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 11月美國消費者物價指數（CPI）通膨數據持續居高不下，令市場失望，直接打擊美股開盤表現並推升降息預期降溫。</p>
+</li>
+<li>
+<p><strong>[12-10 22:26]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普評論Fed主席Warsh對董事會的掌控力，牽動市場對未來貨幣政策獨立性與利率路徑的預期，影響美元與美債表現。</p>
+</li>
+<li>
+<p><strong>[12-10 22:25]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> 聯準會預告續升息、澳洲央行醞釀降息，全球利率循環走向分歧 - BigGo 財經</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 聯準會預告續升息對抗高通膨，與澳洲央行醞釀降息形成強烈對比，全球主要央行貨幣政策循環走向分歧，牽動匯市資金流向。</p>
+</li>
+<li>
+<p><strong>[12-10 22:21]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Latest consumer prices continue to disappoint, contradicting Trump’s inflation claims - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 最新公布的美國消費者物價指數（CPI）持續令市場失望，顯示通膨未如預期降溫，打臉政治人物的通膨降溫說法。</p>
+</li>
+<li>
+<p><strong>[12-10 22:15]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> November CPI: Headline Inflation Still Hot Despite Lower Energy Prices (DJI) - Seeking Alpha</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國勞工部公布11月CPI顯示儘管能源價格下跌，整體通膨仍處高位，美國11月CPI數據高於預期加劇通膨黏滯疑慮，衝擊股市與債市。</li>
+</ul>
+<h3 id="23">其他（23）</h3>
+<ul>
+<li><strong>[12-10 23:32]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Woman claims £12m lottery prize after ticket thrown in bin</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 此為尋回彩票的社會新聞，對全球金融市場、股債匯市無實質影響。</p>
+</li>
+<li>
+<p><strong>[12-10 23:00]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Millions of taxpayers still haven’t received their refunds this year, just weeks before the new filing season starts</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國納稅人退稅延誤問題，屬行政與稅務行政新聞，對金融市場無直接實質影響。</p>
+</li>
+<li>
+<p><strong>[12-10 22:53]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 逾半消費者靠AI輔助購物 零售業搜尋排名優勢面臨洗牌</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:51]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> November CPI inflation rating edges lower as energy costs fall - Quartz</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:50]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Why A Hot November Core CPI Tees Up A January Fed Rate Hike - Seeking Alpha</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:49]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 資安股齊亮燈卻藏地雷？專家點名2大選股方向：守住獲利</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:49]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 快訊／美股4大指數漲跌互見！道瓊跌537點 那指、費半逆勢翻紅 - TVBS新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:47]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> US CPI eases but broad inflation pressures likely to keep Fed on rate-hike path - Invezz</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:47]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Stock market today: Dow slides, Nasdaq rises with CPI inflation report, Jensen Huang's congressional hearing in focus - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Consumer prices dip in November but remain elevated over the last year, CPI report shows - Fox Business</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:43]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> US CPI Falls In November As Gas Prices Tumble — Bullard Says Decision On January Fed Rate Hike A ‘Close Call’ - TradingView</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:43]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 快訊》台指期夜盤急殺350點 CPI難改升息路徑 道指狠摔500點</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 〈美股早盤〉Fed剛升息市場又承壓！CPI難讓投資人安心 主要指數漲跌互現 - 鉅亨網</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 「他不想跟理事會對著幹」 川普不滿 Fed 升息仍替華許緩頰</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:36]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 【公告】台新新光金代子公司新光銀行公告受金管會裁罰說明</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:34]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> US Inflation Cools as Energy Costs Dip - Bloomberg.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:29]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 台新新光金 本公司代子公司新光銀行公告受金管會裁罰說明</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Trump Says Warsh ‘Doesn’t Want to Take On’ Fed Board Over Rates - Bloomberg.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:24]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 美國11月CPI環比下降0.1% 汽油價格下跌且核心通膨放緩 - Yahoo 財經</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Iceland supermarket bought jet before boss was made UK cost-of-living champion</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 企業高層言行爭議，對整體金融市場無直接實質影響。</p>
+</li>
+<li>
+<p><strong>[12-10 22:16]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 黃金代幣擬真交易年底前啟動債券明年首季跟進| 金融要聞| 產經 - UDN</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-10 22:14]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Gold remains under pressure as US CPI data backs Fed’s hawkish stance - FXStreet</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 無</li>
+</ul>
+<hr />
+<h2 id="_4">全部事件</h2>
+<ul>
+<li><strong>[12-10 23:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> IBM sees $30 billion in annual quantum revenue potential within a decade <code>cnbc</code></li>
+<li><strong>[12-10 23:52]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> U.S. stocks are lower as consumer inflation proves persistent <code>seekingalpha</code></li>
+<li><strong>[12-10 23:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Rystad Sees Global LNG Output Jumping 66 Million Tonnes in 2027 - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-10 23:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Three Reasons Why US Stock Market Is Crashing: Dow Plunges 1,000 Points, Nasdaq Sinks 1.5% - NDTV Profit <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-10 23:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Retirees Can Lock In Treasury Yields of 5.31% for 30 Years, but There’s a Trade-Off - 24/7 Wall St. <code>google-news:Treasury yields</code></li>
+<li><strong>[12-10 23:41]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Consumer Price Index: Inflation at 3.7% in November - Advisor Perspectives <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 23:40]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 元大看盤室／台股感覺多頭不夠強 為何？Fed升息一碼！關鍵在『明年續鷹』 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-10 23:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Mapping Nvidia's China problem: A visualization from the indictments <code>cnbc</code></li>
+<li><strong>[12-10 23:36]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Dollar Rallies to 20-Month High as CPI Cements Rate-Hike Bets - Bloomberg.com <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 23:32]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Woman claims £12m lottery prize after ticket thrown in bin <code>bbcbusiness</code></li>
+<li><strong>[12-10 23:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 駐星代表童振源：台積電Q3市占74％創新高  一強主導格局鮮明 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-10 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Putin backs central bank chief staying on to handle war-hit economy - The Mighty 790 KFGO <code>google-news:central bank policy</code></li>
+<li><strong>[12-10 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Russia's Baltic Crude Oil Exports Rise 7.3% as Refining Slumps - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-10 23:26]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> NEC Director Kevin Hassett on November CPI: ‘This is a fantastic inflation number’ - CNBC <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 23:26]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Turkish central bank keeps key rate at 36%, notes weakening domestic demand | Gulf Times - Gulf Times <code>google-news:central bank policy</code></li>
+<li><strong>[12-10 23:25]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Cooler inflation data 'a welcome breather', but Fed pressure remains - InvestmentNews <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 23:25]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Inflation Data Ignites Rate-Hike Expectations as US Stocks Open Lower, Dow Falls More Than 400 Points - BigGo Finance <code>google-news:US CPI inflation data</code></li>
+<li><strong>[12-10 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Why Cooling US Inflation Failed to Lift Nasdaq and S&amp;P 500 Futures - Investing.com <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-10 23:20]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 11月CPI：聯準會升息之際 通膨仍居高不下 - 新聞與統計 - IndexBox <code>google-news:美國 CPI 通膨</code></li>
+<li><strong>[12-10 23:15]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Stock Market Today: Major Indexes Slide as CPI Report Shows Continued Inflation Pressure; Nvidia Shares Drop - Investopedia <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 23:13]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Dow falls below 50,000 as AI funding fears and inflation weigh on Wall Street <code>investing-com</code></li>
+<li><strong>[12-10 23:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Why is NVIDIA stock sliding today? <code>investing-com</code></li>
+<li><strong>[12-10 23:12]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> S&amp;P 500, Dow fall as rate-hike bets build; Broadcom-led chip gains cap losses <code>investing-com</code></li>
+<li><strong>[12-10 23:11]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> The Fed rate hike means for credit cards, mortgages and savings - USA Today <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-10 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Bitcoin dips to $47k as post-Fed rebound stalls; Inflation data edges lower <code>investing-com</code></li>
+<li><strong>[12-10 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 標題 : 油價回升衝擊市場！中東油輪遭襲風險抵銷供應利空，布蘭特重返90美元關卡 - CMoney投資網誌 <code>google-news:油價</code></li>
+<li><strong>[12-10 23:08]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 美國通膨數據再引發升息預期　華爾街股市開低 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-10 23:06]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> November CPI: Gas Price Down But Core Services Comes in Warm - Jared Bernstein | Substack <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 23:05]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 10-year yield to 6%? Stubborn inflation keeps rate risk elevated - CNBC <code>google-news:Treasury yields</code></li>
+<li><strong>[12-10 23:04]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Putin backs central bank chief staying on to handle war-hit economy - Internazionale <code>google-news:central bank policy</code></li>
+<li><strong>[12-10 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美股早盤／通膨仍偏高但博通財報傳佳音費半回神| 全球財經| 全球 - UDN <code>google-news:美國 CPI 通膨</code></li>
+<li><strong>[12-10 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 輝達財報來了！台股漲246點 台積電小跌5元 - 東森新聞 <code>google-news:台股 大漲</code></li>
+<li><strong>[12-10 23:02]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 美股開盤道瓊重挫逾500點！台指期夜盤搭上過山車黑翻紅 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-10 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Canada Commodities: Crude Oil Prices Edge Higher Mid-Morning Thursday - marketscreener.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-10 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites <code>cnbc</code></li>
+<li><strong>[12-10 23:00]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Millions of taxpayers still haven’t received their refunds this year, just weeks before the new filing season starts <code>marketwatch</code></li>
+<li><strong>[12-10 23:00]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> CPI report today: November’s inflation reading has failed to take the pressure off the Fed — live updates - MarketWatch <code>google-news:US CPI inflation data</code></li>
+<li><strong>[12-10 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Iran Shuts Down Public Institutions as Energy Crisis Deepens - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-10 22:59]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美股開盤慘綠！3大指數走跌 道瓊下挫逾424點 - Yahoo股市 <code>google-news:台股 大跌</code></li>
+<li><strong>[12-10 22:55]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Japanese Yen weakens as US CPI data validates Fed’s restrictive policy stance - www.tmgm.com <code>google-news:US CPI inflation data</code></li>
+<li><strong>[12-10 22:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美11月CPI年增符預期！美股早盤漲跌互見 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-10 22:54]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Gatwick Airport announces £7bn investment <code>bbcbusiness</code></li>
+<li><strong>[12-10 22:53]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> US CPI data affirms Fed’s restrictive policy stance as Japanese Yen retreats - www.tmgm.com <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:53]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 逾半消費者靠AI輔助購物 零售業搜尋排名優勢面臨洗牌 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-10 22:51]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> November CPI inflation rating edges lower as energy costs fall - Quartz <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:50]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Why A Hot November Core CPI Tees Up A January Fed Rate Hike - Seeking Alpha <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> US CPI eases but broad inflation pressures likely to keep Fed on rate-hike path - Invezz <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 美股早盤／美國11月CPI符預期！四大指數漲跌各半 博通大漲6.8%、台積電ADR小跌0.4% - FTNN 新聞網 <code>google-news:台股 大跌</code></li>
+<li><strong>[12-10 22:49]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 資安股齊亮燈卻藏地雷？專家點名2大選股方向：守住獲利 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-10 22:49]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 快訊／美股4大指數漲跌互見！道瓊跌537點 那指、費半逆勢翻紅 - TVBS新聞 <code>google-news:台股 大漲</code></li>
+<li><strong>[12-10 22:48]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Japanese Yen weakens as US CPI data validates Fed’s restrictive policy stance - FXStreet <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:47]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> US CPI eases but broad inflation pressures likely to keep Fed on rate-hike path - Invezz <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:47]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge <code>cnbc</code></li>
+<li><strong>[12-10 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Stock market today: Dow slides, Nasdaq rises with CPI inflation report, Jensen Huang's congressional hearing in focus - Yahoo Finance <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> U.S. stocks are mixed as consumer inflation proves persistent - TradingView <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Consumer prices dip in November but remain elevated over the last year, CPI report shows - Fox Business <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:43]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> US CPI Falls In November As Gas Prices Tumble — Bullard Says Decision On January Fed Rate Hike A ‘Close Call’ - TradingView <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:43]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 快訊》台指期夜盤急殺350點 CPI難改升息路徑 道指狠摔500點 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-10 22:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 〈美股早盤〉Fed剛升息市場又承壓！CPI難讓投資人安心 主要指數漲跌互現 - 鉅亨網 <code>google-news:美國 CPI 通膨</code></li>
+<li><strong>[12-10 22:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 「他不想跟理事會對著幹」 川普不滿 Fed 升息仍替華許緩頰 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-10 22:40]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Michael Faulkender breaks down the November CPI report - Fox Business <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:38]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> US Stock Market Today: Dow Plunges 450 Points In Post-Fed Hike Bear Attack; S&amp;P 500, Nasdaq In Red - NDTV Profit <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-10 22:36]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 【公告】台新新光金代子公司新光銀行公告受金管會裁罰說明 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-10 22:36]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Treasury, Eurozone Bond Yields Move in Opposite Directions After Fed’s Hawkish Shift, CPI Data - WSJ <code>google-news:Treasury yields</code></li>
+<li><strong>[12-10 22:34]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> US Inflation Cools as Energy Costs Dip - Bloomberg.com <code>google-news:US CPI inflation data</code></li>
+<li><strong>[12-10 22:34]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Stock Market Today: Dow Drops at Open After November Inflation Remains High — Live Updates - WSJ <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:31]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Why Gen Z is choosing screen-free gifts this holiday season <code>cnbc</code></li>
+<li><strong>[12-10 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-10 22:29]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 台新新光金 本公司代子公司新光銀行公告受金管會裁罰說明 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-10 22:26]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’ <code>cnbc</code></li>
+<li><strong>[12-10 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Trump Says Warsh ‘Doesn’t Want to Take On’ Fed Board Over Rates - Bloomberg.com <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-10 22:25]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 聯準會預告續升息、澳洲央行醞釀降息，全球利率循環走向分歧 - BigGo 財經 <code>google-news:央行 升息 降息</code></li>
+<li><strong>[12-10 22:24]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 美國11月CPI環比下降0.1% 汽油價格下跌且核心通膨放緩 - Yahoo 財經 <code>google-news:美國 CPI 通膨</code></li>
+<li><strong>[12-10 22:23]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Google's AI-powered smart glasses go on sale through Gentle Monster, Warby Parker <code>seekingalpha</code></li>
+<li><strong>[12-10 22:23]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Treasury Yield Curve Narrows to Two-Year Tightest as Fed Rate Hikes Raise Slowdown Fears - IndexBox <code>google-news:Treasury yields</code></li>
+<li><strong>[12-10 22:21]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Latest consumer prices continue to disappoint, contradicting Trump’s inflation claims - Yahoo Finance <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Iceland supermarket bought jet before boss was made UK cost-of-living champion <code>bbcbusiness</code></li>
+<li><strong>[12-10 22:16]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 黃金代幣擬真交易年底前啟動債券明年首季跟進| 金融要聞| 產經 - UDN <code>google-news:金管會</code></li>
+<li><strong>[12-10 22:15]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> November CPI: Headline Inflation Still Hot Despite Lower Energy Prices (DJI) - Seeking Alpha <code>google-news:inflation CPI</code></li>
+<li><strong>[12-10 22:14]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Gold remains under pressure as US CPI data backs Fed’s hawkish stance - FXStreet <code>google-news:inflation CPI</code></li>
+</ul>
+    </article>
+  
+</div>
+<footer>由金融情報系統自動發佈 · 僅供參考，不構成投資建議</footer>
+<script>
+const WEEK = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function nowParts(tz){
+  const p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', month: 'short',
+    day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  }).formatToParts(new Date()).forEach(x => p[x.type] = x.value);
+  return p;
+}
+function marketOpen(tz, open, close){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  return wd>=1 && wd<=5 && m>=open && m<close;
+}
+// Taiwan index-futures night session 15:00 -> next-day 05:00 (crosses midnight):
+// 15:00-24:00 Mon-Fri, plus 00:00-05:00 Tue-Sat (Sat 00:00-05:00 is Fri night session).
+function nightOpen(tz){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  if (m >= 5*60 && m < 15*60) return false;   // 05:00-15:00 recess
+  if (m >= 15*60) return wd >= 1 && wd <= 5;   // 15:00-24:00 Mon-Fri
+  return wd >= 2 && wd <= 6;                   // 00:00-05:00 Tue-Sat
+}
+function pad(n){ return String(n).padStart(2,'0'); }
+function setMkt(id, open, label){
+  const el = document.getElementById(id);
+  el.className = 'mkt ' + (open ? 'open' : 'closed');
+  el.textContent = (label ? label + ' ' : '') + (open ? '開盤中' : '未開盤');
+}
+function tick(){
+  const tw = nowParts('Asia/Taipei');
+  const ny = nowParts('America/New_York');
+  document.getElementById('clk-tw').textContent = pad(tw.hour)+':'+pad(tw.minute)+':'+pad(tw.second);
+  document.getElementById('clk-ny').textContent = pad(ny.hour)+':'+pad(ny.minute)+':'+pad(ny.second);
+  // Taiwan: TWSE weighted index 09:00-13:30; TX futures day 08:45-13:45; TX night 15:00-05:00
+  setMkt('tw-idx',  marketOpen('Asia/Taipei', 9*60, 13*60+30), '加權');
+  setMkt('tx-day',  marketOpen('Asia/Taipei', 8*60+45, 13*60+45), '期日盤');
+  setMkt('tx-night', nightOpen('Asia/Taipei'), '期夜盤');
+  // US: regular session 09:30-16:00 ET; after-hours 16:00-20:00 ET
+  setMkt('ny-mkt',  marketOpen('America/New_York', 9*60+30, 16*60), '美股');
+  setMkt('ny-night', marketOpen('America/New_York', 16*60, 20*60), '美股夜');
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
