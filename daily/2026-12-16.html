@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日報告 2026-12-16</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; margin: 0;
+         background: #f5f6f8; color: #1c1e21; line-height: 1.7; }
+  header { background: #1b2a4a; color: #fff; padding: 14px 24px;
+           display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  header nav a { color: #cdd8ee; text-decoration: none; margin-left: 14px; font-size: 14px; }
+  header nav a:hover, header nav a.active { color: #fff; text-decoration: underline; }
+  #clock { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 13px; }
+  .clk { background: rgba(255,255,255,.08); border-radius: 6px; padding: 4px 10px; }
+  .clk-city { color: #9fb0cf; margin-right: 6px; }
+  .clk-time { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .mkt { margin-left: 8px; font-size: 12px; padding: 1px 7px; border-radius: 9px; }
+  .mkt.open { background: #2e7d32; color: #fff; }
+  .mkt.closed { background: #5a6474; color: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px; }
+  .card { background: #fff; border-radius: 8px; padding: 18px 22px; margin: 14px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .card h3 { margin: 0 0 6px; }
+  .card a { color: #1b2a4a; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  .muted { color: #666; font-size: 13px; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px;
+           color: #fff; margin-left: 6px; }
+  .b-daily { background: #2e7d32; }
+  .b-deep { background: #b45309; }
+  .day-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .day-nav a { font-size: 13px; padding: 3px 10px; background: #e8ecf3; border-radius: 12px;
+               color: #33415c; text-decoration: none; }
+  .day-nav a:hover { background: #d2dbea; }
+  article.card { line-height: 1.15; }
+  article.card p { margin: 3px 0; }
+  article.card ul, article.card ol { margin: 3px 0 6px; padding-left: 22px; }
+  article.card h1, article.card h2, article.card h3 { padding-bottom: 4px; }
+  article.card h1, article.card h2 { border-bottom: 2px solid #33415c; }
+  article.card h1 { font-size: 30px; margin-top: 8px; }
+  article.card h2 { font-size: 23px; margin-top: 12px; color: #1b2a4a;
+        border-left: 6px solid #1459c8; padding-left: 12px; }
+  article.card h3 { font-size: 19px; margin-top: 10px; color: #24365c;
+        background: #eef4fb; border-radius: 6px; padding: 4px 12px; }
+  article.card h4 { font-size: 17px; margin-top: 18px; color: #145c3a;
+        background: #e8f5ee; border-left: 4px solid #2e7d32;
+        padding: 5px 10px; border-radius: 4px; }
+  article.card h5 { font-size: 15px; margin-top: 14px; color: #4a5568;
+        font-weight: 600; }
+  article.card h4, article.card h5 { margin-bottom: 2px; }
+  article.card strong { font-weight: 700; }
+  article.card blockquote { border-left: 4px solid #9fb0cf; margin: 4px 0;
+        padding: 2px 12px; color: #4a5568; background: #f4f6fa; }
+  article.card hr { border: none; border-top: 1px dashed #c3ccdb; margin: 12px 0; }
+  article.card code { background: #eef0f4; padding: 1px 5px; border-radius: 4px;
+        font-size: 14px; font-family: Consolas, monospace; }
+  article.card pre { background: #1b2a4a; color: #e6ecf7; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  article.card pre code { background: transparent; color: inherit; padding: 0; }
+  article.card table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  article.card th, article.card td { border: 1px solid #d8dce3; padding: 6px 10px; }
+  article.card th { background: #eef1f6; }
+  article.card a { color: #1459c8; }
+  footer { text-align: center; color: #999; font-size: 12px; padding: 20px; }
+</style>
+</head>
+<body>
+  <header>
+  <h1>金融情報系統報告</h1>
+  <nav>
+    <a href="../index.html" class="">首頁</a>
+    <a href="../calendar.html" class="">行事曆</a>
+    <a href="../daily/2026-12-16.html" class="active">最新每日</a>
+    <a href="../deep/2026-12-15-am.html" class="">最新深度</a>
+  </nav>
+  <div id="clock">
+    <span class="clk"><span class="clk-city">台北</span><span class="clk-time" id="clk-tw">--:--:--</span><span class="mkt closed" id="tw-idx">…</span><span class="mkt closed" id="tx-day">…</span><span class="mkt closed" id="tx-night">…</span></span>
+    <span class="clk"><span class="clk-city">紐約</span><span class="clk-time" id="clk-ny">--:--:--</span><span class="mkt closed" id="ny-mkt">…</span><span class="mkt closed" id="ny-night">…</span></span>
+  </div>
+</header>
+<div class="wrap">
+  
+    <div class="day-nav">
+      <a href="../index.html">← 首頁</a>
+      
+        
+        <a href="../daily/2026-12-16.html">2026-12-16</a>
+        
+        <a href="../daily/2026-12-15.html">2026-12-15</a>
+        
+        <a href="../daily/2026-12-14.html">2026-12-14</a>
+        
+        <a href="../daily/2026-12-13.html">2026-12-13</a>
+        
+        <a href="../daily/2026-12-12.html">2026-12-12</a>
+        
+        <a href="../daily/2026-12-11.html">2026-12-11</a>
+        
+        <a href="../daily/2026-12-10.html">2026-12-10</a>
+        
+        <a href="../daily/2026-12-09.html">2026-12-09</a>
+        
+        <a href="../daily/2026-12-08.html">2026-12-08</a>
+        
+        <a href="../daily/2026-12-07.html">2026-12-07</a>
+        
+        <a href="../daily/2026-12-06.html">2026-12-06</a>
+        
+        <a href="../daily/2026-12-05.html">2026-12-05</a>
+        
+        <a href="../daily/2026-12-04.html">2026-12-04</a>
+        
+        <a href="../daily/2026-12-03.html">2026-12-03</a>
+        
+        <a href="../daily/2026-12-02.html">2026-12-02</a>
+        
+        <a href="../daily/2026-12-01.html">2026-12-01</a>
+        
+        <a href="../daily/2026-11-30.html">2026-11-30</a>
+        
+        <a href="../daily/2026-11-29.html">2026-11-29</a>
+        
+        <a href="../daily/2026-11-28.html">2026-11-28</a>
+        
+        <a href="../daily/2026-11-27.html">2026-11-27</a>
+        
+        <a href="../daily/2026-11-26.html">2026-11-26</a>
+        
+        <a href="../daily/2026-11-25.html">2026-11-25</a>
+        
+        <a href="../daily/2026-11-24.html">2026-11-24</a>
+        
+        <a href="../daily/2026-11-23.html">2026-11-23</a>
+        
+        <a href="../daily/2026-11-22.html">2026-11-22</a>
+        
+        <a href="../daily/2026-11-21.html">2026-11-21</a>
+        
+        <a href="../daily/2026-11-20.html">2026-11-20</a>
+        
+        <a href="../daily/2026-11-19.html">2026-11-19</a>
+        
+        <a href="../daily/2026-11-18.html">2026-11-18</a>
+        
+        <a href="../daily/2026-11-17.html">2026-11-17</a>
+        
+        <a href="../daily/2026-11-16.html">2026-11-16</a>
+        
+        <a href="../daily/2026-11-15.html">2026-11-15</a>
+        
+        <a href="../daily/2026-11-14.html">2026-11-14</a>
+        
+        <a href="../daily/2026-11-13.html">2026-11-13</a>
+        
+        <a href="../daily/2026-11-12.html">2026-11-12</a>
+        
+        <a href="../daily/2026-11-11.html">2026-11-11</a>
+        
+        <a href="../daily/2026-11-10.html">2026-11-10</a>
+        
+        <a href="../daily/2026-11-09.html">2026-11-09</a>
+        
+        <a href="../daily/2026-11-08.html">2026-11-08</a>
+        
+        <a href="../daily/2026-11-07.html">2026-11-07</a>
+        
+        <a href="../daily/2026-11-06.html">2026-11-06</a>
+        
+        <a href="../daily/2026-11-05.html">2026-11-05</a>
+        
+        <a href="../daily/2026-11-04.html">2026-11-04</a>
+        
+        <a href="../daily/2026-11-03.html">2026-11-03</a>
+        
+        <a href="../daily/2026-11-02.html">2026-11-02</a>
+        
+        <a href="../daily/2026-11-01.html">2026-11-01</a>
+        
+        <a href="../daily/2026-10-31.html">2026-10-31</a>
+        
+        <a href="../daily/2026-10-30.html">2026-10-30</a>
+        
+        <a href="../daily/2026-10-29.html">2026-10-29</a>
+        
+        <a href="../daily/2026-10-28.html">2026-10-28</a>
+        
+        <a href="../daily/2026-10-27.html">2026-10-27</a>
+        
+        <a href="../daily/2026-10-26.html">2026-10-26</a>
+        
+        <a href="../daily/2026-10-25.html">2026-10-25</a>
+        
+        <a href="../daily/2026-10-24.html">2026-10-24</a>
+        
+        <a href="../daily/2026-10-23.html">2026-10-23</a>
+        
+        <a href="../daily/2026-10-22.html">2026-10-22</a>
+        
+        <a href="../daily/2026-10-21.html">2026-10-21</a>
+        
+        <a href="../daily/2026-10-20.html">2026-10-20</a>
+        
+        <a href="../daily/2026-10-19.html">2026-10-19</a>
+        
+        <a href="../daily/2026-10-18.html">2026-10-18</a>
+        
+        <a href="../daily/2026-10-17.html">2026-10-17</a>
+        
+        <a href="../daily/2026-10-16.html">2026-10-16</a>
+        
+        <a href="../daily/2026-10-15.html">2026-10-15</a>
+        
+        <a href="../daily/2026-10-14.html">2026-10-14</a>
+        
+        <a href="../daily/2026-10-13.html">2026-10-13</a>
+        
+        <a href="../daily/2026-10-12.html">2026-10-12</a>
+        
+        <a href="../daily/2026-10-11.html">2026-10-11</a>
+        
+        <a href="../daily/2026-10-10.html">2026-10-10</a>
+        
+        <a href="../daily/2026-10-09.html">2026-10-09</a>
+        
+        <a href="../daily/2026-10-08.html">2026-10-08</a>
+        
+        <a href="../daily/2026-10-07.html">2026-10-07</a>
+        
+        <a href="../daily/2026-10-06.html">2026-10-06</a>
+        
+        <a href="../daily/2026-10-05.html">2026-10-05</a>
+        
+        <a href="../daily/2026-10-04.html">2026-10-04</a>
+        
+        <a href="../daily/2026-10-03.html">2026-10-03</a>
+        
+        <a href="../daily/2026-10-02.html">2026-10-02</a>
+        
+        <a href="../daily/2026-10-01.html">2026-10-01</a>
+        
+        <a href="../daily/2026-09-30.html">2026-09-30</a>
+        
+        <a href="../daily/2026-09-29.html">2026-09-29</a>
+        
+        <a href="../daily/2026-09-28.html">2026-09-28</a>
+        
+        <a href="../daily/2026-09-27.html">2026-09-27</a>
+        
+        <a href="../daily/2026-09-26.html">2026-09-26</a>
+        
+        <a href="../daily/2026-09-25.html">2026-09-25</a>
+        
+        <a href="../daily/2026-09-24.html">2026-09-24</a>
+        
+        <a href="../daily/2026-09-23.html">2026-09-23</a>
+        
+        <a href="../daily/2026-09-22.html">2026-09-22</a>
+        
+        <a href="../daily/2026-09-21.html">2026-09-21</a>
+        
+        <a href="../daily/2026-09-20.html">2026-09-20</a>
+        
+        <a href="../daily/2026-09-19.html">2026-09-19</a>
+        
+        <a href="../daily/2026-09-18.html">2026-09-18</a>
+        
+        <a href="../daily/2026-09-17.html">2026-09-17</a>
+        
+        <a href="../daily/2026-09-16.html">2026-09-16</a>
+        
+        <a href="../daily/2026-09-15.html">2026-09-15</a>
+        
+        <a href="../daily/2026-09-14.html">2026-09-14</a>
+        
+        <a href="../daily/2026-09-13.html">2026-09-13</a>
+        
+        <a href="../daily/2026-09-12.html">2026-09-12</a>
+        
+        <a href="../daily/2026-09-11.html">2026-09-11</a>
+        
+        <a href="../daily/2026-09-10.html">2026-09-10</a>
+        
+        <a href="../daily/2026-09-09.html">2026-09-09</a>
+        
+        <a href="../daily/2026-09-08.html">2026-09-08</a>
+        
+        <a href="../daily/2026-09-07.html">2026-09-07</a>
+        
+        <a href="../daily/2026-09-06.html">2026-09-06</a>
+        
+        <a href="../daily/2026-09-05.html">2026-09-05</a>
+        
+        <a href="../daily/2026-09-04.html">2026-09-04</a>
+        
+        <a href="../daily/2026-09-03.html">2026-09-03</a>
+        
+        <a href="../daily/2026-09-02.html">2026-09-02</a>
+        
+        <a href="../daily/2026-09-01.html">2026-09-01</a>
+        
+        <a href="../daily/2026-08-31.html">2026-08-31</a>
+        
+        <a href="../daily/2026-08-30.html">2026-08-30</a>
+        
+        <a href="../daily/2026-08-29.html">2026-08-29</a>
+        
+        <a href="../daily/2026-08-28.html">2026-08-28</a>
+        
+        <a href="../daily/2026-08-27.html">2026-08-27</a>
+        
+        <a href="../daily/2026-08-26.html">2026-08-26</a>
+        
+        <a href="../daily/2026-08-25.html">2026-08-25</a>
+        
+        <a href="../daily/2026-08-24.html">2026-08-24</a>
+        
+        <a href="../daily/2026-08-23.html">2026-08-23</a>
+        
+        <a href="../daily/2026-08-22.html">2026-08-22</a>
+        
+        <a href="../daily/2026-08-21.html">2026-08-21</a>
+        
+        <a href="../daily/2026-08-20.html">2026-08-20</a>
+        
+        <a href="../daily/2026-08-19.html">2026-08-19</a>
+        
+        <a href="../daily/2026-08-18.html">2026-08-18</a>
+        
+        <a href="../daily/2026-08-17.html">2026-08-17</a>
+        
+        <a href="../daily/2026-08-16.html">2026-08-16</a>
+        
+        <a href="../daily/2026-08-15.html">2026-08-15</a>
+        
+        <a href="../daily/2026-08-14.html">2026-08-14</a>
+        
+        <a href="../daily/2026-08-13.html">2026-08-13</a>
+        
+        <a href="../daily/2026-08-12.html">2026-08-12</a>
+        
+        <a href="../daily/2026-08-11.html">2026-08-11</a>
+        
+        <a href="../daily/2026-08-10.html">2026-08-10</a>
+        
+        <a href="../daily/2026-08-09.html">2026-08-09</a>
+        
+        <a href="../daily/2026-08-08.html">2026-08-08</a>
+        
+        <a href="../daily/2026-08-07.html">2026-08-07</a>
+        
+        <a href="../daily/2026-08-06.html">2026-08-06</a>
+        
+        <a href="../daily/2026-08-05.html">2026-08-05</a>
+        
+        <a href="../daily/2026-08-04.html">2026-08-04</a>
+        
+        <a href="../daily/2026-08-03.html">2026-08-03</a>
+        
+        <a href="../daily/2026-08-02.html">2026-08-02</a>
+        
+      
+    </div>
+    <article class="card">
+      <div class="muted">2026-12-16
+        <span class="badge b-daily">
+          每日報告
+        </span>
+      </div>
+      <h1 id="2026-12-16">金融重點報告 2026-12-16</h1>
+<blockquote>
+<p>產出時間: 2026-12-16 00:21（台灣時間）
+資料截止: 12-15 23:56（收錄庫最新事件，若久久未前進代表蒐集上游疑中斷）
+品質儀表板: 資料新鮮度 ≤34min | 去重率 28.7% | 最大來源佔 17.5% | 驗證覆蓋 25.4% | ⚠️疑似誤殺 196
+本報告由 AI 自動生成，僅供參考，不構成投資建議。</p>
+</blockquote>
+<h2 id="_1">📅 行事曆排期事件</h2>
+<blockquote>
+<p>下列為今日／近期已排定、可能影響市場的重要事件（法人預期供參考）：</p>
+</blockquote>
+<ul>
+<li>📅 2026-12-17 [高]中央銀行：央行理監事會議（第四季）</li>
+</ul>
+<hr />
+<h2 id="_2">🆕 本次新增事件（置頂：最新產出）</h2>
+<blockquote>
+<p>本次新增 <strong>60 筆</strong>，重要 35 筆</p>
+</blockquote>
+<p><strong>重要事件（severity ≥ 1）</strong>：</p>
+<ul>
+<li><strong>[12-15 23:47]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Principal Financial’s 401(k) plans are back online following cybersecurity outage <code>marketwatch</code></li>
+<li><strong style="color:#174ea6">影響</strong>: Principal Financial 401(k) 系統恢復，對公司股價僅有微弱正面提振，市場影響有限。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>PFG</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Oracle jumps as cloud growth, funding ease AI worries <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Oracle 雲端業務增長帶動股價上漲，提振美股科技板塊情緒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>ORCL</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:37]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[地緣政治][negative]</strong> The U.S. Has the Chips but China Controls the Robots <code>nytbusiness</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 中美技術供應鏈緊張，可能限制中國機器人產業，同時提升美國晶片需求，對半導體股形成兩面風險。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 美股早盤Cloudflare大漲！AI網攻掀全球恐慌 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Cloudflare 受 AI 網路攻擊恐慌帶動資安需求，股價大漲，資安板塊受惠。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NET</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> The producer price index shows inflation before it reaches consumers - qz.com <code>google-news:inflation CPI</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: PPI 上升顯示上游通膨壓力，可能推高美債收益率並抑制股市。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> TWA00 加權指數- 沃旭奪大肚風電開發權，鴻海斥巨資併和暄綠能- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 鴻海大手筆併購和暄綠能，提升其再生能源布局，對台股加權指數及相關綠能股有正面刺激。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2317</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> TREASURIES-Yields mixed as producer prices ease - marketscreener.com <code>google-news:Treasury yields</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: PPI 數據緩和使美國國債收益率呈現混合走勢，短期內利率壓力減輕。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom <code>marketwatch</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達給予亞馬遜長達364天的晶片帳款支付期，引發市場對AI資本支出循環與企業現金流的檢視。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AMZN</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[finance][negative]</strong> Mis-sold car finance scheme scrapped - what happens now? <code>bbcbusiness</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 英國金融行為監理局取消汽車融資賠償計畫，增添消費者求償不確定性，對英國銀行與金融服務股中短期帶來微幅雜音。</p>
+</li>
+<li>
+<p><strong>[12-15 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> In Trade Rivalry, the U.S. Has the Chips but China Controls the Robots <code>nytbusiness</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美中貿易戰延伸至科技關鍵節點，美國掌握晶片而中國掌控機器人與供應鏈樞紐，加劇全球科技供應鏈分裂風險。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains <code>seekingalpha</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國核心PPI高於預期，顯示通膨黏著度高，美股受壓抑，僅受惠財報利多的個股（如Oracle）逆勢走強。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>ORCL,DJI,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][negative]</strong> Centrus Energy stock hits 52-week low at 68.95 USD <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Centrus Energy 股價創 52 週新低，反映能源與核燃料相關個股短線賣壓沈重。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>LEEU</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][negative]</strong> Bank OZK stock hits 52-week low at 42.97 USD <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Bank OZK 創 52 週新低，顯示地區性銀行資產品質或商辦曝險仍受市場質疑。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>OZK</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:07]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][negative]</strong> SoundHound AI stock hits 52-week low at 2.38 USD <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: SoundHound AI 跌至 52 週新低，反映高估值 AI 概念股在資金收緊或題材冷卻時遭到拋售。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SOUN</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 甲骨文營收預測樂觀緩解投資人疑慮　美股三大指數開盤走高 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 甲骨文強勁的營收預測緩解了市場對AI基礎設施過熱的疑慮，帶動美股四大指數開盤走高，提振半導體與AI供應鏈情緒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:46]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> 美參議員提草案嚴管AI 釀嚴重危害高層恐面臨刑責坐牢 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美參議員提議嚴管AI並對高層祭出刑責草案，若立法恐對科技巨擘營運與創新步伐造成實質合規壓力與情緒打壓。</p>
+</li>
+<li>
+<p><strong>[12-15 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 快訊》台指期夜盤收復36K大關 科技股回彈 費半跳漲逾2％ <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台指期夜盤隨美股費半大漲逾2%而收復36K大關，有效化解台股現貨市場先前急跌的悲觀情緒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> 〈美股早盤〉甲骨文財報點火！科技股領軍主要指數開高 Fed升息壓力仍在 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 甲骨文財報點火科技股開高，但美國11月核心PPI月增0.4%高於預期，使聯準會升息及維持高利率壓力仍在，牽動債市與匯市敏感神經。</p>
+</li>
+<li>
+<p><strong>[12-15 23:17]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage) - Investor's Business Daily <code>google-news:stock market rally</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 熱絡的通膨報告（PPI高於預期）使道瓊指數承壓，企業財報（如Oracle）則支撐特定科技股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DJI,ORCL</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> Energy and Tech Deals Drive Eurasian Investment Push at Miami G20 - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 邁阿密 G20 聚焦歐亞能源與科技投資合作，對大宗商品與地緣政經布局具中長期戰略意義。</p>
+</li>
+<li>
+<p><strong>[12-15 23:06]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> TWA00 加權指數- 輝達市值蒸發三兆美元，台廠AI供應鏈受衝擊- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 傳出輝達市值大減與AI供應鏈受衝擊消息，直接壓抑台股加權指數與相關半導體權值股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,2330,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data - WSJ <code>google-news:Treasury yields</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國 wholesale price data（批發價格/生產者物價數據）雜音互見，美債殖利率持平表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美國公債</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> Kevin Warsh’s Interest Rate Hikes Just Pushed Wall Street’s Most Famous Recession Indicator to a 2-Year Extreme - 24/7 Wall St. <code>google-news:Treasury yields</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Kevin Warsh 相關政策或利率路徑預期，推升華爾街知名衰退指標至兩年極端水位，債市與總經情緒審慎。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美國公債</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:58]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 快訊／甲骨文領軍科技股回彈！費半強漲2％、台積電ADR翻紅 台指期夜盤站上36000大關 - Yahoo股市 <code>google-news:台股 大漲</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 甲骨文帶動科技股反彈，費半強漲 2%、台積電 ADR 翻紅並推升台指期夜盤表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>ORCL,TSM,費半,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:46]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> 快訊／美股開盤4大指數全紅！費半大漲逾2% 輝達逆勢續跌 - TVBS新聞 <code>google-news:台股 大漲</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股開盤全面走高且費半大漲逾2%，但輝達逆勢續跌顯示資金在大型科技股內部出現輪動與獲利了結現象。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> AI boom adds to stubborn U.S. inflation, wholesale-price report shows <code>marketwatch</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 最新公布的美國生產者物價指數(PPI)報告顯示，雖然油價下跌壓低整體成本，但AI相關設備等核心領域通膨仍然頑固。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>US10Y,美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Ingram Micro expands partnership with Google Cloud to increase SMB AI adoption <code>seekingalpha</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 英邁（Ingram Micro）擴大與Google Cloud合作推動中小企業AI採用，對Google雲端業務正面。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>GOOGL</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> U.S. stocks rise as Oracle gains, investors assess mixed PPI report <code>seekingalpha</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股期指與現貨受Oracle大漲及投資人消化混合PPI通膨報告激勵而走高。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>ORCL,DJIA,SPX</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 美股大盤漲銀行股卻逆勢挫 高盛大摩年跌約一成敲響警鐘 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股大盤上漲但大型銀行股逆勢走跌，高盛和大摩年跌約一成發出警訊，顯示實體經濟放貸動能與金融類股基本面背離。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>GS,MS</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Why is the US stock market rising today? Dow Jones, S&amp;P 500 and Nasdaq all in green as Oracle jumps 7% whi - The Economic Times <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數全面上揚，主要受惠於Oracle（甲骨文）股價強彈7%帶動科技股氣勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>ORCL,DJIA,SPX,NDX</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Stock Market Today: Dow Wavers After Surprise Inflation Data; Oracle, Tesla Rally (Live Coverage) - Investor's Business Daily <code>google-news:stock market rally</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國股市受意外的通膨數據干擾，道瓊指數走勢震盪，但Oracle與Tesla等個股逆勢走揚。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,ORCL,DJIA</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> High Core Inflation Driven Solely By Energy And Tariffs - Seeking Alpha <code>google-news:inflation CPI</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 分析指出高核心通膨主要由能源與關稅驅動，影響市場對總體價格走勢的評估。</p>
+</li>
+<li>
+<p><strong>[12-15 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[地緣政治][negative]</strong> Geopolitical tensions, fiscal imbalances pose severe risks to Romania's financial stability - c-bank - SeeNews <code>google-news:geopolitical conflict</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 羅馬尼亞央行警告地緣政治緊張與財政失衡對該國金融穩定構成嚴重風險，影響區域資產信心。</p>
+</li>
+<li>
+<p><strong>[12-15 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> U.S. CPI and PPI both turned negative on a monthly basis! The PPI recorded its first decline in five months, prompting growing calls from Morgan Stanley to "buy the dip." - Moomoo <code>google-news:inflation CPI</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國最新公布的 CPI 與 PPI 數據顯示部分月增率轉負且 PPI 創五個月來首次下跌，但核心 PPI 高於預期，引发市場對通膨降溫與聯準會政策走向的多空交織解讀。</p>
+</li>
+<li>
+<p><strong>[12-15 22:38]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][negative]</strong> Crude oil forecast: WTI threatens trend break amid 2027 surplus fears | Technical Tuesday - Forex.com <code>google-news:oil price crude</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: WTI原油面臨2027年供應過剩的擔憂，技術面臨跌破長期趨勢線的威脅，對能源類股與大宗商品市場形成壓力。</li>
+</ul>
+<p><strong>其他同時段收錄（未分析，共 25 筆）</strong>：</p>
+<ul>
+<li><strong>[12-15 23:44]</strong> They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’（<code>nytbusiness</code>）</li>
+<li><strong>[12-15 23:28]</strong> Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts（<code>marketwatch</code>）</li>
+<li><strong>[12-15 22:42]</strong> 快訊》台指期夜盤36K得而復失 美股變臉 道指早盤翻黑挫近400點（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-15 23:11]</strong> Stock Market Today: Dow Slips 287 Points, Nasdaq Edges Up as Oracle Jumps 9.6% on AI Results - Around Prague（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-15 23:11]</strong> S&amp;P 500 Today: What Investors Need to Know as the Stock Market Opens - The Globe and Mail（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-15 23:30]</strong> Qatar Restarts All Undamaged LNG Production Units - Crude Oil Prices Today | OilPrice.com（<code>google-news:oil price crude</code>）</li>
+<li><strong>[12-15 23:12]</strong> Crude Oil Prices Rise on Saudi Output Cut, 15 Dec 2026 - CMB News（<code>google-news:oil price crude</code>）</li>
+<li><strong>[12-15 23:27]</strong> TWA00 加權指數- 美股開盤，科技股又崩了，明天台股有機會繼續大跌- 股市爆料同學會 - CMoney（<code>google-news:加權指數</code>）</li>
+<li><strong>[12-15 23:24]</strong> Gold Reclaims Momentum Near $3,700 as Rate Expectations and Central-Bank Demand Collide - kalkine.ca（<code>google-news:central bank policy</code>）</li>
+<li><strong>[12-15 23:20]</strong> TWA00 加權指數- 明明今晚PPI通膨數據很多項低於預期，但數據一公佈後，美股 - 股市爆料同學會 - CMoney（<code>google-news:加權指數</code>）</li>
+<li><strong>[12-15 23:02]</strong> Treasury Yields Split After Producer Prices Fell In November - Finimize（<code>google-news:Treasury yields</code>）</li>
+<li><strong>[12-15 22:44]</strong> TWA00 加權指數 - 外資不是傻了 明天結算 拉高給你各位跑啊🤩 - 股市爆料同學會 - CMoney（<code>google-news:加權指數</code>）</li>
+<li><strong>[12-15 23:19]</strong> Ishares ESG Aware MSCI USA Value ETF declares $0.2222 dividend（<code>seekingalpha</code>）</li>
+<li><strong>[12-15 23:16]</strong> iShares US Regional Banks ETF declares $0.4376 dividend（<code>seekingalpha</code>）</li>
+<li><strong>[12-15 23:14]</strong> Meet the supermarket bargain hunters doing Christmas dinner for under £20（<code>bbcbusiness</code>）</li>
+<li><strong>[12-15 22:38]</strong> My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.（<code>marketwatch</code>）</li>
+<li><strong>[12-15 22:45]</strong> JPMorgan Active Bond ETF declares monthly LTCG distribution of $0.0205（<code>seekingalpha</code>）</li>
+<li><strong>[12-15 22:34]</strong> Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses（<code>cnbc</code>）</li>
+<li><strong>[12-15 22:28]</strong> 全球資安風暴重創跨國基建 幣安遭竊63億美元破紀錄（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-15 22:37]</strong> US Stock Market Today: Nasdaq Spikes 1% On Tech Rebound; S&amp;P 500, Dow In Green On In-Line Inflation Print - NDTV Profit（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-15 22:25]</strong> US Stocks Set for Higher Open as Oracle Earnings Lift Technology Sector Sentiment: Dow Jones, S&amp;P, Nasdaq, Wall Street Futures - Yahoo Finance（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-15 22:25]</strong> Wall Street Futures Advance as Oracle Results Support Technology Shares and Producer Prices Ease: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance UK（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-15 22:34]</strong> Core PPI data 'continue to disappoint' amid elevated inflation - InvestmentNews（<code>google-news:inflation CPI</code>）</li>
+<li><strong>[12-15 22:30]</strong> China’s Sinopec Says Global Oil Demand Could Peak by 2030 - Crude Oil Prices Today | OilPrice.com（<code>google-news:oil price crude</code>）</li>
+<li><strong>[12-15 22:24]</strong> 台股回吐1萬3千點！8檔主動式ETF績效曝「瑤池金母僅第2」 00985A漲31.74%獨贏大盤 - Yahoo股市（<code>google-news:加權指數</code>）</li>
+</ul>
+<hr />
+<h2 id="_3">市場行情快照</h2>
+<pre><code>加權指數            36,102.06    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-2.50%
+台積電              2,000.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.44%
+鴻海                 206.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.44%
+聯發科              3,355.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.75%
+台達電                919.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.23%
+富邦金                117.50  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.49%
+S&amp;P 500          6,966.08    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.26%
+納斯達克            23,387.84    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.34%
+費城半導體指數          8,997.84    點 <span style="color:#c0392b;font-weight:bold">▲</span>+1.26%
+道瓊              48,077.71    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.87%
+日經225           58,198.21    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.83%
+上證指數             3,627.56    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.14%
+Apple              330.07  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.78%
+Microsoft          428.64  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.11%
+NVIDIA             121.53  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.69%
+Amazon             255.10  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.72%
+Tesla              369.15  USD <span style="color:#c0392b;font-weight:bold">▲</span>+1.82%
+美元/日圓              161.93  JPY <span style="color:#c0392b;font-weight:bold">▲</span>+0.32%
+美元/台幣               33.09  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+0.14%
+歐元/美元                1.08  EUR <span style="color:#2e7d32;font-weight:bold">▼</span>-0.29%
+美元/人民幣               6.69  CNY <span style="color:#c0392b;font-weight:bold">▲</span>+0.17%
+WTI原油               76.22  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.68%
+布蘭特原油               82.01  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-3.27%
+黃金               3,718.70  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.79%
+美元指數DXY            105.90    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.02%
+美債10年殖利率             4.86    % <span style="color:#2e7d32;font-weight:bold">▼</span>-0.04%
+</code></pre>
+<blockquote>
+<p>（快照資料時間：2026-12-15 22:30，台股收盤為最近一個交易日）</p>
+</blockquote>
+<h2 id="severity-2">重大事件（severity ≥ 2）</h2>
+<ul>
+<li><strong>[12-15 23:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Oracle jumps as cloud growth, funding ease AI worries</li>
+<li><strong style="color:#174ea6">影響</strong>: Oracle 雲端業務增長帶動股價上漲，提振美股科技板塊情緒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>ORCL</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> The producer price index shows inflation before it reaches consumers - qz.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: PPI 上升顯示上游通膨壓力，可能推高美債收益率並抑制股市。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:37]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[地緣政治][negative]</strong> The U.S. Has the Chips but China Controls the Robots</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 中美技術供應鏈緊張，可能限制中國機器人產業，同時提升美國晶片需求，對半導體股形成兩面風險。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 美股早盤Cloudflare大漲！AI網攻掀全球恐慌</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Cloudflare 受 AI 網路攻擊恐慌帶動資安需求，股價大漲，資安板塊受惠。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NET</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> TWA00 加權指數- 沃旭奪大肚風電開發權，鴻海斥巨資併和暄綠能- 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 鴻海大手筆併購和暄綠能，提升其再生能源布局，對台股加權指數及相關綠能股有正面刺激。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2317</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> TREASURIES-Yields mixed as producer prices ease - marketscreener.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: PPI 數據緩和使美國國債收益率呈現混合走勢，短期內利率壓力減輕。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達給予亞馬遜長達364天的晶片帳款支付期，引發市場對AI資本支出循環與企業現金流的檢視。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AMZN</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> In Trade Rivalry, the U.S. Has the Chips but China Controls the Robots</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美中貿易戰延伸至科技關鍵節點，美國掌握晶片而中國掌控機器人與供應鏈樞紐，加劇全球科技供應鏈分裂風險。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國核心PPI高於預期，顯示通膨黏著度高，美股受壓抑，僅受惠財報利多的個股（如Oracle）逆勢走強。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>ORCL,DJI,SPY</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:17]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage) - Investor's Business Daily</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 熱絡的通膨報告（PPI高於預期）使道瓊指數承壓，企業財報（如Oracle）則支撐特定科技股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DJI,ORCL</code></p>
+</li>
+<li>
+<p><strong>[12-15 23:06]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> TWA00 加權指數- 輝達市值蒸發三兆美元，台廠AI供應鏈受衝擊- 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 傳出輝達市值大減與AI供應鏈受衝擊消息，直接壓抑台股加權指數與相關半導體權值股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,2330,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:58]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 快訊／甲骨文領軍科技股回彈！費半強漲2％、台積電ADR翻紅 台指期夜盤站上36000大關 - Yahoo股市</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 甲骨文帶動科技股反彈，費半強漲 2%、台積電 ADR 翻紅並推升台指期夜盤表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>ORCL,TSM,費半,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data - WSJ</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國 wholesale price data（批發價格/生產者物價數據）雜音互見，美債殖利率持平表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美國公債</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> Kevin Warsh’s Interest Rate Hikes Just Pushed Wall Street’s Most Famous Recession Indicator to a 2-Year Extreme - 24/7 Wall St.</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Kevin Warsh 相關政策或利率路徑預期，推升華爾街知名衰退指標至兩年極端水位，債市與總經情緒審慎。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美國公債</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 甲骨文營收預測樂觀緩解投資人疑慮　美股三大指數開盤走高</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 甲骨文強勁的營收預測緩解了市場對AI基礎設施過熱的疑慮，帶動美股四大指數開盤走高，提振半導體與AI供應鏈情緒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> AI boom adds to stubborn U.S. inflation, wholesale-price report shows</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 最新公布的美國生產者物價指數(PPI)報告顯示，雖然油價下跌壓低整體成本，但AI相關設備等核心領域通膨仍然頑固。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>US10Y,美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:46]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> 美參議員提草案嚴管AI 釀嚴重危害高層恐面臨刑責坐牢</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美參議員提議嚴管AI並對高層祭出刑責草案，若立法恐對科技巨擘營運與創新步伐造成實質合規壓力與情緒打壓。</p>
+</li>
+<li>
+<p><strong>[12-15 22:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> High Core Inflation Driven Solely By Energy And Tariffs - Seeking Alpha</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 分析指出高核心通膨主要由能源與關稅驅動，影響市場對總體價格走勢的評估。</p>
+</li>
+<li>
+<p><strong>[12-15 22:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> U.S. stocks rise as Oracle gains, investors assess mixed PPI report</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股期指與現貨受Oracle大漲及投資人消化混合PPI通膨報告激勵而走高。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>ORCL,DJIA,SPX</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Stock Market Today: Dow Wavers After Surprise Inflation Data; Oracle, Tesla Rally (Live Coverage) - Investor's Business Daily</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國股市受意外的通膨數據干擾，道瓊指數走勢震盪，但Oracle與Tesla等個股逆勢走揚。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,ORCL,DJIA</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 快訊》台指期夜盤收復36K大關 科技股回彈 費半跳漲逾2％</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台指期夜盤隨美股費半大漲逾2%而收復36K大關，有效化解台股現貨市場先前急跌的悲觀情緒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 美股大盤漲銀行股卻逆勢挫 高盛大摩年跌約一成敲響警鐘</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股大盤上漲但大型銀行股逆勢走跌，高盛和大摩年跌約一成發出警訊，顯示實體經濟放貸動能與金融類股基本面背離。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>GS,MS</code></p>
+</li>
+<li>
+<p><strong>[12-15 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> U.S. CPI and PPI both turned negative on a monthly basis! The PPI recorded its first decline in five months, prompting growing calls from Morgan Stanley to "buy the dip." - Moomoo</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國最新公布的 CPI 與 PPI 數據顯示部分月增率轉負且 PPI 創五個月來首次下跌，但核心 PPI 高於預期，引发市場對通膨降溫與聯準會政策走向的多空交織解讀。</p>
+</li>
+<li>
+<p><strong>[12-15 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> 〈美股早盤〉甲骨文財報點火！科技股領軍主要指數開高 Fed升息壓力仍在</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 甲骨文財報點火科技股開高，但美國11月核心PPI月增0.4%高於預期，使聯準會升息及維持高利率壓力仍在，牽動債市與匯市敏感神經。</p>
+</li>
+<li>
+<p><strong>[12-15 22:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][negative]</strong> 10-year Treasury yield ticks higher after November core producer prices were higher than expected</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 11月核心生產者物價指數（PPI）高於預期，顯示批發通脹壓力仍存，推動10年期美債收益率走揚，債市價格受壓。</p>
+</li>
+<li>
+<p><strong>[12-15 21:50]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月PPI整體月減0.1%，但核心PPI月增0.4%高於預期，顯示通膨黏著度仍在，推升美債殖利率並支撐美元。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-15 21:48]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> TWA00 加權指數- 🔥台股重挫926點！外資投信同步賣超，跌破前波短線支撐🔎 - 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台股重挫926點並跌破前波支撐，外資與投信同步賣超，引發系統性停損賣壓與期現貨聯動下跌。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-15 21:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> Gold and Silver Ease as Hotter Core PPI Pushes Treasury Yields Higher - FXEmpire</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月核心PPI高於預期推升美債殖利率，增加無息資產持有成本，導致黃金與白銀價格回檔走軟。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></li>
+</ul>
+<hr />
+<h2 id="_4">分類彙整</h2>
+<h3 id="29">股市（29）</h3>
+<ul>
+<li><strong>[12-15 23:47]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Principal Financial’s 401(k) plans are back online following cybersecurity outage</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Principal Financial 401(k) 系統恢復，對公司股價僅有微弱正面提振，市場影響有限。</p>
+</li>
+<li>
+<p><strong>[12-15 23:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Oracle jumps as cloud growth, funding ease AI worries</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Oracle 雲端業務增長帶動股價上漲，提振美股科技板塊情緒。</p>
+</li>
+<li>
+<p><strong>[12-15 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 美股早盤Cloudflare大漲！AI網攻掀全球恐慌</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Cloudflare 受 AI 網路攻擊恐慌帶動資安需求，股價大漲，資安板塊受惠。</p>
+</li>
+<li>
+<p><strong>[12-15 23:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> TWA00 加權指數- 沃旭奪大肚風電開發權，鴻海斥巨資併和暄綠能- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 鴻海大手筆併購和暄綠能，提升其再生能源布局，對台股加權指數及相關綠能股有正面刺激。</p>
+</li>
+<li>
+<p><strong>[12-15 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達給予亞馬遜長達364天的晶片帳款支付期，引發市場對AI資本支出循環與企業現金流的檢視。</p>
+</li>
+<li>
+<p><strong>[12-15 23:19]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Ishares ESG Aware MSCI USA Value ETF declares $0.2222 dividend</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: ETF發放股利為常規公司行動，對整體美股大盤與價值型股票無實質重大影響。</p>
+</li>
+<li>
+<p><strong>[12-15 23:16]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> iShares US Regional Banks ETF declares $0.4376 dividend</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國區域銀行ETF宣告配息，屬於正常分紅公告，對整體銀行板塊股價無重大影響。</p>
+</li>
+<li>
+<p><strong>[12-15 23:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Centrus Energy stock hits 52-week low at 68.95 USD</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Centrus Energy 股價創 52 週新低，反映能源與核燃料相關個股短線賣壓沈重。</p>
+</li>
+<li>
+<p><strong>[12-15 23:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Bank OZK stock hits 52-week low at 42.97 USD</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Bank OZK 創 52 週新低，顯示地區性銀行資產品質或商辦曝險仍受市場質疑。</p>
+</li>
+<li>
+<p><strong>[12-15 23:07]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> SoundHound AI stock hits 52-week low at 2.38 USD</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: SoundHound AI 跌至 52 週新低，反映高估值 AI 概念股在資金收緊或題材冷卻時遭到拋售。</p>
+</li>
+<li>
+<p><strong>[12-15 23:06]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> TWA00 加權指數- 輝達市值蒸發三兆美元，台廠AI供應鏈受衝擊- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 傳出輝達市值大減與AI供應鏈受衝擊消息，直接壓抑台股加權指數與相關半導體權值股表現。</p>
+</li>
+<li>
+<p><strong>[12-15 22:58]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 快訊／甲骨文領軍科技股回彈！費半強漲2％、台積電ADR翻紅 台指期夜盤站上36000大關 - Yahoo股市</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 甲骨文帶動科技股反彈，費半強漲 2%、台積電 ADR 翻紅並推升台指期夜盤表現。</p>
+</li>
+<li>
+<p><strong>[12-15 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 甲骨文營收預測樂觀緩解投資人疑慮　美股三大指數開盤走高</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 甲骨文強勁的營收預測緩解了市場對AI基礎設施過熱的疑慮，帶動美股四大指數開盤走高，提振半導體與AI供應鏈情緒。</p>
+</li>
+<li>
+<p><strong>[12-15 22:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Ingram Micro expands partnership with Google Cloud to increase SMB AI adoption</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 英邁（Ingram Micro）擴大與Google Cloud合作推動中小企業AI採用，對Google雲端業務正面。</p>
+</li>
+<li>
+<p><strong>[12-15 22:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Why is the US stock market rising today? Dow Jones, S&amp;P 500 and Nasdaq all in green as Oracle jumps 7% whi - The Economic Times</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股四大指數全面上揚，主要受惠於Oracle（甲骨文）股價強彈7%帶動科技股氣勢。</p>
+</li>
+<li>
+<p><strong>[12-15 22:46]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 快訊／美股開盤4大指數全紅！費半大漲逾2% 輝達逆勢續跌 - TVBS新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股開盤全面走高且費半大漲逾2%，但輝達逆勢續跌顯示資金在大型科技股內部出現輪動與獲利了結現象。</p>
+</li>
+<li>
+<p><strong>[12-15 22:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> U.S. stocks rise as Oracle gains, investors assess mixed PPI report</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股期指與現貨受Oracle大漲及投資人消化混合PPI通膨報告激勵而走高。</p>
+</li>
+<li>
+<p><strong>[12-15 22:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Stock Market Today: Dow Wavers After Surprise Inflation Data; Oracle, Tesla Rally (Live Coverage) - Investor's Business Daily</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國股市受意外的通膨數據干擾，道瓊指數走勢震盪，但Oracle與Tesla等個股逆勢走揚。</p>
+</li>
+<li>
+<p><strong>[12-15 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 快訊》台指期夜盤收復36K大關 科技股回彈 費半跳漲逾2％</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台指期夜盤隨美股費半大漲逾2%而收復36K大關，有效化解台股現貨市場先前急跌的悲觀情緒。</p>
+</li>
+<li>
+<p><strong>[12-15 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 美股大盤漲銀行股卻逆勢挫 高盛大摩年跌約一成敲響警鐘</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股大盤上漲但大型銀行股逆勢走跌，高盛和大摩年跌約一成發出警訊，顯示實體經濟放貸動能與金融類股基本面背離。</p>
+</li>
+<li>
+<p><strong>[12-15 22:23]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> JPMorgan International Value ETF declares $2.019 annual dividend</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: ETF發放年度股息，為日常資本市場常態，對整體資產價格與大盤無實質直接影響。</p>
+</li>
+<li>
+<p><strong>[12-15 22:22]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> JPMorgan International Research Enhanced Equity ETF declares $1.6565 dividend</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: ETF宣布配息，屬常規收益分配，對股票市場與相關海外標的影響極微。</p>
+</li>
+<li>
+<p><strong>[12-15 22:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Oracle rises as cloud growth eases funding worries, but AI fears linger</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 甲骨文（ORCL）雲端業務增長緩解資金籌措憂慮，股價上揚，但AI相關擔憂仍在，對軟體與雲端族群形成分化影響。</p>
+</li>
+<li>
+<p><strong>[12-15 22:12]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Lam Research partners with ASU on semiconductor education</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 科林研發（Lam Research）與ASU合作半導體教育，屬於長期人才與產學布局，對短期股價與半導體設備市場無直接影響。</p>
+</li>
+<li>
+<p><strong>[12-15 22:06]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Tesla's self-driving system approved for whole of EU</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 特斯拉全自動駕駛（FSD）系統獲歐盟全境批准，為其自動駕駛商業化與海外擴展取得重大法規突破，利多特斯拉及自駕概念股。</p>
+</li>
+<li>
+<p><strong>[12-15 22:06]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 台股回檔投信看好高股息與平衡型ETF重獲青睞| 證券 - 中央社 CNA</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股回檔之際，資金轉向防禦型的高股息與平衡型ETF，有助於穩定部分散戶信心。</p>
+</li>
+<li>
+<p><strong>[12-15 22:01]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 網銀盜轉誰該賠？金管會召集國銀總座 揭九件評議案警訊 - UDN</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 金管會關注網銀盜轉與評議案，將增加銀行業法遵與資安成本，對金融股短線評價略有壓抑。</p>
+</li>
+<li>
+<p><strong>[12-15 21:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> PowerBank regains Nasdaq minimum bid price compliance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: PowerBank重新符合那斯達克最低收盤價合規要求，免除下市危機，對個股為正面利多，對整體市場影響輕微。</p>
+</li>
+<li>
+<p><strong>[12-15 21:48]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> TWA00 加權指數- 🔥台股重挫926點！外資投信同步賣超，跌破前波短線支撐🔎 - 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台股重挫926點並跌破前波支撐，外資與投信同步賣超，引發系統性停損賣壓與期現貨聯動下跌。</li>
+</ul>
+<h3 id="4">債市（4）</h3>
+<ul>
+<li><strong>[12-15 23:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> TREASURIES-Yields mixed as producer prices ease - marketscreener.com</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: PPI 數據緩和使美國國債收益率呈現混合走勢，短期內利率壓力減輕。</p>
+</li>
+<li>
+<p><strong>[12-15 22:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data - WSJ</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國 wholesale price data（批發價格/生產者物價數據）雜音互見，美債殖利率持平表現。</p>
+</li>
+<li>
+<p><strong>[12-15 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> JPMorgan Active Bond ETF declares monthly LTCG distribution of $0.0205</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 摩根大通主動型債券ETF宣布每月的長期資本利得（LTCG）分派，對整體市場影響輕微。</p>
+</li>
+<li>
+<p><strong>[12-15 22:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 10-year Treasury yield ticks higher after November core producer prices were higher than expected</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 11月核心生產者物價指數（PPI）高於預期，顯示批發通脹壓力仍存，推動10年期美債收益率走揚，債市價格受壓。</li>
+</ul>
+<h3 id="3">商品(油金)（3）</h3>
+<ul>
+<li><strong>[12-15 22:38]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Crude oil forecast: WTI threatens trend break amid 2027 surplus fears | Technical Tuesday - Forex.com</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: WTI原油面臨2027年供應過剩的擔憂，技術面臨跌破長期趨勢線的威脅，對能源類股與大宗商品市場形成壓力。</p>
+</li>
+<li>
+<p><strong>[12-15 22:16]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> WTI Oil Slips as U.S. Crude Inventories Build for Five Weeks - FXEmpire</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國原油庫存連續五週增加，引發供給過剩疑慮，導致WTI原油期貨價格下滑，對能源類股偏空。</p>
+</li>
+<li>
+<p><strong>[12-15 21:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Gold and Silver Ease as Hotter Core PPI Pushes Treasury Yields Higher - FXEmpire</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月核心PPI高於預期推升美債殖利率，增加無息資產持有成本，導致黃金與白銀價格回檔走軟。</li>
+</ul>
+<h3 id="4_1">地緣政治（4）</h3>
+<ul>
+<li><strong>[12-15 23:37]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> The U.S. Has the Chips but China Controls the Robots</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中美技術供應鏈緊張，可能限制中國機器人產業，同時提升美國晶片需求，對半導體股形成兩面風險。</p>
+</li>
+<li>
+<p><strong>[12-15 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> In Trade Rivalry, the U.S. Has the Chips but China Controls the Robots</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美中貿易戰延伸至科技關鍵節點，美國掌握晶片而中國掌控機器人與供應鏈樞紐，加劇全球科技供應鏈分裂風險。</p>
+</li>
+<li>
+<p><strong>[12-15 22:46]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 美參議員提草案嚴管AI 釀嚴重危害高層恐面臨刑責坐牢</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美參議員提議嚴管AI並對高層祭出刑責草案，若立法恐對科技巨擘營運與創新步伐造成實質合規壓力與情緒打壓。</p>
+</li>
+<li>
+<p><strong>[12-15 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Geopolitical tensions, fiscal imbalances pose severe risks to Romania's financial stability - c-bank - SeeNews</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 羅馬尼亞央行警告地緣政治緊張與財政失衡對該國金融穩定構成嚴重風險，影響區域資產信心。</li>
+</ul>
+<h3 id="13">總體經濟（13）</h3>
+<ul>
+<li><strong>[12-15 23:44]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 資訊不足，與金融市場直接關聯不明。</p>
+</li>
+<li>
+<p><strong>[12-15 23:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> The producer price index shows inflation before it reaches consumers - qz.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: PPI 上升顯示上游通膨壓力，可能推高美債收益率並抑制股市。</p>
+</li>
+<li>
+<p><strong>[12-15 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國核心PPI高於預期，顯示通膨黏著度高，美股受壓抑，僅受惠財報利多的個股（如Oracle）逆勢走強。</p>
+</li>
+<li>
+<p><strong>[12-15 23:17]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage) - Investor's Business Daily</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 熱絡的通膨報告（PPI高於預期）使道瓊指數承壓，企業財報（如Oracle）則支撐特定科技股表現。</p>
+</li>
+<li>
+<p><strong>[12-15 23:14]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Meet the supermarket bargain hunters doing Christmas dinner for under £20</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 英國消費者在聖誕節採購上尋找折扣商品，反映生活成本壓力，對總體經濟與金融市場無直接重大影響。</p>
+</li>
+<li>
+<p><strong>[12-15 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Energy and Tech Deals Drive Eurasian Investment Push at Miami G20 - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 邁阿密 G20 聚焦歐亞能源與科技投資合作，對大宗商品與地緣政經布局具中長期戰略意義。</p>
+</li>
+<li>
+<p><strong>[12-15 22:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Kevin Warsh’s Interest Rate Hikes Just Pushed Wall Street’s Most Famous Recession Indicator to a 2-Year Extreme - 24/7 Wall St.</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Kevin Warsh 相關政策或利率路徑預期，推升華爾街知名衰退指標至兩年極端水位，債市與總經情緒審慎。</p>
+</li>
+<li>
+<p><strong>[12-15 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> AI boom adds to stubborn U.S. inflation, wholesale-price report shows</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 最新公布的美國生產者物價指數(PPI)報告顯示，雖然油價下跌壓低整體成本，但AI相關設備等核心領域通膨仍然頑固。</p>
+</li>
+<li>
+<p><strong>[12-15 22:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> High Core Inflation Driven Solely By Energy And Tariffs - Seeking Alpha</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 分析指出高核心通膨主要由能源與關稅驅動，影響市場對總體價格走勢的評估。</p>
+</li>
+<li>
+<p><strong>[12-15 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> U.S. CPI and PPI both turned negative on a monthly basis! The PPI recorded its first decline in five months, prompting growing calls from Morgan Stanley to "buy the dip." - Moomoo</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國最新公布的 CPI 與 PPI 數據顯示部分月增率轉負且 PPI 創五個月來首次下跌，但核心 PPI 高於預期，引发市場對通膨降溫與聯準會政策走向的多空交織解讀。</p>
+</li>
+<li>
+<p><strong>[12-15 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 〈美股早盤〉甲骨文財報點火！科技股領軍主要指數開高 Fed升息壓力仍在</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 甲骨文財報點火科技股開高，但美國11月核心PPI月增0.4%高於預期，使聯準會升息及維持高利率壓力仍在，牽動債市與匯市敏感神經。</p>
+</li>
+<li>
+<p><strong>[12-15 22:19]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Hungary central bank says careful approach to monetary policy warranted - marketscreener.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 匈牙利央行採審慎貨幣政策態度，對區域債市與福林匯率影響有限，全球宏觀外溢效果低。</p>
+</li>
+<li>
+<p><strong>[12-15 21:50]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國11月PPI整體月減0.1%，但核心PPI月增0.4%高於預期，顯示通膨黏著度仍在，推升美債殖利率並支撐美元。</li>
+</ul>
+<h3 id="26">其他（26）</h3>
+<ul>
+<li><strong>[12-15 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Qatar Restarts All Undamaged LNG Production Units - Crude Oil Prices Today | OilPrice.com</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 23:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 23:27]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 美股開盤，科技股又崩了，明天台股有機會繼續大跌- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 23:24]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Gold Reclaims Momentum Near $3,700 as Rate Expectations and Central-Bank Demand Collide - kalkine.ca</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 23:20]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 明明今晚PPI通膨數據很多項低於預期，但數據一公佈後，美股 - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 23:12]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Crude Oil Prices Rise on Saudi Output Cut, 15 Dec 2026 - CMB News</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 23:11]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Stock Market Today: Dow Slips 287 Points, Nasdaq Edges Up as Oracle Jumps 9.6% on AI Results - Around Prague</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 23:11]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> S&amp;P 500 Today: What Investors Need to Know as the Stock Market Opens - The Globe and Mail</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 23:02]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Treasury Yields Split After Producer Prices Fell In November - Finimize</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:44]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數 - 外資不是傻了 明天結算 拉高給你各位跑啊🤩 - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 快訊》台指期夜盤36K得而復失 美股變臉 道指早盤翻黑挫近400點</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:38]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:37]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> US Stock Market Today: Nasdaq Spikes 1% On Tech Rebound; S&amp;P 500, Dow In Green On In-Line Inflation Print - NDTV Profit</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:34]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:34]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Core PPI data 'continue to disappoint' amid elevated inflation - InvestmentNews</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> China’s Sinopec Says Global Oil Demand Could Peak by 2030 - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 全球資安風暴重創跨國基建 幣安遭竊63億美元破紀錄</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> US Stocks Set for Higher Open as Oracle Earnings Lift Technology Sector Sentiment: Dow Jones, S&amp;P, Nasdaq, Wall Street Futures - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Wall Street Futures Advance as Oracle Results Support Technology Shares and Producer Prices Ease: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance UK</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:24]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 台股回吐1萬3千點！8檔主動式ETF績效曝「瑤池金母僅第2」 00985A漲31.74%獨贏大盤 - Yahoo股市</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:21]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 網銀盜轉誰該賠？金管會召集國銀總座揭九件評議案警訊- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:20]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 營收創高股價卻跌？搞懂殺本益比，學會拉開3%間距的階梯低接法- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:14]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 專利到期恐吃掉50億美元營收！輝瑞明年獲利展望低於預期</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:06]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Hungary central bank says careful approach to monetary policy warranted - TradingView</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:05]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 黃仁勳重任CEO漲幅全跌光！謝金河曝台灣傷最重：它淪為代罪羔羊</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-15 22:02]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> AI紅利尚未全面顯現？富蘭克林2027 Q1策略曝光 主打「平衡」降波動</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 無</li>
+</ul>
+<hr />
+<h2 id="_5">全部事件</h2>
+<ul>
+<li><strong>[12-15 23:47]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Principal Financial’s 401(k) plans are back online following cybersecurity outage <code>marketwatch</code></li>
+<li><strong>[12-15 23:44]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’ <code>nytbusiness</code></li>
+<li><strong>[12-15 23:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Oracle jumps as cloud growth, funding ease AI worries <code>investing-com</code></li>
+<li><strong>[12-15 23:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> The producer price index shows inflation before it reaches consumers - qz.com <code>google-news:inflation CPI</code></li>
+<li><strong>[12-15 23:37]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> The U.S. Has the Chips but China Controls the Robots <code>nytbusiness</code></li>
+<li><strong>[12-15 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美股早盤Cloudflare大漲！AI網攻掀全球恐慌 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-15 23:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數- 沃旭奪大肚風電開發權，鴻海斥巨資併和暄綠能- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-15 23:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TREASURIES-Yields mixed as producer prices ease - marketscreener.com <code>google-news:Treasury yields</code></li>
+<li><strong>[12-15 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Qatar Restarts All Undamaged LNG Production Units - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-15 23:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts <code>marketwatch</code></li>
+<li><strong>[12-15 23:27]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 美股開盤，科技股又崩了，明天台股有機會繼續大跌- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-15 23:24]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Gold Reclaims Momentum Near $3,700 as Rate Expectations and Central-Bank Demand Collide - kalkine.ca <code>google-news:central bank policy</code></li>
+<li><strong>[12-15 23:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Mis-sold car finance scheme scrapped - what happens now? <code>bbcbusiness</code></li>
+<li><strong>[12-15 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom <code>marketwatch</code></li>
+<li><strong>[12-15 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> In Trade Rivalry, the U.S. Has the Chips but China Controls the Robots <code>nytbusiness</code></li>
+<li><strong>[12-15 23:20]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 明明今晚PPI通膨數據很多項低於預期，但數據一公佈後，美股 - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-15 23:19]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Ishares ESG Aware MSCI USA Value ETF declares $0.2222 dividend <code>seekingalpha</code></li>
+<li><strong>[12-15 23:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains <code>seekingalpha</code></li>
+<li><strong>[12-15 23:17]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage) - Investor's Business Daily <code>google-news:stock market rally</code></li>
+<li><strong>[12-15 23:16]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> iShares US Regional Banks ETF declares $0.4376 dividend <code>seekingalpha</code></li>
+<li><strong>[12-15 23:14]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Meet the supermarket bargain hunters doing Christmas dinner for under £20 <code>bbcbusiness</code></li>
+<li><strong>[12-15 23:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Centrus Energy stock hits 52-week low at 68.95 USD <code>investing-com</code></li>
+<li><strong>[12-15 23:12]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Crude Oil Prices Rise on Saudi Output Cut, 15 Dec 2026 - CMB News <code>google-news:oil price crude</code></li>
+<li><strong>[12-15 23:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Bank OZK stock hits 52-week low at 42.97 USD <code>investing-com</code></li>
+<li><strong>[12-15 23:11]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Stock Market Today: Dow Slips 287 Points, Nasdaq Edges Up as Oracle Jumps 9.6% on AI Results - Around Prague <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-15 23:11]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> S&amp;P 500 Today: What Investors Need to Know as the Stock Market Opens - The Globe and Mail <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-15 23:07]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> SoundHound AI stock hits 52-week low at 2.38 USD <code>investing-com</code></li>
+<li><strong>[12-15 23:06]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數- 輝達市值蒸發三兆美元，台廠AI供應鏈受衝擊- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-15 23:02]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Treasury Yields Split After Producer Prices Fell In November - Finimize <code>google-news:Treasury yields</code></li>
+<li><strong>[12-15 23:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Energy and Tech Deals Drive Eurasian Investment Push at Miami G20 - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-15 22:58]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 快訊／甲骨文領軍科技股回彈！費半強漲2％、台積電ADR翻紅 台指期夜盤站上36000大關 - Yahoo股市 <code>google-news:台股 大漲</code></li>
+<li><strong>[12-15 22:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> U.S. Treasury Yields Hold Steady After Mixed Wholesale Price Data - WSJ <code>google-news:Treasury yields</code></li>
+<li><strong>[12-15 22:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Kevin Warsh’s Interest Rate Hikes Just Pushed Wall Street’s Most Famous Recession Indicator to a 2-Year Extreme - 24/7 Wall St. <code>google-news:Treasury yields</code></li>
+<li><strong>[12-15 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 甲骨文營收預測樂觀緩解投資人疑慮　美股三大指數開盤走高 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-15 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> AI boom adds to stubborn U.S. inflation, wholesale-price report shows <code>marketwatch</code></li>
+<li><strong>[12-15 22:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Ingram Micro expands partnership with Google Cloud to increase SMB AI adoption <code>seekingalpha</code></li>
+<li><strong>[12-15 22:48]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Why is the US stock market rising today? Dow Jones, S&amp;P 500 and Nasdaq all in green as Oracle jumps 7% whi - The Economic Times <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-15 22:46]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美參議員提草案嚴管AI 釀嚴重危害高層恐面臨刑責坐牢 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-15 22:46]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 快訊／美股開盤4大指數全紅！費半大漲逾2% 輝達逆勢續跌 - TVBS新聞 <code>google-news:台股 大漲</code></li>
+<li><strong>[12-15 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> JPMorgan Active Bond ETF declares monthly LTCG distribution of $0.0205 <code>seekingalpha</code></li>
+<li><strong>[12-15 22:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> High Core Inflation Driven Solely By Energy And Tariffs - Seeking Alpha <code>google-news:inflation CPI</code></li>
+<li><strong>[12-15 22:44]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數 - 外資不是傻了 明天結算 拉高給你各位跑啊🤩 - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-15 22:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> U.S. stocks rise as Oracle gains, investors assess mixed PPI report <code>seekingalpha</code></li>
+<li><strong>[12-15 22:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: Dow Wavers After Surprise Inflation Data; Oracle, Tesla Rally (Live Coverage) - Investor's Business Daily <code>google-news:stock market rally</code></li>
+<li><strong>[12-15 22:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 快訊》台指期夜盤36K得而復失 美股變臉 道指早盤翻黑挫近400點 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-15 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 快訊》台指期夜盤收復36K大關 科技股回彈 費半跳漲逾2％ <code>yahoo-tw-finance</code></li>
+<li><strong>[12-15 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Geopolitical tensions, fiscal imbalances pose severe risks to Romania's financial stability - c-bank - SeeNews <code>google-news:geopolitical conflict</code></li>
+<li><strong>[12-15 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美股大盤漲銀行股卻逆勢挫 高盛大摩年跌約一成敲響警鐘 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-15 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> U.S. CPI and PPI both turned negative on a monthly basis! The PPI recorded its first decline in five months, prompting growing calls from Morgan Stanley to "buy the dip." - Moomoo <code>google-news:inflation CPI</code></li>
+<li><strong>[12-15 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 〈美股早盤〉甲骨文財報點火！科技股領軍主要指數開高 Fed升息壓力仍在 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-15 22:38]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Crude oil forecast: WTI threatens trend break amid 2027 surplus fears | Technical Tuesday - Forex.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-15 22:38]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do. <code>marketwatch</code></li>
+<li><strong>[12-15 22:37]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> US Stock Market Today: Nasdaq Spikes 1% On Tech Rebound; S&amp;P 500, Dow In Green On In-Line Inflation Print - NDTV Profit <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-15 22:34]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses <code>cnbc</code></li>
+<li><strong>[12-15 22:34]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Core PPI data 'continue to disappoint' amid elevated inflation - InvestmentNews <code>google-news:inflation CPI</code></li>
+<li><strong>[12-15 22:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> China’s Sinopec Says Global Oil Demand Could Peak by 2030 - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-15 22:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 全球資安風暴重創跨國基建 幣安遭竊63億美元破紀錄 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-15 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> US Stocks Set for Higher Open as Oracle Earnings Lift Technology Sector Sentiment: Dow Jones, S&amp;P, Nasdaq, Wall Street Futures - Yahoo Finance <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-15 22:25]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Wall Street Futures Advance as Oracle Results Support Technology Shares and Producer Prices Ease: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance UK <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-15 22:24]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 台股回吐1萬3千點！8檔主動式ETF績效曝「瑤池金母僅第2」 00985A漲31.74%獨贏大盤 - Yahoo股市 <code>google-news:加權指數</code></li>
+<li><strong>[12-15 22:23]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> JPMorgan International Value ETF declares $2.019 annual dividend <code>seekingalpha</code></li>
+<li><strong>[12-15 22:22]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> JPMorgan International Research Enhanced Equity ETF declares $1.6565 dividend <code>seekingalpha</code></li>
+<li><strong>[12-15 22:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 10-year Treasury yield ticks higher after November core producer prices were higher than expected <code>cnbc</code></li>
+<li><strong>[12-15 22:21]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 網銀盜轉誰該賠？金管會召集國銀總座揭九件評議案警訊- 股市爆料同學會 - CMoney <code>google-news:金管會</code></li>
+<li><strong>[12-15 22:20]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 營收創高股價卻跌？搞懂殺本益比，學會拉開3%間距的階梯低接法- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-15 22:19]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Hungary central bank says careful approach to monetary policy warranted - marketscreener.com <code>google-news:central bank policy</code></li>
+<li><strong>[12-15 22:16]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> WTI Oil Slips as U.S. Crude Inventories Build for Five Weeks - FXEmpire <code>google-news:oil price crude</code></li>
+<li><strong>[12-15 22:14]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 專利到期恐吃掉50億美元營收！輝瑞明年獲利展望低於預期 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-15 22:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Oracle rises as cloud growth eases funding worries, but AI fears linger <code>investing-com</code></li>
+<li><strong>[12-15 22:12]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Lam Research partners with ASU on semiconductor education <code>investing-com</code></li>
+<li><strong>[12-15 22:06]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Tesla's self-driving system approved for whole of EU <code>bbcbusiness</code></li>
+<li><strong>[12-15 22:06]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Hungary central bank says careful approach to monetary policy warranted - TradingView <code>google-news:central bank policy</code></li>
+<li><strong>[12-15 22:06]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 台股回檔投信看好高股息與平衡型ETF重獲青睞| 證券 - 中央社 CNA <code>google-news:台股 大漲</code></li>
+<li><strong>[12-15 22:05]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 黃仁勳重任CEO漲幅全跌光！謝金河曝台灣傷最重：它淪為代罪羔羊 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-15 22:02]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> AI紅利尚未全面顯現？富蘭克林2027 Q1策略曝光 主打「平衡」降波動 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-15 22:01]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 網銀盜轉誰該賠？金管會召集國銀總座 揭九件評議案警訊 - UDN <code>google-news:金管會</code></li>
+<li><strong>[12-15 21:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> PowerBank regains Nasdaq minimum bid price compliance <code>seekingalpha</code></li>
+<li><strong>[12-15 21:50]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4% <code>cnbc</code></li>
+<li><strong>[12-15 21:48]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> TWA00 加權指數- 🔥台股重挫926點！外資投信同步賣超，跌破前波短線支撐🔎 - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-15 21:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Gold and Silver Ease as Hotter Core PPI Pushes Treasury Yields Higher - FXEmpire <code>google-news:Treasury yields</code></li>
+</ul>
+    </article>
+  
+</div>
+<footer>由金融情報系統自動發佈 · 僅供參考，不構成投資建議</footer>
+<script>
+const WEEK = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function nowParts(tz){
+  const p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', month: 'short',
+    day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  }).formatToParts(new Date()).forEach(x => p[x.type] = x.value);
+  return p;
+}
+function marketOpen(tz, open, close){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  return wd>=1 && wd<=5 && m>=open && m<close;
+}
+// Taiwan index-futures night session 15:00 -> next-day 05:00 (crosses midnight):
+// 15:00-24:00 Mon-Fri, plus 00:00-05:00 Tue-Sat (Sat 00:00-05:00 is Fri night session).
+function nightOpen(tz){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  if (m >= 5*60 && m < 15*60) return false;   // 05:00-15:00 recess
+  if (m >= 15*60) return wd >= 1 && wd <= 5;   // 15:00-24:00 Mon-Fri
+  return wd >= 2 && wd <= 6;                   // 00:00-05:00 Tue-Sat
+}
+function pad(n){ return String(n).padStart(2,'0'); }
+function setMkt(id, open, label){
+  const el = document.getElementById(id);
+  el.className = 'mkt ' + (open ? 'open' : 'closed');
+  el.textContent = (label ? label + ' ' : '') + (open ? '開盤中' : '未開盤');
+}
+function tick(){
+  const tw = nowParts('Asia/Taipei');
+  const ny = nowParts('America/New_York');
+  document.getElementById('clk-tw').textContent = pad(tw.hour)+':'+pad(tw.minute)+':'+pad(tw.second);
+  document.getElementById('clk-ny').textContent = pad(ny.hour)+':'+pad(ny.minute)+':'+pad(ny.second);
+  // Taiwan: TWSE weighted index 09:00-13:30; TX futures day 08:45-13:45; TX night 15:00-05:00
+  setMkt('tw-idx',  marketOpen('Asia/Taipei', 9*60, 13*60+30), '加權');
+  setMkt('tx-day',  marketOpen('Asia/Taipei', 8*60+45, 13*60+45), '期日盤');
+  setMkt('tx-night', nightOpen('Asia/Taipei'), '期夜盤');
+  // US: regular session 09:30-16:00 ET; after-hours 16:00-20:00 ET
+  setMkt('ny-mkt',  marketOpen('America/New_York', 9*60+30, 16*60), '美股');
+  setMkt('ny-night', marketOpen('America/New_York', 16*60, 20*60), '美股夜');
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
