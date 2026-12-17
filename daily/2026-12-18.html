@@ -1,0 +1,1609 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日報告 2026-12-18</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; margin: 0;
+         background: #f5f6f8; color: #1c1e21; line-height: 1.7; }
+  header { background: #1b2a4a; color: #fff; padding: 14px 24px;
+           display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  header nav a { color: #cdd8ee; text-decoration: none; margin-left: 14px; font-size: 14px; }
+  header nav a:hover, header nav a.active { color: #fff; text-decoration: underline; }
+  #clock { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 13px; }
+  .clk { background: rgba(255,255,255,.08); border-radius: 6px; padding: 4px 10px; }
+  .clk-city { color: #9fb0cf; margin-right: 6px; }
+  .clk-time { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .mkt { margin-left: 8px; font-size: 12px; padding: 1px 7px; border-radius: 9px; }
+  .mkt.open { background: #2e7d32; color: #fff; }
+  .mkt.closed { background: #5a6474; color: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px; }
+  .card { background: #fff; border-radius: 8px; padding: 18px 22px; margin: 14px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .card h3 { margin: 0 0 6px; }
+  .card a { color: #1b2a4a; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  .muted { color: #666; font-size: 13px; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px;
+           color: #fff; margin-left: 6px; }
+  .b-daily { background: #2e7d32; }
+  .b-deep { background: #b45309; }
+  .day-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .day-nav a { font-size: 13px; padding: 3px 10px; background: #e8ecf3; border-radius: 12px;
+               color: #33415c; text-decoration: none; }
+  .day-nav a:hover { background: #d2dbea; }
+  article.card { line-height: 1.15; }
+  article.card p { margin: 3px 0; }
+  article.card ul, article.card ol { margin: 3px 0 6px; padding-left: 22px; }
+  article.card h1, article.card h2, article.card h3 { padding-bottom: 4px; }
+  article.card h1, article.card h2 { border-bottom: 2px solid #33415c; }
+  article.card h1 { font-size: 30px; margin-top: 8px; }
+  article.card h2 { font-size: 23px; margin-top: 12px; color: #1b2a4a;
+        border-left: 6px solid #1459c8; padding-left: 12px; }
+  article.card h3 { font-size: 19px; margin-top: 10px; color: #24365c;
+        background: #eef4fb; border-radius: 6px; padding: 4px 12px; }
+  article.card h4 { font-size: 17px; margin-top: 18px; color: #145c3a;
+        background: #e8f5ee; border-left: 4px solid #2e7d32;
+        padding: 5px 10px; border-radius: 4px; }
+  article.card h5 { font-size: 15px; margin-top: 14px; color: #4a5568;
+        font-weight: 600; }
+  article.card h4, article.card h5 { margin-bottom: 2px; }
+  article.card strong { font-weight: 700; }
+  article.card blockquote { border-left: 4px solid #9fb0cf; margin: 4px 0;
+        padding: 2px 12px; color: #4a5568; background: #f4f6fa; }
+  article.card hr { border: none; border-top: 1px dashed #c3ccdb; margin: 12px 0; }
+  article.card code { background: #eef0f4; padding: 1px 5px; border-radius: 4px;
+        font-size: 14px; font-family: Consolas, monospace; }
+  article.card pre { background: #1b2a4a; color: #e6ecf7; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  article.card pre code { background: transparent; color: inherit; padding: 0; }
+  article.card table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  article.card th, article.card td { border: 1px solid #d8dce3; padding: 6px 10px; }
+  article.card th { background: #eef1f6; }
+  article.card a { color: #1459c8; }
+  footer { text-align: center; color: #999; font-size: 12px; padding: 20px; }
+</style>
+</head>
+<body>
+  <header>
+  <h1>金融情報系統報告</h1>
+  <nav>
+    <a href="../index.html" class="">首頁</a>
+    <a href="../calendar.html" class="">行事曆</a>
+    <a href="../daily/2026-12-18.html" class="active">最新每日</a>
+    <a href="../deep/2026-12-17-am.html" class="">最新深度</a>
+  </nav>
+  <div id="clock">
+    <span class="clk"><span class="clk-city">台北</span><span class="clk-time" id="clk-tw">--:--:--</span><span class="mkt closed" id="tw-idx">…</span><span class="mkt closed" id="tx-day">…</span><span class="mkt closed" id="tx-night">…</span></span>
+    <span class="clk"><span class="clk-city">紐約</span><span class="clk-time" id="clk-ny">--:--:--</span><span class="mkt closed" id="ny-mkt">…</span><span class="mkt closed" id="ny-night">…</span></span>
+  </div>
+</header>
+<div class="wrap">
+  
+    <div class="day-nav">
+      <a href="../index.html">← 首頁</a>
+      
+        
+        <a href="../daily/2026-12-18.html">2026-12-18</a>
+        
+        <a href="../daily/2026-12-17.html">2026-12-17</a>
+        
+        <a href="../daily/2026-12-16.html">2026-12-16</a>
+        
+        <a href="../daily/2026-12-15.html">2026-12-15</a>
+        
+        <a href="../daily/2026-12-14.html">2026-12-14</a>
+        
+        <a href="../daily/2026-12-13.html">2026-12-13</a>
+        
+        <a href="../daily/2026-12-12.html">2026-12-12</a>
+        
+        <a href="../daily/2026-12-11.html">2026-12-11</a>
+        
+        <a href="../daily/2026-12-10.html">2026-12-10</a>
+        
+        <a href="../daily/2026-12-09.html">2026-12-09</a>
+        
+        <a href="../daily/2026-12-08.html">2026-12-08</a>
+        
+        <a href="../daily/2026-12-07.html">2026-12-07</a>
+        
+        <a href="../daily/2026-12-06.html">2026-12-06</a>
+        
+        <a href="../daily/2026-12-05.html">2026-12-05</a>
+        
+        <a href="../daily/2026-12-04.html">2026-12-04</a>
+        
+        <a href="../daily/2026-12-03.html">2026-12-03</a>
+        
+        <a href="../daily/2026-12-02.html">2026-12-02</a>
+        
+        <a href="../daily/2026-12-01.html">2026-12-01</a>
+        
+        <a href="../daily/2026-11-30.html">2026-11-30</a>
+        
+        <a href="../daily/2026-11-29.html">2026-11-29</a>
+        
+        <a href="../daily/2026-11-28.html">2026-11-28</a>
+        
+        <a href="../daily/2026-11-27.html">2026-11-27</a>
+        
+        <a href="../daily/2026-11-26.html">2026-11-26</a>
+        
+        <a href="../daily/2026-11-25.html">2026-11-25</a>
+        
+        <a href="../daily/2026-11-24.html">2026-11-24</a>
+        
+        <a href="../daily/2026-11-23.html">2026-11-23</a>
+        
+        <a href="../daily/2026-11-22.html">2026-11-22</a>
+        
+        <a href="../daily/2026-11-21.html">2026-11-21</a>
+        
+        <a href="../daily/2026-11-20.html">2026-11-20</a>
+        
+        <a href="../daily/2026-11-19.html">2026-11-19</a>
+        
+        <a href="../daily/2026-11-18.html">2026-11-18</a>
+        
+        <a href="../daily/2026-11-17.html">2026-11-17</a>
+        
+        <a href="../daily/2026-11-16.html">2026-11-16</a>
+        
+        <a href="../daily/2026-11-15.html">2026-11-15</a>
+        
+        <a href="../daily/2026-11-14.html">2026-11-14</a>
+        
+        <a href="../daily/2026-11-13.html">2026-11-13</a>
+        
+        <a href="../daily/2026-11-12.html">2026-11-12</a>
+        
+        <a href="../daily/2026-11-11.html">2026-11-11</a>
+        
+        <a href="../daily/2026-11-10.html">2026-11-10</a>
+        
+        <a href="../daily/2026-11-09.html">2026-11-09</a>
+        
+        <a href="../daily/2026-11-08.html">2026-11-08</a>
+        
+        <a href="../daily/2026-11-07.html">2026-11-07</a>
+        
+        <a href="../daily/2026-11-06.html">2026-11-06</a>
+        
+        <a href="../daily/2026-11-05.html">2026-11-05</a>
+        
+        <a href="../daily/2026-11-04.html">2026-11-04</a>
+        
+        <a href="../daily/2026-11-03.html">2026-11-03</a>
+        
+        <a href="../daily/2026-11-02.html">2026-11-02</a>
+        
+        <a href="../daily/2026-11-01.html">2026-11-01</a>
+        
+        <a href="../daily/2026-10-31.html">2026-10-31</a>
+        
+        <a href="../daily/2026-10-30.html">2026-10-30</a>
+        
+        <a href="../daily/2026-10-29.html">2026-10-29</a>
+        
+        <a href="../daily/2026-10-28.html">2026-10-28</a>
+        
+        <a href="../daily/2026-10-27.html">2026-10-27</a>
+        
+        <a href="../daily/2026-10-26.html">2026-10-26</a>
+        
+        <a href="../daily/2026-10-25.html">2026-10-25</a>
+        
+        <a href="../daily/2026-10-24.html">2026-10-24</a>
+        
+        <a href="../daily/2026-10-23.html">2026-10-23</a>
+        
+        <a href="../daily/2026-10-22.html">2026-10-22</a>
+        
+        <a href="../daily/2026-10-21.html">2026-10-21</a>
+        
+        <a href="../daily/2026-10-20.html">2026-10-20</a>
+        
+        <a href="../daily/2026-10-19.html">2026-10-19</a>
+        
+        <a href="../daily/2026-10-18.html">2026-10-18</a>
+        
+        <a href="../daily/2026-10-17.html">2026-10-17</a>
+        
+        <a href="../daily/2026-10-16.html">2026-10-16</a>
+        
+        <a href="../daily/2026-10-15.html">2026-10-15</a>
+        
+        <a href="../daily/2026-10-14.html">2026-10-14</a>
+        
+        <a href="../daily/2026-10-13.html">2026-10-13</a>
+        
+        <a href="../daily/2026-10-12.html">2026-10-12</a>
+        
+        <a href="../daily/2026-10-11.html">2026-10-11</a>
+        
+        <a href="../daily/2026-10-10.html">2026-10-10</a>
+        
+        <a href="../daily/2026-10-09.html">2026-10-09</a>
+        
+        <a href="../daily/2026-10-08.html">2026-10-08</a>
+        
+        <a href="../daily/2026-10-07.html">2026-10-07</a>
+        
+        <a href="../daily/2026-10-06.html">2026-10-06</a>
+        
+        <a href="../daily/2026-10-05.html">2026-10-05</a>
+        
+        <a href="../daily/2026-10-04.html">2026-10-04</a>
+        
+        <a href="../daily/2026-10-03.html">2026-10-03</a>
+        
+        <a href="../daily/2026-10-02.html">2026-10-02</a>
+        
+        <a href="../daily/2026-10-01.html">2026-10-01</a>
+        
+        <a href="../daily/2026-09-30.html">2026-09-30</a>
+        
+        <a href="../daily/2026-09-29.html">2026-09-29</a>
+        
+        <a href="../daily/2026-09-28.html">2026-09-28</a>
+        
+        <a href="../daily/2026-09-27.html">2026-09-27</a>
+        
+        <a href="../daily/2026-09-26.html">2026-09-26</a>
+        
+        <a href="../daily/2026-09-25.html">2026-09-25</a>
+        
+        <a href="../daily/2026-09-24.html">2026-09-24</a>
+        
+        <a href="../daily/2026-09-23.html">2026-09-23</a>
+        
+        <a href="../daily/2026-09-22.html">2026-09-22</a>
+        
+        <a href="../daily/2026-09-21.html">2026-09-21</a>
+        
+        <a href="../daily/2026-09-20.html">2026-09-20</a>
+        
+        <a href="../daily/2026-09-19.html">2026-09-19</a>
+        
+        <a href="../daily/2026-09-18.html">2026-09-18</a>
+        
+        <a href="../daily/2026-09-17.html">2026-09-17</a>
+        
+        <a href="../daily/2026-09-16.html">2026-09-16</a>
+        
+        <a href="../daily/2026-09-15.html">2026-09-15</a>
+        
+        <a href="../daily/2026-09-14.html">2026-09-14</a>
+        
+        <a href="../daily/2026-09-13.html">2026-09-13</a>
+        
+        <a href="../daily/2026-09-12.html">2026-09-12</a>
+        
+        <a href="../daily/2026-09-11.html">2026-09-11</a>
+        
+        <a href="../daily/2026-09-10.html">2026-09-10</a>
+        
+        <a href="../daily/2026-09-09.html">2026-09-09</a>
+        
+        <a href="../daily/2026-09-08.html">2026-09-08</a>
+        
+        <a href="../daily/2026-09-07.html">2026-09-07</a>
+        
+        <a href="../daily/2026-09-06.html">2026-09-06</a>
+        
+        <a href="../daily/2026-09-05.html">2026-09-05</a>
+        
+        <a href="../daily/2026-09-04.html">2026-09-04</a>
+        
+        <a href="../daily/2026-09-03.html">2026-09-03</a>
+        
+        <a href="../daily/2026-09-02.html">2026-09-02</a>
+        
+        <a href="../daily/2026-09-01.html">2026-09-01</a>
+        
+        <a href="../daily/2026-08-31.html">2026-08-31</a>
+        
+        <a href="../daily/2026-08-30.html">2026-08-30</a>
+        
+        <a href="../daily/2026-08-29.html">2026-08-29</a>
+        
+        <a href="../daily/2026-08-28.html">2026-08-28</a>
+        
+        <a href="../daily/2026-08-27.html">2026-08-27</a>
+        
+        <a href="../daily/2026-08-26.html">2026-08-26</a>
+        
+        <a href="../daily/2026-08-25.html">2026-08-25</a>
+        
+        <a href="../daily/2026-08-24.html">2026-08-24</a>
+        
+        <a href="../daily/2026-08-23.html">2026-08-23</a>
+        
+        <a href="../daily/2026-08-22.html">2026-08-22</a>
+        
+        <a href="../daily/2026-08-21.html">2026-08-21</a>
+        
+        <a href="../daily/2026-08-20.html">2026-08-20</a>
+        
+        <a href="../daily/2026-08-19.html">2026-08-19</a>
+        
+        <a href="../daily/2026-08-18.html">2026-08-18</a>
+        
+        <a href="../daily/2026-08-17.html">2026-08-17</a>
+        
+        <a href="../daily/2026-08-16.html">2026-08-16</a>
+        
+        <a href="../daily/2026-08-15.html">2026-08-15</a>
+        
+        <a href="../daily/2026-08-14.html">2026-08-14</a>
+        
+        <a href="../daily/2026-08-13.html">2026-08-13</a>
+        
+        <a href="../daily/2026-08-12.html">2026-08-12</a>
+        
+        <a href="../daily/2026-08-11.html">2026-08-11</a>
+        
+        <a href="../daily/2026-08-10.html">2026-08-10</a>
+        
+        <a href="../daily/2026-08-09.html">2026-08-09</a>
+        
+        <a href="../daily/2026-08-08.html">2026-08-08</a>
+        
+        <a href="../daily/2026-08-07.html">2026-08-07</a>
+        
+        <a href="../daily/2026-08-06.html">2026-08-06</a>
+        
+        <a href="../daily/2026-08-05.html">2026-08-05</a>
+        
+        <a href="../daily/2026-08-04.html">2026-08-04</a>
+        
+        <a href="../daily/2026-08-03.html">2026-08-03</a>
+        
+        <a href="../daily/2026-08-02.html">2026-08-02</a>
+        
+      
+    </div>
+    <article class="card">
+      <div class="muted">2026-12-18
+        <span class="badge b-daily">
+          每日報告
+        </span>
+      </div>
+      <h1 id="2026-12-18">金融重點報告 2026-12-18</h1>
+<blockquote>
+<p>產出時間: 2026-12-18 00:20（台灣時間）
+資料截止: 12-17 23:56（收錄庫最新事件，若久久未前進代表蒐集上游疑中斷）
+品質儀表板: 資料新鮮度 ≤25min | 去重率 28.7% | 最大來源佔 17.6% | 驗證覆蓋 25.2% | ⚠️疑似誤殺 201
+本報告由 AI 自動生成，僅供參考，不構成投資建議。</p>
+</blockquote>
+<h2 id="_1">🆕 本次新增事件（置頂：最新產出）</h2>
+<blockquote>
+<p>本次新增 <strong>60 筆</strong>，重要 47 筆</p>
+</blockquote>
+<p><strong>重要事件（severity ≥ 1）</strong>：</p>
+<ul>
+<li><strong>[12-17 23:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing <code>marketwatch</code></li>
+<li><strong style="color:#174ea6">影響</strong>: 商務部長在聽證會上捍衛高階晶片出口政策並預告前高管將被起訴，半導體監管動向備受關注。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return <code>marketwatch</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Nvidia因新Anthropic晶片合作案與市場半導體熱情激勵，創下顯著漲幅，帶動硬體供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:55]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[地緣政治][neutral]</strong> House votes to override Trump veto of Epstein files bill <code>cnbc</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國國會推翻川普對愛 Epstein 檔案法案的否決權，政治內耗增加但對金融市場實質影響有限。</p>
+</li>
+<li>
+<p><strong>[12-17 23:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> Bank of England wrong-foots investors by holding rates but could move in February <code>investing-com</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 英國央行意外維持利率不變但暗示2月可能行動，牽動全球債市對降息時程的預期。</p>
+</li>
+<li>
+<p><strong>[12-17 23:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 美財長喊賣低階晶片給大陸是好事 技術進步後考慮「放寬允許出口晶片」 <code>yahoo-tw-stock</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美財長表態考慮放寬低階晶片出口至中國，有利緩解半導體供應鏈地緣政治壓力，助攻晶片股多頭氣勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:32]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][positive]</strong> 日本旅遊業估產值衝破3,400億美元 佔GDP比重逾8% <code>yahoo-tw-stock</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 日本旅遊業產值創新高並佔GDP逾8%，顯示內需與服務業強勁，支撐日本整體經濟復甦動能。</p>
+</li>
+<li>
+<p><strong>[12-17 23:19]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> 結束利率連10凍"升息半碼" 央行同步宣布房市鬆綁 <code>yahoo-tw-stock</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台灣央行終結連十凍升息半碼，並同步針對房市鬆綁（提高貸款成數），平衡通膨控制與房市流動性。</p>
+</li>
+<li>
+<p><strong>[12-17 23:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out - Livemint <code>google-news:stock market rally</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股AI概念股與Nvidia強勢大漲帶動那斯達克指數走高，市場風險偏好明顯回升。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,QQQ,ACN</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - marketscreener.com <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片股強彈推動S&amp;P 500與那斯達克指數大漲2%，市場聚焦官員證詞與企業財報。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> The S&amp;P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now. - The Motley Fool <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 景氣與AI泡沫隱憂浮現，Apollo首席經濟學家提出風險警告，提醒投資人防範修正。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>S&amp;P 500</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> S&amp;P 500 Movers: STLD, MRNA - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 個股如STLD與MRNA在盤中表現各異，對整體美股大盤影響侷限於特定板塊。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>STLD,MRNA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:28]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Reuters <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: S&amp;P 500 與那斯達克指數大漲 2%，晶片股延續漲勢，帶動美股整體風險偏好顯著升溫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:27]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Stock Market Today: S&amp;P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes - Coinpaper <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股在短時間內市值大幅增長，反映買盤強勁、資金湧入美股市場。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][neutral]</strong> China-U.S. to Keep Working to Extend Trade Truce - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中美持續努力延長貿易休戰期，降低貿易戰升溫風險，對原油等大宗商品需求形成穩定支撐。</p>
+</li>
+<li>
+<p><strong>[12-17 23:26]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[債市][negative]</strong> European Central Bank raises rates again amid crippling inflation from Iran war - New York Post <code>google-news:central bank policy</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 歐洲央行因伊朗戰爭引發之通膨再次升息，債市面臨殖利率上揚壓力，歐元區經濟成長受抑。</p>
+</li>
+<li>
+<p><strong>[12-17 23:08]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer <code>marketwatch</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 莫德納與默克合作開發的癌症疫苗臨床試驗傳出好消息，激勵生技醫療類股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>MRNA,MRK</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:19]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 黃仁勳怨虧錢！盧特尼克願提供兩人通聯紀錄 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國商務部長盧特尼克在聽證會說明與黃仁勳的通聯，短線化解部分政治與監管不確定性。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 盧特尼克作證替輝達背書！黃仁勳暫獲喘息 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 商務部長盧特尼克在參議院聽證會替輝達背書，緩解市場對輝達政策風險的憂慮。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 美股早盤輝達爆噴8%！盧特尼克聽證會受關注 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 費半狂噴近500點、輝達早盤大漲8%，市場順利消化商務部長聽證會的不確定性。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:09]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> 晶片類股繼續反攻　美股開盤上揚 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國晶片類股走出近期賣壓全面反彈，帶動大盤上揚，對台股半導體供應鏈具正面連動效果。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AMD,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 數十億晶片走私輸中！盧特尼克挺輝達做對了 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國商務部長表態認為輝達晶片流向具合理性，化解部分地緣政治與出口管制政策的不確定性疑慮。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> 白宮力挺擋不住！盧特尼克遭兩黨圍剿 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國商務部長盧特尼克就輝達先進AI晶片流入中國一案遭國會兩黨夾擊，科技出口管制與監管壓力上升。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:51]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> 外媒盤點2027頂級數位娛樂趨勢 AI個人化與雲端遊戲成核心 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 數位娛樂趨勢指向AI個人化與雲端遊戲，長線利好相關軟體與AI運算基礎設施供應商。</p>
+</li>
+<li>
+<p><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][positive]</strong> Stock market today: Dow, S&amp;P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing - Yahoo Finance <code>google-news:stock market rally</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數因晶片股強彈而飆升，同時市場關注商務部長聽證會，風險偏好顯著回升。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq rise for second day; Nvidia jumps 8% - CNBC TV18 <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數連續兩日反彈，輝達飆漲8%帶動科技股與半導體族群強勢回歸，挹注整體市場信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points - ANI News <code>google-news:stock market rally</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 科技股領軍美股大漲，那斯達克大漲2.73%、道瓊大漲逾465點，市場風險偏好明顯升溫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>QQQ,DIA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Nasdaq 100 and S&amp;P500: Nvidia and AMD Gains Fuel Stock Market Rebound - FXEmpire <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達與AMD等晶片股大漲成為美股反彈主力，帶動標普500與那斯達克100指數走高。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AMD,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Why is the US stock market staging a big rally today? Dow jumps nearly 400 points, Nasdaq surges 2.4% and - The Economic Times <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股強勁反彈，道瓊大漲近400點、那斯達克大漲逾2%，科技股與半導體帶動市場風險偏好回升。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:51]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Nasdaq jumps 1.9% for a second day as Nvidia and Tesla lead a tech comeback attempt - Quartz <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 那斯達克連續兩日上漲1.9%，輝達與特斯拉領軍展開科技股復甦嘗試，提振市場信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Michael Burry Is Eyeing the ‘Other Side’ of Cathie Wood’s NVIDIA Sale, and the Stock Is Climbing 5%. Here’s What It Means for a 65-Year-Old With $250,000 in NVIDIA - The Globe and Mail <code>google-news:stock market rally</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場關注機構投資人對輝達持股的分歧操作，股價逆勢上揚，顯示多空交替下買盤支撐仍強。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:21]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][negative]</strong> Crude Oil Price Forecast: 2027 Supply Surplus &amp; WTI - www.equiti.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 預期2027年原油市場供給過剩，對WTI原油期貨價格構成中長期的下行壓力。</p>
+</li>
+<li>
+<p><strong>[12-17 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> June Consumer Price Index: Inflation 3% - Bernews <code>google-news:inflation CPI</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 涵蓋通膨數據與央行政策背景，雖未直接提及今日央行理監事會議細節，但通膨與利率預期持續牽動全球債匯市。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄烏衝突持續升溫，致命飛彈空襲掩蓋了戰俘交換，地緣政治風險對原油與全球避險資產帶來擾動。</p>
+</li>
+<li>
+<p><strong>[12-17 22:51]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> In More than 60% Categories Under CPI, Retail Inflation is Higher in Rural Areas: Report - TheWire.in <code>google-news:inflation CPI</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: CPI報告顯示鄉村地區零售通膨高於城市，反映通膨結構性黏著，對總體貨幣政策有一定參考意義。</p>
+</li>
+<li>
+<p><strong>[12-17 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> TWA00 加權指數 - 期貨2150 多頭歸隊 明早就看你們現貨摟 - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台指期夜盤走強顯示多頭歸隊，帶動台股現貨市場開盤偏多預期，資金情緒轉趨積極。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00,2330</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 快訊／美股4大指數開紅盤！費半飆近5％ 台指期夜盤站回39K - TVBS新聞 <code>google-news:台股 大漲</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數勁揚、費半飆近5%，帶動台指期夜盤走強站回39K，科技股信心大振。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,台指期</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:16]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][negative]</strong> 54萬餘人個資外洩 金管會：已要求台壽依個資法精神處理求償 - Yahoo新聞 <code>google-news:金管會</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 金融股台壽爆發個資外洩遭金管會要求處理求償，對個別金融機構信譽與短期獲利有負面影響，但對大盤影響有限。</p>
+</li>
+<li>
+<p><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 美股早盤／晶片股帶領大盤勁揚 輝達漲逾8% - 經濟日報 <code>google-news:台股 大漲</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片股帶領美股早盤勁揚，輝達大漲逾8%成為大盤反彈的核心推手。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too. <code>marketwatch</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 歐洲央行因能源衝擊持續升息1碼，英國央行暫停升息，央行政策分化加劇全球宏觀與匯市波動。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>歐元區公債,美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> US Senate panel threatens to compel Nvidia board to testify on China chip exports <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國參議院委員會施壓輝達董事會針對中國晶片出口作證，對半導體供應鏈與地緣政治風險帶來短期負面壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:50]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][positive]</strong> Oil advances as Iran shipping attacks offset glut warnings <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 伊朗航運攻擊事件推升油價走高，抵消供給過剩警告，助長能源商品價格短線反彈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>布蘭特原油,WTI</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][neutral]</strong> 盧特尼克聽證會扯台積電：我們保護晶片安全 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美商務部長於聽證會談及保護晶片安全與台積電，凸顯美國對關鍵半導體供應鏈的戰略控制企圖。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> 歐洲央行升息1碼符合預期　持續緊盯通膨壓力 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 歐洲央行一如預期升息1碼將存款利率調高至2.75%，並緊盯通膨壓力，符合市場預期但維持鷹派立場。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>歐元,歐股</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 歐洲央行決議升息1碼至2.75%　2026年第3次上調 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 歐洲央行升息1碼至2.75%（今年第3次），推升歐元區債券殖利率，並對全球流動性收緊造成壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,歐元</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> 中國青年失業率連3月下降  BBC紀錄片揭求職困境爆紅 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中國11月16至24歲青年失業率降至16.7%（連3月降），官方數據雖改善但民間就業壓力依舊嚴峻。</p>
+</li>
+<li>
+<p><strong>[12-17 22:43]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Dow Jones rises as chip stocks rally, Nvidia gains 7% - Invezz <code>google-news:stock market rally</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片股強勢反彈推動輝達大漲7%，帶動美股道瓊指數走高，提振科技股投資氣氛。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,道瓊指數</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Why US stocks are rising: Nasdaq, S&amp;P 500 surge 1% at open as chip stocks extend rally - The Economic Times <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股受晶片股強勢帶動，那斯達克與標普500開盤大漲1%，科技股延續反彈行情。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT,TSM</code></li>
+</ul>
+<p><strong>其他同時段收錄（未分析，共 13 筆）</strong>：</p>
+<ul>
+<li><strong>[12-17 23:30]</strong> We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI（<code>marketwatch</code>）</li>
+<li><strong>[12-17 22:54]</strong> 「效果是一樣的！」盧特尼克：輝達內部禁售效果等同實體清單（<code>yahoo-tw-stock</code>）</li>
+<li><strong>[12-17 22:52]</strong> 豪砸250億美元！美光在紐約州建HBM先進封裝廠 估2031年投產（<code>yahoo-tw-stock</code>）</li>
+<li><strong>[12-17 22:41]</strong> 〈美股早盤〉科技股領軍！那指連兩日反彈 美光財報接棒登場（<code>yahoo-tw-stock</code>）</li>
+<li><strong>[12-17 22:39]</strong> 快訊》台指期夜盤衝上39K 狂飆逾千點 費半勁揚6％（<code>yahoo-tw-stock</code>）</li>
+<li><strong>[12-17 23:13]</strong> Stock Market Today: Nasdaq Jumps 2.97%, S&amp;P 500 Gains 2.23% as Nvidia Leads Chip Rally Ahead of Micron - Around Prague（<code>google-news:stock market rally</code>）</li>
+<li><strong>[12-17 22:51]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - The Globe and Mail（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-17 22:45]</strong> 快訊／美股4大開紅盤！費半大漲452點 台指期夜盤站回39Ｋ - Yahoo新聞（<code>google-news:台股 大漲</code>）</li>
+<li><strong>[12-17 22:41]</strong> 半導體類股領軍！美股三大指數開盤「全面走高」（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-17 22:39]</strong> 快訊》台指期夜盤衝上39K 美股開盤齊漲 費半飆近5％（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-17 23:05]</strong> 投資人注意！4億多元賠償金沒人領 金管會出招「錢找人」急尋 - TVBS新聞（<code>google-news:金管會</code>）</li>
+<li><strong>[12-17 22:53]</strong> BTCC Exchange Wins "Best Futures Trading Platform" at The Cryptonomist Awards 2026（<code>investing-com</code>）</li>
+<li><strong>[12-17 22:52]</strong> Friedman Industries acquires Behrens Metalware to expand metal products（<code>investing-com</code>）</li>
+</ul>
+<hr />
+<h2 id="_2">市場行情快照</h2>
+<pre><code>加權指數            38,267.23    點 <span style="color:#c0392b;font-weight:bold">▲</span>+3.80%
+台積電              2,090.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+3.47%
+鴻海                 216.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+1.89%
+聯發科              3,610.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+2.85%
+台達電              1,035.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+6.59%
+富邦金                130.50  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+6.53%
+S&amp;P 500          7,148.28    點 <span style="color:#c0392b;font-weight:bold">▲</span>+2.50%
+納斯達克            24,221.77    點 <span style="color:#c0392b;font-weight:bold">▲</span>+3.30%
+費城半導體指數          9,988.26    點 <span style="color:#c0392b;font-weight:bold">▲</span>+6.60%
+道瓊              48,730.39    點 <span style="color:#c0392b;font-weight:bold">▲</span>+1.70%
+日經225           59,765.96    點 <span style="color:#c0392b;font-weight:bold">▲</span>+2.99%
+上證指數             3,616.04    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.17%
+Apple              328.12  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.48%
+Microsoft          439.04  USD <span style="color:#c0392b;font-weight:bold">▲</span>+3.97%
+NVIDIA             135.19  USD <span style="color:#c0392b;font-weight:bold">▲</span>+9.66%
+Amazon             258.09  USD <span style="color:#c0392b;font-weight:bold">▲</span>+3.12%
+Tesla              376.55  USD <span style="color:#c0392b;font-weight:bold">▲</span>+3.57%
+美元/日圓              161.49  JPY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.19%
+美元/台幣               33.11  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+0.03%
+歐元/美元                1.07  EUR <span style="color:#2e7d32;font-weight:bold">▼</span>-0.42%
+美元/人民幣               6.70  CNY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.06%
+WTI原油               80.76  USD <span style="color:#c0392b;font-weight:bold">▲</span>+3.09%
+布蘭特原油               87.08  USD <span style="color:#c0392b;font-weight:bold">▲</span>+1.04%
+黃金               3,691.10  USD <span style="color:#c0392b;font-weight:bold">▲</span>+1.44%
+美元指數DXY            106.25    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.35%
+美債10年殖利率             4.97    % <span style="color:#c0392b;font-weight:bold">▲</span>+1.59%
+</code></pre>
+<blockquote>
+<p>（快照資料時間：2026-12-17 22:30，台股收盤為最近一個交易日）</p>
+</blockquote>
+<h2 id="severity-2">重大事件（severity ≥ 2）</h2>
+<ul>
+<li><strong>[12-17 23:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing</li>
+<li><strong style="color:#174ea6">影響</strong>: 商務部長在聽證會上捍衛高階晶片出口政策並預告前高管將被起訴，半導體監管動向備受關注。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out - Livemint</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股AI概念股與Nvidia強勢大漲帶動那斯達克指數走高，市場風險偏好明顯回升。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,QQQ,ACN</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> Bank of England wrong-foots investors by holding rates but could move in February</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 英國央行意外維持利率不變但暗示2月可能行動，牽動全球債市對降息時程的預期。</p>
+</li>
+<li>
+<p><strong>[12-17 23:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - marketscreener.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片股強彈推動S&amp;P 500與那斯達克指數大漲2%，市場聚焦官員證詞與企業財報。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> The S&amp;P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now. - The Motley Fool</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 景氣與AI泡沫隱憂浮現，Apollo首席經濟學家提出風險警告，提醒投資人防範修正。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>S&amp;P 500</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Nvidia因新Anthropic晶片合作案與市場半導體熱情激勵，創下顯著漲幅，帶動硬體供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 美財長喊賣低階晶片給大陸是好事 技術進步後考慮「放寬允許出口晶片」</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美財長表態考慮放寬低階晶片出口至中國，有利緩解半導體供應鏈地緣政治壓力，助攻晶片股多頭氣勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:28]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Reuters</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: S&amp;P 500 與那斯達克指數大漲 2%，晶片股延續漲勢，帶動美股整體風險偏好顯著升溫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:27]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Stock Market Today: S&amp;P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes - Coinpaper</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股在短時間內市值大幅增長，反映買盤強勁、資金湧入美股市場。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:26]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[債市][negative]</strong> European Central Bank raises rates again amid crippling inflation from Iran war - New York Post</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 歐洲央行因伊朗戰爭引發之通膨再次升息，債市面臨殖利率上揚壓力，歐元區經濟成長受抑。</p>
+</li>
+<li>
+<p><strong>[12-17 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 快訊／美股4大指數開紅盤！費半飆近5％ 台指期夜盤站回39K - TVBS新聞</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數勁揚、費半飆近5%，帶動台指期夜盤走強站回39K，科技股信心大振。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,台指期</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:19]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> 結束利率連10凍"升息半碼" 央行同步宣布房市鬆綁</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台灣央行終結連十凍升息半碼，並同步針對房市鬆綁（提高貸款成數），平衡通膨控制與房市流動性。</p>
+</li>
+<li>
+<p><strong>[12-17 23:19]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 黃仁勳怨虧錢！盧特尼克願提供兩人通聯紀錄</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國商務部長盧特尼克在聽證會說明與黃仁勳的通聯，短線化解部分政治與監管不確定性。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 盧特尼克作證替輝達背書！黃仁勳暫獲喘息</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 商務部長盧特尼克在參議院聽證會替輝達背書，緩解市場對輝達政策風險的憂慮。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][positive]</strong> Stock market today: Dow, S&amp;P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing - Yahoo Finance</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數因晶片股強彈而飆升，同時市場關注商務部長聽證會，風險偏好顯著回升。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 美股早盤／晶片股帶領大盤勁揚 輝達漲逾8% - 經濟日報</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片股帶領美股早盤勁揚，輝達大漲逾8%成為大盤反彈的核心推手。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 美股早盤輝達爆噴8%！盧特尼克聽證會受關注</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 費半狂噴近500點、輝達早盤大漲8%，市場順利消化商務部長聽證會的不確定性。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq rise for second day; Nvidia jumps 8% - CNBC TV18</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數連續兩日反彈，輝達飆漲8%帶動科技股與半導體族群強勢回歸，挹注整體市場信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points - ANI News</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 科技股領軍美股大漲，那斯達克大漲2.73%、道瓊大漲逾465點，市場風險偏好明顯升溫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>QQQ,DIA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 數十億晶片走私輸中！盧特尼克挺輝達做對了</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國商務部長表態認為輝達晶片流向具合理性，化解部分地緣政治與出口管制政策的不確定性疑慮。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> June Consumer Price Index: Inflation 3% - Bernews</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 涵蓋通膨數據與央行政策背景，雖未直接提及今日央行理監事會議細節，但通膨與利率預期持續牽動全球債匯市。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Why is the US stock market staging a big rally today? Dow jumps nearly 400 points, Nasdaq surges 2.4% and - The Economic Times</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股強勁反彈，道瓊大漲近400點、那斯達克大漲逾2%，科技股與半導體帶動市場風險偏好回升。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-17 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄烏衝突持續升溫，致命飛彈空襲掩蓋了戰俘交換，地緣政治風險對原油與全球避險資產帶來擾動。</p>
+</li>
+<li>
+<p><strong>[12-17 22:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> US Senate panel threatens to compel Nvidia board to testify on China chip exports</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國參議院委員會施壓輝達董事會針對中國晶片出口作證，對半導體供應鏈與地緣政治風險帶來短期負面壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> 白宮力挺擋不住！盧特尼克遭兩黨圍剿</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國商務部長盧特尼克就輝達先進AI晶片流入中國一案遭國會兩黨夾擊，科技出口管制與監管壓力上升。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:50]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][positive]</strong> Oil advances as Iran shipping attacks offset glut warnings</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 伊朗航運攻擊事件推升油價走高，抵消供給過剩警告，助長能源商品價格短線反彈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>布蘭特原油,WTI</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][neutral]</strong> 盧特尼克聽證會扯台積電：我們保護晶片安全</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美商務部長於聽證會談及保護晶片安全與台積電，凸顯美國對關鍵半導體供應鏈的戰略控制企圖。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> TWA00 加權指數 - 期貨2150 多頭歸隊 明早就看你們現貨摟 - 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台指期夜盤走強顯示多頭歸隊，帶動台股現貨市場開盤偏多預期，資金情緒轉趨積極。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00,2330</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 歐洲央行因能源衝擊持續升息1碼，英國央行暫停升息，央行政策分化加劇全球宏觀與匯市波動。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>歐元區公債,美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][neutral]</strong> 歐洲央行升息1碼符合預期　持續緊盯通膨壓力</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 歐洲央行一如預期升息1碼將存款利率調高至2.75%，並緊盯通膨壓力，符合市場預期但維持鷹派立場。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>歐元,歐股</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 歐洲央行決議升息1碼至2.75%　2026年第3次上調</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 歐洲央行升息1碼至2.75%（今年第3次），推升歐元區債券殖利率，並對全球流動性收緊造成壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數,歐元</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Why US stocks are rising: Nasdaq, S&amp;P 500 surge 1% at open as chip stocks extend rally - The Economic Times</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股受晶片股強勢帶動，那斯達克與標普500開盤大漲1%，科技股延續反彈行情。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:34]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[債市][negative]</strong> Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions - WSJ</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 受英國央行（BOE）與歐洲央行（ECB）利率決策影響，美債與歐洲債券殖利率全面擴大走揚。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美國公債</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Nasdaq jumps for a second day as tech stocks attempt late 2026 comeback: Live updates - CNBC</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 那斯達克指數連續第二天跳漲，科技股展現年底強力復甦企圖，市場聚焦美光財報。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,MU,NASDAO</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> EU Gas Bills Could Hit a Record High in 2027, IEEFA Says - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: IEEFA預警歐盟天然氣帳單恐在2027年創歷史新高，對歐洲能源成本與製造業復甦構成壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>天然氣</code></p>
+</li>
+<li>
+<p><strong>[12-17 22:13]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> 輝達案惹怒國會！盧特尼克喊「前朝留下爛攤子」出席參院聽證會</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國國會就輝達高階AI晶片走私案質詢商務部長，地緣政治與出口管制風險升溫，對輝達與台積電等供應鏈帶來政策雜音。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>NVDA,2330,TSM</code></li>
+</ul>
+<hr />
+<h2 id="_3">分類彙整</h2>
+<h3 id="34">股市（34）</h3>
+<ul>
+<li><strong>[12-17 23:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 商務部長在聽證會上捍衛高階晶片出口政策並預告前高管將被起訴，半導體監管動向備受關注。</p>
+</li>
+<li>
+<p><strong>[12-17 23:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out - Livemint</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股AI概念股與Nvidia強勢大漲帶動那斯達克指數走高，市場風險偏好明顯回升。</p>
+</li>
+<li>
+<p><strong>[12-17 23:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> S&amp;P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - marketscreener.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶片股強彈推動S&amp;P 500與那斯達克指數大漲2%，市場聚焦官員證詞與企業財報。</p>
+</li>
+<li>
+<p><strong>[12-17 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> S&amp;P 500 Movers: STLD, MRNA - Nasdaq</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 個股如STLD與MRNA在盤中表現各異，對整體美股大盤影響侷限於特定板塊。</p>
+</li>
+<li>
+<p><strong>[12-17 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Nvidia因新Anthropic晶片合作案與市場半導體熱情激勵，創下顯著漲幅，帶動硬體供應鏈。</p>
+</li>
+<li>
+<p><strong>[12-17 23:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 美財長喊賣低階晶片給大陸是好事 技術進步後考慮「放寬允許出口晶片」</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美財長表態考慮放寬低階晶片出口至中國，有利緩解半導體供應鏈地緣政治壓力，助攻晶片股多頭氣勢。</p>
+</li>
+<li>
+<p><strong>[12-17 23:28]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> S&amp;P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Reuters</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: S&amp;P 500 與那斯達克指數大漲 2%，晶片股延續漲勢，帶動美股整體風險偏好顯著升溫。</p>
+</li>
+<li>
+<p><strong>[12-17 23:27]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Stock Market Today: S&amp;P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes - Coinpaper</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股在短時間內市值大幅增長，反映買盤強勁、資金湧入美股市場。</p>
+</li>
+<li>
+<p><strong>[12-17 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 快訊／美股4大指數開紅盤！費半飆近5％ 台指期夜盤站回39K - TVBS新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股四大指數勁揚、費半飆近5%，帶動台指期夜盤走強站回39K，科技股信心大振。</p>
+</li>
+<li>
+<p><strong>[12-17 23:19]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 黃仁勳怨虧錢！盧特尼克願提供兩人通聯紀錄</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國商務部長盧特尼克在聽證會說明與黃仁勳的通聯，短線化解部分政治與監管不確定性。</p>
+</li>
+<li>
+<p><strong>[12-17 23:16]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> 54萬餘人個資外洩 金管會：已要求台壽依個資法精神處理求償 - Yahoo新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 金融股台壽爆發個資外洩遭金管會要求處理求償，對個別金融機構信譽與短期獲利有負面影響，但對大盤影響有限。</p>
+</li>
+<li>
+<p><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 盧特尼克作證替輝達背書！黃仁勳暫獲喘息</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 商務部長盧特尼克在參議院聽證會替輝達背書，緩解市場對輝達政策風險的憂慮。</p>
+</li>
+<li>
+<p><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 美股早盤／晶片股帶領大盤勁揚 輝達漲逾8% - 經濟日報</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶片股帶領美股早盤勁揚，輝達大漲逾8%成為大盤反彈的核心推手。</p>
+</li>
+<li>
+<p><strong>[12-17 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 美股早盤輝達爆噴8%！盧特尼克聽證會受關注</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 費半狂噴近500點、輝達早盤大漲8%，市場順利消化商務部長聽證會的不確定性。</p>
+</li>
+<li>
+<p><strong>[12-17 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq rise for second day; Nvidia jumps 8% - CNBC TV18</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股四大指數連續兩日反彈，輝達飆漲8%帶動科技股與半導體族群強勢回歸，挹注整體市場信心。</p>
+</li>
+<li>
+<p><strong>[12-17 23:09]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 晶片類股繼續反攻　美股開盤上揚</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國晶片類股走出近期賣壓全面反彈，帶動大盤上揚，對台股半導體供應鏈具正面連動效果。</p>
+</li>
+<li>
+<p><strong>[12-17 23:08]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 莫德納與默克合作開發的癌症疫苗臨床試驗傳出好消息，激勵生技醫療類股表現。</p>
+</li>
+<li>
+<p><strong>[12-17 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points - ANI News</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 科技股領軍美股大漲，那斯達克大漲2.73%、道瓊大漲逾465點，市場風險偏好明顯升溫。</p>
+</li>
+<li>
+<p><strong>[12-17 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 數十億晶片走私輸中！盧特尼克挺輝達做對了</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國商務部長表態認為輝達晶片流向具合理性，化解部分地緣政治與出口管制政策的不確定性疑慮。</p>
+</li>
+<li>
+<p><strong>[12-17 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Nasdaq 100 and S&amp;P500: Nvidia and AMD Gains Fuel Stock Market Rebound - FXEmpire</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達與AMD等晶片股大漲成為美股反彈主力，帶動標普500與那斯達克100指數走高。</p>
+</li>
+<li>
+<p><strong>[12-17 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Why is the US stock market staging a big rally today? Dow jumps nearly 400 points, Nasdaq surges 2.4% and - The Economic Times</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股強勁反彈，道瓊大漲近400點、那斯達克大漲逾2%，科技股與半導體帶動市場風險偏好回升。</p>
+</li>
+<li>
+<p><strong>[12-17 22:52]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Friedman Industries acquires Behrens Metalware to expand metal products</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 企業個案併購金屬製品公司，對整體金屬商品或大盤走勢影響極微。</p>
+</li>
+<li>
+<p><strong>[12-17 22:51]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Nasdaq jumps 1.9% for a second day as Nvidia and Tesla lead a tech comeback attempt - Quartz</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 那斯達克連續兩日上漲1.9%，輝達與特斯拉領軍展開科技股復甦嘗試，提振市場信心。</p>
+</li>
+<li>
+<p><strong>[12-17 22:51]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 外媒盤點2027頂級數位娛樂趨勢 AI個人化與雲端遊戲成核心</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 數位娛樂趨勢指向AI個人化與雲端遊戲，長線利好相關軟體與AI運算基礎設施供應商。</p>
+</li>
+<li>
+<p><strong>[12-17 22:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Michael Burry Is Eyeing the ‘Other Side’ of Cathie Wood’s NVIDIA Sale, and the Stock Is Climbing 5%. Here’s What It Means for a 65-Year-Old With $250,000 in NVIDIA - The Globe and Mail</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 市場關注機構投資人對輝達持股的分歧操作，股價逆勢上揚，顯示多空交替下買盤支撐仍強。</p>
+</li>
+<li>
+<p><strong>[12-17 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> TWA00 加權指數 - 期貨2150 多頭歸隊 明早就看你們現貨摟 - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台指期夜盤走強顯示多頭歸隊，帶動台股現貨市場開盤偏多預期，資金情緒轉趨積極。</p>
+</li>
+<li>
+<p><strong>[12-17 22:43]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Dow Jones rises as chip stocks rally, Nvidia gains 7% - Invezz</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶片股強勢反彈推動輝達大漲7%，帶動美股道瓊指數走高，提振科技股投資氣氛。</p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Why US stocks are rising: Nasdaq, S&amp;P 500 surge 1% at open as chip stocks extend rally - The Economic Times</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股受晶片股強勢帶動，那斯達克與標普500開盤大漲1%，科技股延續反彈行情。</p>
+</li>
+<li>
+<p><strong>[12-17 22:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> 男子All in 62張正2慘賠近89萬！崩潰了：不是說好五萬點…</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股震盪導致槓桿型ETF投資人慘賠，反映散戶過度追逐極端槓桿與高點行情的流動性風險。</p>
+</li>
+<li>
+<p><strong>[12-17 22:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Nasdaq jumps for a second day as tech stocks attempt late 2026 comeback: Live updates - CNBC</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 那斯達克指數連續第二天跳漲，科技股展現年底強力復甦企圖，市場聚焦美光財報。</p>
+</li>
+<li>
+<p><strong>[12-17 22:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Earnings call transcript: NeuroOne tops Q4 2026 revenue forecast, shares rise</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: NeuroOne Q4財報營收優於預期帶動股價上漲，對整體美股市場影響侷限於個股。</p>
+</li>
+<li>
+<p><strong>[12-17 22:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Optical Cable earnings beat by $0.13, revenue topped estimates</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Optical Cable 財報獲利與營收均擊敗預期，激勵相關個股表現，對整體科技或通訊類股影響有限。</p>
+</li>
+<li>
+<p><strong>[12-17 22:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Wells Fargo upgraded at J.P. Morgan, M&amp;T Bank downgraded</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 摩根大通調升富國銀行評等、調降 M&amp;T Bank，影響銀行股多空分化，對大盤無系統性影響。</p>
+</li>
+<li>
+<p><strong>[12-17 22:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Wolfspeed and Micron announce $600M semiconductor deal</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Wolfspeed 與美光達成 6 億美元半導體交易，有助強化美國本土供應鏈與個股基本面。</li>
+</ul>
+<h3 id="3">債市（3）</h3>
+<ul>
+<li><strong>[12-17 23:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Bank of England wrong-foots investors by holding rates but could move in February</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 英國央行意外維持利率不變但暗示2月可能行動，牽動全球債市對降息時程的預期。</p>
+</li>
+<li>
+<p><strong>[12-17 23:26]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> European Central Bank raises rates again amid crippling inflation from Iran war - New York Post</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 歐洲央行因伊朗戰爭引發之通膨再次升息，債市面臨殖利率上揚壓力，歐元區經濟成長受抑。</p>
+</li>
+<li>
+<p><strong>[12-17 22:34]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions - WSJ</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 受英國央行（BOE）與歐洲央行（ECB）利率決策影響，美債與歐洲債券殖利率全面擴大走揚。</li>
+</ul>
+<h3 id="4">商品(油金)（4）</h3>
+<ul>
+<li><strong>[12-17 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> China-U.S. to Keep Working to Extend Trade Truce - Crude Oil Prices Today | OilPrice.com</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中美持續努力延長貿易休戰期，降低貿易戰升溫風險，對原油等大宗商品需求形成穩定支撐。</p>
+</li>
+<li>
+<p><strong>[12-17 23:21]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Crude Oil Price Forecast: 2027 Supply Surplus &amp; WTI - www.equiti.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 預期2027年原油市場供給過剩，對WTI原油期貨價格構成中長期的下行壓力。</p>
+</li>
+<li>
+<p><strong>[12-17 22:50]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Oil advances as Iran shipping attacks offset glut warnings</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 伊朗航運攻擊事件推升油價走高，抵消供給過剩警告，助長能源商品價格短線反彈。</p>
+</li>
+<li>
+<p><strong>[12-17 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> EU Gas Bills Could Hit a Record High in 2027, IEEFA Says - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: IEEFA預警歐盟天然氣帳單恐在2027年創歷史新高，對歐洲能源成本與製造業復甦構成壓力。</li>
+</ul>
+<h3 id="5">地緣政治（5）</h3>
+<ul>
+<li><strong>[12-17 23:55]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> House votes to override Trump veto of Epstein files bill</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國國會推翻川普對愛 Epstein 檔案法案的否決權，政治內耗增加但對金融市場實質影響有限。</p>
+</li>
+<li>
+<p><strong>[12-17 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄烏衝突持續升溫，致命飛彈空襲掩蓋了戰俘交換，地緣政治風險對原油與全球避險資產帶來擾動。</p>
+</li>
+<li>
+<p><strong>[12-17 22:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> US Senate panel threatens to compel Nvidia board to testify on China chip exports</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國參議院委員會施壓輝達董事會針對中國晶片出口作證，對半導體供應鏈與地緣政治風險帶來短期負面壓力。</p>
+</li>
+<li>
+<p><strong>[12-17 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 盧特尼克聽證會扯台積電：我們保護晶片安全</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美商務部長於聽證會談及保護晶片安全與台積電，凸顯美國對關鍵半導體供應鏈的戰略控制企圖。</p>
+</li>
+<li>
+<p><strong>[12-17 22:13]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 輝達案惹怒國會！盧特尼克喊「前朝留下爛攤子」出席參院聽證會</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國國會就輝達高階AI晶片走私案質詢商務部長，地緣政治與出口管制風險升溫，對輝達與台積電等供應鏈帶來政策雜音。</li>
+</ul>
+<h3 id="12">總體經濟（12）</h3>
+<ul>
+<li><strong>[12-17 23:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> The S&amp;P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now. - The Motley Fool</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 景氣與AI泡沫隱憂浮現，Apollo首席經濟學家提出風險警告，提醒投資人防範修正。</p>
+</li>
+<li>
+<p><strong>[12-17 23:32]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 日本旅遊業估產值衝破3,400億美元 佔GDP比重逾8%</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 日本旅遊業產值創新高並佔GDP逾8%，顯示內需與服務業強勁，支撐日本整體經濟復甦動能。</p>
+</li>
+<li>
+<p><strong>[12-17 23:19]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> 結束利率連10凍"升息半碼" 央行同步宣布房市鬆綁</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台灣央行終結連十凍升息半碼，並同步針對房市鬆綁（提高貸款成數），平衡通膨控制與房市流動性。</p>
+</li>
+<li>
+<p><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Stock market today: Dow, S&amp;P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股四大指數因晶片股強彈而飆升，同時市場關注商務部長聽證會，風險偏好顯著回升。</p>
+</li>
+<li>
+<p><strong>[12-17 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> June Consumer Price Index: Inflation 3% - Bernews</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 涵蓋通膨數據與央行政策背景，雖未直接提及今日央行理監事會議細節，但通膨與利率預期持續牽動全球債匯市。</p>
+</li>
+<li>
+<p><strong>[12-17 22:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 白宮力挺擋不住！盧特尼克遭兩黨圍剿</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國商務部長盧特尼克就輝達先進AI晶片流入中國一案遭國會兩黨夾擊，科技出口管制與監管壓力上升。</p>
+</li>
+<li>
+<p><strong>[12-17 22:51]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> In More than 60% Categories Under CPI, Retail Inflation is Higher in Rural Areas: Report - TheWire.in</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: CPI報告顯示鄉村地區零售通膨高於城市，反映通膨結構性黏著，對總體貨幣政策有一定參考意義。</p>
+</li>
+<li>
+<p><strong>[12-17 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 歐洲央行因能源衝擊持續升息1碼，英國央行暫停升息，央行政策分化加劇全球宏觀與匯市波動。</p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[neutral]</strong> 歐洲央行升息1碼符合預期　持續緊盯通膨壓力</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 歐洲央行一如預期升息1碼將存款利率調高至2.75%，並緊盯通膨壓力，符合市場預期但維持鷹派立場。</p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 歐洲央行決議升息1碼至2.75%　2026年第3次上調</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 歐洲央行升息1碼至2.75%（今年第3次），推升歐元區債券殖利率，並對全球流動性收緊造成壓力。</p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 中國青年失業率連3月下降  BBC紀錄片揭求職困境爆紅</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中國11月16至24歲青年失業率降至16.7%（連3月降），官方數據雖改善但民間就業壓力依舊嚴峻。</p>
+</li>
+<li>
+<p><strong>[12-17 22:38]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> June 2026 Consumer Price Index - Government of Bermuda</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 百慕達公布消費者物價指數（CPI），對全球主流金融市場無直接外溢影響。</li>
+</ul>
+<h3 id="22">其他（22）</h3>
+<ul>
+<li><strong>[12-17 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 消費者利用AI規劃旅遊節省成本，屬於科技應用普及的日常案例，對宏觀金融市場無直接重大影響。</p>
+</li>
+<li>
+<p><strong>[12-17 23:13]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Stock Market Today: Nasdaq Jumps 2.97%, S&amp;P 500 Gains 2.23% as Nvidia Leads Chip Rally Ahead of Micron - Around Prague</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 23:05]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 投資人注意！4億多元賠償金沒人領 金管會出招「錢找人」急尋 - TVBS新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 金管會尋找投資人未領賠償金，為行政公告性質，對整體金融市場無實質影響。</p>
+</li>
+<li>
+<p><strong>[12-17 22:54]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 「效果是一樣的！」盧特尼克：輝達內部禁售效果等同實體清單</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:53]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> BTCC Exchange Wins "Best Futures Trading Platform" at The Cryptonomist Awards 2026</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 加密貨幣交易所獲獎，對整體主流金融市場與傳統宏觀資產無直接實質影響。</p>
+</li>
+<li>
+<p><strong>[12-17 22:52]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 豪砸250億美元！美光在紐約州建HBM先進封裝廠 估2031年投產</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:51]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - The Globe and Mail</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 快訊／美股4大開紅盤！費半大漲452點 台指期夜盤站回39Ｋ - Yahoo新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:41]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 半導體類股領軍！美股三大指數開盤「全面走高」</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:41]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 〈美股早盤〉科技股領軍！那指連兩日反彈 美光財報接棒登場</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 快訊》台指期夜盤衝上39K 狂飆逾千點 費半勁揚6％</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:39]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 快訊》台指期夜盤衝上39K 美股開盤齊漲 費半飆近5％</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:37]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 老AI套牢等不到人來救？看懂13倍天花板跟資安新去處- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:37]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 美股開盤，夜盤突破最小阻力線- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:37]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap - Bloomberg</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:35]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - The Tribune-Democrat</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> GRAIL完成 3.5億美元股票發行 推進「抽血驗癌」Galleri商業化與保險給付</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:20]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Wall Street Futures Point to Further Gains as Technology Shares Advance and Jobless Claims Decline: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:20]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 日元一度急升0.7%！日銀決策前空單回補 市場緊盯干預跡象</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:15]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027 - Bloomberg</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-17 22:13]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Gold and silver recover as bargain hunters return, crude oil and equity futures rally – Kitco AM Report - Kitco</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 無</li>
+</ul>
+<hr />
+<h2 id="_4">全部事件</h2>
+<ul>
+<li><strong>[12-17 23:55]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> House votes to override Trump veto of Epstein files bill <code>cnbc</code></li>
+<li><strong>[12-17 23:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing <code>marketwatch</code></li>
+<li><strong>[12-17 23:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out - Livemint <code>google-news:stock market rally</code></li>
+<li><strong>[12-17 23:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Bank of England wrong-foots investors by holding rates but could move in February <code>investing-com</code></li>
+<li><strong>[12-17 23:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> S&amp;P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - marketscreener.com <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 23:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> The S&amp;P 500 Fell Nearly 12% From Its Record. Apollo's Chief Economist Warns of 2 AI Bubble Risks. Here's What to Do Now. - The Motley Fool <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> S&amp;P 500 Movers: STLD, MRNA - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return <code>marketwatch</code></li>
+<li><strong>[12-17 23:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美財長喊賣低階晶片給大陸是好事 技術進步後考慮「放寬允許出口晶片」 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-17 23:32]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 日本旅遊業估產值衝破3,400億美元 佔GDP比重逾8% <code>yahoo-tw-stock</code></li>
+<li><strong>[12-17 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI <code>marketwatch</code></li>
+<li><strong>[12-17 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> China-U.S. to Keep Working to Extend Trade Truce - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-17 23:28]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> S&amp;P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Reuters <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 23:27]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: S&amp;P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes - Coinpaper <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 23:26]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> European Central Bank raises rates again amid crippling inflation from Iran war - New York Post <code>google-news:central bank policy</code></li>
+<li><strong>[12-17 23:21]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Crude Oil Price Forecast: 2027 Supply Surplus &amp; WTI - www.equiti.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-17 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 快訊／美股4大指數開紅盤！費半飆近5％ 台指期夜盤站回39K - TVBS新聞 <code>google-news:台股 大漲</code></li>
+<li><strong>[12-17 23:19]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 結束利率連10凍"升息半碼" 央行同步宣布房市鬆綁 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-17 23:19]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 黃仁勳怨虧錢！盧特尼克願提供兩人通聯紀錄 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 23:16]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 54萬餘人個資外洩 金管會：已要求台壽依個資法精神處理求償 - Yahoo新聞 <code>google-news:金管會</code></li>
+<li><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 盧特尼克作證替輝達背書！黃仁勳暫獲喘息 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock market today: Dow, S&amp;P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing - Yahoo Finance <code>google-news:stock market rally</code></li>
+<li><strong>[12-17 23:15]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美股早盤／晶片股帶領大盤勁揚 輝達漲逾8% - 經濟日報 <code>google-news:台股 大漲</code></li>
+<li><strong>[12-17 23:13]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Stock Market Today: Nasdaq Jumps 2.97%, S&amp;P 500 Gains 2.23% as Nvidia Leads Chip Rally Ahead of Micron - Around Prague <code>google-news:stock market rally</code></li>
+<li><strong>[12-17 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美股早盤輝達爆噴8%！盧特尼克聽證會受關注 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 23:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> US Stock Market Today: Dow Jones, S&amp;P 500, Nasdaq rise for second day; Nvidia jumps 8% - CNBC TV18 <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 23:09]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 晶片類股繼續反攻　美股開盤上揚 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 23:08]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer <code>marketwatch</code></li>
+<li><strong>[12-17 23:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> US markets surge as tech stocks rally; Nasdaq jumps 2.73%, Dow gains over 465 points - ANI News <code>google-news:stock market rally</code></li>
+<li><strong>[12-17 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 數十億晶片走私輸中！盧特尼克挺輝達做對了 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 23:05]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 投資人注意！4億多元賠償金沒人領 金管會出招「錢找人」急尋 - TVBS新聞 <code>google-news:金管會</code></li>
+<li><strong>[12-17 23:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Nasdaq 100 and S&amp;P500: Nvidia and AMD Gains Fuel Stock Market Rebound - FXEmpire <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> June Consumer Price Index: Inflation 3% - Bernews <code>google-news:inflation CPI</code></li>
+<li><strong>[12-17 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Why is the US stock market staging a big rally today? Dow jumps nearly 400 points, Nasdaq surges 2.4% and - The Economic Times <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-17 22:54]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 「效果是一樣的！」盧特尼克：輝達內部禁售效果等同實體清單 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-17 22:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> US Senate panel threatens to compel Nvidia board to testify on China chip exports <code>investing-com</code></li>
+<li><strong>[12-17 22:53]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> BTCC Exchange Wins "Best Futures Trading Platform" at The Cryptonomist Awards 2026 <code>investing-com</code></li>
+<li><strong>[12-17 22:52]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Friedman Industries acquires Behrens Metalware to expand metal products <code>investing-com</code></li>
+<li><strong>[12-17 22:52]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 豪砸250億美元！美光在紐約州建HBM先進封裝廠 估2031年投產 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-17 22:52]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 白宮力挺擋不住！盧特尼克遭兩黨圍剿 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:51]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Nasdaq jumps 1.9% for a second day as Nvidia and Tesla lead a tech comeback attempt - Quartz <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 22:51]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 外媒盤點2027頂級數位娛樂趨勢 AI個人化與雲端遊戲成核心 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:51]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - The Globe and Mail <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 22:51]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> In More than 60% Categories Under CPI, Retail Inflation is Higher in Rural Areas: Report - TheWire.in <code>google-news:inflation CPI</code></li>
+<li><strong>[12-17 22:50]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Oil advances as Iran shipping attacks offset glut warnings <code>investing-com</code></li>
+<li><strong>[12-17 22:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Michael Burry Is Eyeing the ‘Other Side’ of Cathie Wood’s NVIDIA Sale, and the Stock Is Climbing 5%. Here’s What It Means for a 65-Year-Old With $250,000 in NVIDIA - The Globe and Mail <code>google-news:stock market rally</code></li>
+<li><strong>[12-17 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 盧特尼克聽證會扯台積電：我們保護晶片安全 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數 - 期貨2150 多頭歸隊 明早就看你們現貨摟 - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-17 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 快訊／美股4大開紅盤！費半大漲452點 台指期夜盤站回39Ｋ - Yahoo新聞 <code>google-news:台股 大漲</code></li>
+<li><strong>[12-17 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too. <code>marketwatch</code></li>
+<li><strong>[12-17 22:43]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Dow Jones rises as chip stocks rally, Nvidia gains 7% - Invezz <code>google-news:stock market rally</code></li>
+<li><strong>[12-17 22:41]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 半導體類股領軍！美股三大指數開盤「全面走高」 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:41]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 〈美股早盤〉科技股領軍！那指連兩日反彈 美光財報接棒登場 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-17 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 歐洲央行升息1碼符合預期　持續緊盯通膨壓力 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:39]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 歐洲央行決議升息1碼至2.75%　2026年第3次上調 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:39]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 中國青年失業率連3月下降  BBC紀錄片揭求職困境爆紅 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Why US stocks are rising: Nasdaq, S&amp;P 500 surge 1% at open as chip stocks extend rally - The Economic Times <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 22:39]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 快訊》台指期夜盤衝上39K 狂飆逾千點 費半勁揚6％ <code>yahoo-tw-stock</code></li>
+<li><strong>[12-17 22:39]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 快訊》台指期夜盤衝上39K 美股開盤齊漲 費半飆近5％ <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:38]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> June 2026 Consumer Price Index - Government of Bermuda <code>google-news:inflation CPI</code></li>
+<li><strong>[12-17 22:37]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 老AI套牢等不到人來救？看懂13倍天花板跟資安新去處- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-17 22:37]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 美股開盤，夜盤突破最小阻力線- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-17 22:37]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap - Bloomberg <code>google-news:Treasury yields</code></li>
+<li><strong>[12-17 22:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 男子All in 62張正2慘賠近89萬！崩潰了：不是說好五萬點… <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:35]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - The Tribune-Democrat <code>google-news:central bank policy</code></li>
+<li><strong>[12-17 22:34]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions - WSJ <code>google-news:Treasury yields</code></li>
+<li><strong>[12-17 22:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nasdaq jumps for a second day as tech stocks attempt late 2026 comeback: Live updates - CNBC <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 22:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> GRAIL完成 3.5億美元股票發行 推進「抽血驗癌」Galleri商業化與保險給付 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> ‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes? <code>marketwatch</code></li>
+<li><strong>[12-17 22:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> EU Gas Bills Could Hit a Record High in 2027, IEEFA Says - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-17 22:20]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Wall Street Futures Point to Further Gains as Technology Shares Advance and Jobless Claims Decline: Dow Jones, S&amp;P, Nasdaq - Yahoo Finance <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-17 22:20]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 日元一度急升0.7%！日銀決策前空單回補 市場緊盯干預跡象 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:15]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027 - Bloomberg <code>google-news:Federal Reserve rate decision FOMC</code></li>
+<li><strong>[12-17 22:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Earnings call transcript: NeuroOne tops Q4 2026 revenue forecast, shares rise <code>investing-com</code></li>
+<li><strong>[12-17 22:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Optical Cable earnings beat by $0.13, revenue topped estimates <code>investing-com</code></li>
+<li><strong>[12-17 22:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Wells Fargo upgraded at J.P. Morgan, M&amp;T Bank downgraded <code>seekingalpha</code></li>
+<li><strong>[12-17 22:13]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 輝達案惹怒國會！盧特尼克喊「前朝留下爛攤子」出席參院聽證會 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-17 22:13]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Gold and silver recover as bargain hunters return, crude oil and equity futures rally – Kitco AM Report - Kitco <code>google-news:oil price crude</code></li>
+<li><strong>[12-17 22:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Wolfspeed and Micron announce $600M semiconductor deal <code>investing-com</code></li>
+</ul>
+    </article>
+  
+</div>
+<footer>由金融情報系統自動發佈 · 僅供參考，不構成投資建議</footer>
+<script>
+const WEEK = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function nowParts(tz){
+  const p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', month: 'short',
+    day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  }).formatToParts(new Date()).forEach(x => p[x.type] = x.value);
+  return p;
+}
+function marketOpen(tz, open, close){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  return wd>=1 && wd<=5 && m>=open && m<close;
+}
+// Taiwan index-futures night session 15:00 -> next-day 05:00 (crosses midnight):
+// 15:00-24:00 Mon-Fri, plus 00:00-05:00 Tue-Sat (Sat 00:00-05:00 is Fri night session).
+function nightOpen(tz){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  if (m >= 5*60 && m < 15*60) return false;   // 05:00-15:00 recess
+  if (m >= 15*60) return wd >= 1 && wd <= 5;   // 15:00-24:00 Mon-Fri
+  return wd >= 2 && wd <= 6;                   // 00:00-05:00 Tue-Sat
+}
+function pad(n){ return String(n).padStart(2,'0'); }
+function setMkt(id, open, label){
+  const el = document.getElementById(id);
+  el.className = 'mkt ' + (open ? 'open' : 'closed');
+  el.textContent = (label ? label + ' ' : '') + (open ? '開盤中' : '未開盤');
+}
+function tick(){
+  const tw = nowParts('Asia/Taipei');
+  const ny = nowParts('America/New_York');
+  document.getElementById('clk-tw').textContent = pad(tw.hour)+':'+pad(tw.minute)+':'+pad(tw.second);
+  document.getElementById('clk-ny').textContent = pad(ny.hour)+':'+pad(ny.minute)+':'+pad(ny.second);
+  // Taiwan: TWSE weighted index 09:00-13:30; TX futures day 08:45-13:45; TX night 15:00-05:00
+  setMkt('tw-idx',  marketOpen('Asia/Taipei', 9*60, 13*60+30), '加權');
+  setMkt('tx-day',  marketOpen('Asia/Taipei', 8*60+45, 13*60+45), '期日盤');
+  setMkt('tx-night', nightOpen('Asia/Taipei'), '期夜盤');
+  // US: regular session 09:30-16:00 ET; after-hours 16:00-20:00 ET
+  setMkt('ny-mkt',  marketOpen('America/New_York', 9*60+30, 16*60), '美股');
+  setMkt('ny-night', marketOpen('America/New_York', 16*60, 20*60), '美股夜');
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
