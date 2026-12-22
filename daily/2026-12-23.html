@@ -1,0 +1,1596 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日報告 2026-12-23</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; margin: 0;
+         background: #f5f6f8; color: #1c1e21; line-height: 1.7; }
+  header { background: #1b2a4a; color: #fff; padding: 14px 24px;
+           display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  header nav a { color: #cdd8ee; text-decoration: none; margin-left: 14px; font-size: 14px; }
+  header nav a:hover, header nav a.active { color: #fff; text-decoration: underline; }
+  #clock { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 13px; }
+  .clk { background: rgba(255,255,255,.08); border-radius: 6px; padding: 4px 10px; }
+  .clk-city { color: #9fb0cf; margin-right: 6px; }
+  .clk-time { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .mkt { margin-left: 8px; font-size: 12px; padding: 1px 7px; border-radius: 9px; }
+  .mkt.open { background: #2e7d32; color: #fff; }
+  .mkt.closed { background: #5a6474; color: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px; }
+  .card { background: #fff; border-radius: 8px; padding: 18px 22px; margin: 14px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .card h3 { margin: 0 0 6px; }
+  .card a { color: #1b2a4a; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  .muted { color: #666; font-size: 13px; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px;
+           color: #fff; margin-left: 6px; }
+  .b-daily { background: #2e7d32; }
+  .b-deep { background: #b45309; }
+  .day-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .day-nav a { font-size: 13px; padding: 3px 10px; background: #e8ecf3; border-radius: 12px;
+               color: #33415c; text-decoration: none; }
+  .day-nav a:hover { background: #d2dbea; }
+  article.card { line-height: 1.15; }
+  article.card p { margin: 3px 0; }
+  article.card ul, article.card ol { margin: 3px 0 6px; padding-left: 22px; }
+  article.card h1, article.card h2, article.card h3 { padding-bottom: 4px; }
+  article.card h1, article.card h2 { border-bottom: 2px solid #33415c; }
+  article.card h1 { font-size: 30px; margin-top: 8px; }
+  article.card h2 { font-size: 23px; margin-top: 12px; color: #1b2a4a;
+        border-left: 6px solid #1459c8; padding-left: 12px; }
+  article.card h3 { font-size: 19px; margin-top: 10px; color: #24365c;
+        background: #eef4fb; border-radius: 6px; padding: 4px 12px; }
+  article.card h4 { font-size: 17px; margin-top: 18px; color: #145c3a;
+        background: #e8f5ee; border-left: 4px solid #2e7d32;
+        padding: 5px 10px; border-radius: 4px; }
+  article.card h5 { font-size: 15px; margin-top: 14px; color: #4a5568;
+        font-weight: 600; }
+  article.card h4, article.card h5 { margin-bottom: 2px; }
+  article.card strong { font-weight: 700; }
+  article.card blockquote { border-left: 4px solid #9fb0cf; margin: 4px 0;
+        padding: 2px 12px; color: #4a5568; background: #f4f6fa; }
+  article.card hr { border: none; border-top: 1px dashed #c3ccdb; margin: 12px 0; }
+  article.card code { background: #eef0f4; padding: 1px 5px; border-radius: 4px;
+        font-size: 14px; font-family: Consolas, monospace; }
+  article.card pre { background: #1b2a4a; color: #e6ecf7; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  article.card pre code { background: transparent; color: inherit; padding: 0; }
+  article.card table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  article.card th, article.card td { border: 1px solid #d8dce3; padding: 6px 10px; }
+  article.card th { background: #eef1f6; }
+  article.card a { color: #1459c8; }
+  footer { text-align: center; color: #999; font-size: 12px; padding: 20px; }
+</style>
+</head>
+<body>
+  <header>
+  <h1>金融情報系統報告</h1>
+  <nav>
+    <a href="../index.html" class="">首頁</a>
+    <a href="../calendar.html" class="">行事曆</a>
+    <a href="../daily/2026-12-23.html" class="active">最新每日</a>
+    <a href="../deep/2026-12-22-am.html" class="">最新深度</a>
+  </nav>
+  <div id="clock">
+    <span class="clk"><span class="clk-city">台北</span><span class="clk-time" id="clk-tw">--:--:--</span><span class="mkt closed" id="tw-idx">…</span><span class="mkt closed" id="tx-day">…</span><span class="mkt closed" id="tx-night">…</span></span>
+    <span class="clk"><span class="clk-city">紐約</span><span class="clk-time" id="clk-ny">--:--:--</span><span class="mkt closed" id="ny-mkt">…</span><span class="mkt closed" id="ny-night">…</span></span>
+  </div>
+</header>
+<div class="wrap">
+  
+    <div class="day-nav">
+      <a href="../index.html">← 首頁</a>
+      
+        
+        <a href="../daily/2026-12-23.html">2026-12-23</a>
+        
+        <a href="../daily/2026-12-22.html">2026-12-22</a>
+        
+        <a href="../daily/2026-12-21.html">2026-12-21</a>
+        
+        <a href="../daily/2026-12-20.html">2026-12-20</a>
+        
+        <a href="../daily/2026-12-19.html">2026-12-19</a>
+        
+        <a href="../daily/2026-12-18.html">2026-12-18</a>
+        
+        <a href="../daily/2026-12-17.html">2026-12-17</a>
+        
+        <a href="../daily/2026-12-16.html">2026-12-16</a>
+        
+        <a href="../daily/2026-12-15.html">2026-12-15</a>
+        
+        <a href="../daily/2026-12-14.html">2026-12-14</a>
+        
+        <a href="../daily/2026-12-13.html">2026-12-13</a>
+        
+        <a href="../daily/2026-12-12.html">2026-12-12</a>
+        
+        <a href="../daily/2026-12-11.html">2026-12-11</a>
+        
+        <a href="../daily/2026-12-10.html">2026-12-10</a>
+        
+        <a href="../daily/2026-12-09.html">2026-12-09</a>
+        
+        <a href="../daily/2026-12-08.html">2026-12-08</a>
+        
+        <a href="../daily/2026-12-07.html">2026-12-07</a>
+        
+        <a href="../daily/2026-12-06.html">2026-12-06</a>
+        
+        <a href="../daily/2026-12-05.html">2026-12-05</a>
+        
+        <a href="../daily/2026-12-04.html">2026-12-04</a>
+        
+        <a href="../daily/2026-12-03.html">2026-12-03</a>
+        
+        <a href="../daily/2026-12-02.html">2026-12-02</a>
+        
+        <a href="../daily/2026-12-01.html">2026-12-01</a>
+        
+        <a href="../daily/2026-11-30.html">2026-11-30</a>
+        
+        <a href="../daily/2026-11-29.html">2026-11-29</a>
+        
+        <a href="../daily/2026-11-28.html">2026-11-28</a>
+        
+        <a href="../daily/2026-11-27.html">2026-11-27</a>
+        
+        <a href="../daily/2026-11-26.html">2026-11-26</a>
+        
+        <a href="../daily/2026-11-25.html">2026-11-25</a>
+        
+        <a href="../daily/2026-11-24.html">2026-11-24</a>
+        
+        <a href="../daily/2026-11-23.html">2026-11-23</a>
+        
+        <a href="../daily/2026-11-22.html">2026-11-22</a>
+        
+        <a href="../daily/2026-11-21.html">2026-11-21</a>
+        
+        <a href="../daily/2026-11-20.html">2026-11-20</a>
+        
+        <a href="../daily/2026-11-19.html">2026-11-19</a>
+        
+        <a href="../daily/2026-11-18.html">2026-11-18</a>
+        
+        <a href="../daily/2026-11-17.html">2026-11-17</a>
+        
+        <a href="../daily/2026-11-16.html">2026-11-16</a>
+        
+        <a href="../daily/2026-11-15.html">2026-11-15</a>
+        
+        <a href="../daily/2026-11-14.html">2026-11-14</a>
+        
+        <a href="../daily/2026-11-13.html">2026-11-13</a>
+        
+        <a href="../daily/2026-11-12.html">2026-11-12</a>
+        
+        <a href="../daily/2026-11-11.html">2026-11-11</a>
+        
+        <a href="../daily/2026-11-10.html">2026-11-10</a>
+        
+        <a href="../daily/2026-11-09.html">2026-11-09</a>
+        
+        <a href="../daily/2026-11-08.html">2026-11-08</a>
+        
+        <a href="../daily/2026-11-07.html">2026-11-07</a>
+        
+        <a href="../daily/2026-11-06.html">2026-11-06</a>
+        
+        <a href="../daily/2026-11-05.html">2026-11-05</a>
+        
+        <a href="../daily/2026-11-04.html">2026-11-04</a>
+        
+        <a href="../daily/2026-11-03.html">2026-11-03</a>
+        
+        <a href="../daily/2026-11-02.html">2026-11-02</a>
+        
+        <a href="../daily/2026-11-01.html">2026-11-01</a>
+        
+        <a href="../daily/2026-10-31.html">2026-10-31</a>
+        
+        <a href="../daily/2026-10-30.html">2026-10-30</a>
+        
+        <a href="../daily/2026-10-29.html">2026-10-29</a>
+        
+        <a href="../daily/2026-10-28.html">2026-10-28</a>
+        
+        <a href="../daily/2026-10-27.html">2026-10-27</a>
+        
+        <a href="../daily/2026-10-26.html">2026-10-26</a>
+        
+        <a href="../daily/2026-10-25.html">2026-10-25</a>
+        
+        <a href="../daily/2026-10-24.html">2026-10-24</a>
+        
+        <a href="../daily/2026-10-23.html">2026-10-23</a>
+        
+        <a href="../daily/2026-10-22.html">2026-10-22</a>
+        
+        <a href="../daily/2026-10-21.html">2026-10-21</a>
+        
+        <a href="../daily/2026-10-20.html">2026-10-20</a>
+        
+        <a href="../daily/2026-10-19.html">2026-10-19</a>
+        
+        <a href="../daily/2026-10-18.html">2026-10-18</a>
+        
+        <a href="../daily/2026-10-17.html">2026-10-17</a>
+        
+        <a href="../daily/2026-10-16.html">2026-10-16</a>
+        
+        <a href="../daily/2026-10-15.html">2026-10-15</a>
+        
+        <a href="../daily/2026-10-14.html">2026-10-14</a>
+        
+        <a href="../daily/2026-10-13.html">2026-10-13</a>
+        
+        <a href="../daily/2026-10-12.html">2026-10-12</a>
+        
+        <a href="../daily/2026-10-11.html">2026-10-11</a>
+        
+        <a href="../daily/2026-10-10.html">2026-10-10</a>
+        
+        <a href="../daily/2026-10-09.html">2026-10-09</a>
+        
+        <a href="../daily/2026-10-08.html">2026-10-08</a>
+        
+        <a href="../daily/2026-10-07.html">2026-10-07</a>
+        
+        <a href="../daily/2026-10-06.html">2026-10-06</a>
+        
+        <a href="../daily/2026-10-05.html">2026-10-05</a>
+        
+        <a href="../daily/2026-10-04.html">2026-10-04</a>
+        
+        <a href="../daily/2026-10-03.html">2026-10-03</a>
+        
+        <a href="../daily/2026-10-02.html">2026-10-02</a>
+        
+        <a href="../daily/2026-10-01.html">2026-10-01</a>
+        
+        <a href="../daily/2026-09-30.html">2026-09-30</a>
+        
+        <a href="../daily/2026-09-29.html">2026-09-29</a>
+        
+        <a href="../daily/2026-09-28.html">2026-09-28</a>
+        
+        <a href="../daily/2026-09-27.html">2026-09-27</a>
+        
+        <a href="../daily/2026-09-26.html">2026-09-26</a>
+        
+        <a href="../daily/2026-09-25.html">2026-09-25</a>
+        
+        <a href="../daily/2026-09-24.html">2026-09-24</a>
+        
+        <a href="../daily/2026-09-23.html">2026-09-23</a>
+        
+        <a href="../daily/2026-09-22.html">2026-09-22</a>
+        
+        <a href="../daily/2026-09-21.html">2026-09-21</a>
+        
+        <a href="../daily/2026-09-20.html">2026-09-20</a>
+        
+        <a href="../daily/2026-09-19.html">2026-09-19</a>
+        
+        <a href="../daily/2026-09-18.html">2026-09-18</a>
+        
+        <a href="../daily/2026-09-17.html">2026-09-17</a>
+        
+        <a href="../daily/2026-09-16.html">2026-09-16</a>
+        
+        <a href="../daily/2026-09-15.html">2026-09-15</a>
+        
+        <a href="../daily/2026-09-14.html">2026-09-14</a>
+        
+        <a href="../daily/2026-09-13.html">2026-09-13</a>
+        
+        <a href="../daily/2026-09-12.html">2026-09-12</a>
+        
+        <a href="../daily/2026-09-11.html">2026-09-11</a>
+        
+        <a href="../daily/2026-09-10.html">2026-09-10</a>
+        
+        <a href="../daily/2026-09-09.html">2026-09-09</a>
+        
+        <a href="../daily/2026-09-08.html">2026-09-08</a>
+        
+        <a href="../daily/2026-09-07.html">2026-09-07</a>
+        
+        <a href="../daily/2026-09-06.html">2026-09-06</a>
+        
+        <a href="../daily/2026-09-05.html">2026-09-05</a>
+        
+        <a href="../daily/2026-09-04.html">2026-09-04</a>
+        
+        <a href="../daily/2026-09-03.html">2026-09-03</a>
+        
+        <a href="../daily/2026-09-02.html">2026-09-02</a>
+        
+        <a href="../daily/2026-09-01.html">2026-09-01</a>
+        
+        <a href="../daily/2026-08-31.html">2026-08-31</a>
+        
+        <a href="../daily/2026-08-30.html">2026-08-30</a>
+        
+        <a href="../daily/2026-08-29.html">2026-08-29</a>
+        
+        <a href="../daily/2026-08-28.html">2026-08-28</a>
+        
+        <a href="../daily/2026-08-27.html">2026-08-27</a>
+        
+        <a href="../daily/2026-08-26.html">2026-08-26</a>
+        
+        <a href="../daily/2026-08-25.html">2026-08-25</a>
+        
+        <a href="../daily/2026-08-24.html">2026-08-24</a>
+        
+        <a href="../daily/2026-08-23.html">2026-08-23</a>
+        
+        <a href="../daily/2026-08-22.html">2026-08-22</a>
+        
+        <a href="../daily/2026-08-21.html">2026-08-21</a>
+        
+        <a href="../daily/2026-08-20.html">2026-08-20</a>
+        
+        <a href="../daily/2026-08-19.html">2026-08-19</a>
+        
+        <a href="../daily/2026-08-18.html">2026-08-18</a>
+        
+        <a href="../daily/2026-08-17.html">2026-08-17</a>
+        
+        <a href="../daily/2026-08-16.html">2026-08-16</a>
+        
+        <a href="../daily/2026-08-15.html">2026-08-15</a>
+        
+        <a href="../daily/2026-08-14.html">2026-08-14</a>
+        
+        <a href="../daily/2026-08-13.html">2026-08-13</a>
+        
+        <a href="../daily/2026-08-12.html">2026-08-12</a>
+        
+        <a href="../daily/2026-08-11.html">2026-08-11</a>
+        
+        <a href="../daily/2026-08-10.html">2026-08-10</a>
+        
+        <a href="../daily/2026-08-09.html">2026-08-09</a>
+        
+        <a href="../daily/2026-08-08.html">2026-08-08</a>
+        
+        <a href="../daily/2026-08-07.html">2026-08-07</a>
+        
+        <a href="../daily/2026-08-06.html">2026-08-06</a>
+        
+        <a href="../daily/2026-08-05.html">2026-08-05</a>
+        
+        <a href="../daily/2026-08-04.html">2026-08-04</a>
+        
+        <a href="../daily/2026-08-03.html">2026-08-03</a>
+        
+        <a href="../daily/2026-08-02.html">2026-08-02</a>
+        
+      
+    </div>
+    <article class="card">
+      <div class="muted">2026-12-23
+        <span class="badge b-daily">
+          每日報告
+        </span>
+      </div>
+      <h1 id="2026-12-23">金融重點報告 2026-12-23</h1>
+<blockquote>
+<p>產出時間: 2026-12-23 00:22（台灣時間）
+資料截止: 12-22 23:56（收錄庫最新事件，若久久未前進代表蒐集上游疑中斷）
+品質儀表板: 資料新鮮度 ≤28min | 去重率 28.8% | 最大來源佔 17.7% | 驗證覆蓋 24.8% | ⚠️疑似誤殺 212
+本報告由 AI 自動生成，僅供參考，不構成投資建議。</p>
+</blockquote>
+<h2 id="_1">📅 行事曆排期事件</h2>
+<blockquote>
+<p>下列為今日／近期已排定、可能影響市場的重要事件（法人預期供參考）：</p>
+</blockquote>
+<ul>
+<li>📅 2026-12-24 [低]美股：平安夜 提早至13:00 ET收盤</li>
+</ul>
+<hr />
+<h2 id="_2">🆕 本次新增事件（置頂：最新產出）</h2>
+<blockquote>
+<p>本次新增 <strong>60 筆</strong>，重要 45 筆</p>
+</blockquote>
+<p><strong>重要事件（severity ≥ 1）</strong>：</p>
+<ul>
+<li><strong>[12-22 23:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks <code>investing-com</code></li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達執行長黃仁勳說明合規重組以重建信任並抑制出口漏洞，影響AI晶片出貨與地緣政治合規性。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 中國半導體協會籲強力反制美國！點名關稅、制裁兩大手段 聲明卻遭下架 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 中國半導體協會呼籲反制美國晶片新規，擬祭出關稅與制裁，加劇美中科技對立，衝擊全球半導體情緒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:40]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 快訊》那指下挫逾300點 費半狂瀉6％ 台指期夜盤陷38K保衛戰 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國通過出口管制現代化法案，引發費半暴跌逾6%、那指重挫逾300點，台指期夜盤面臨38000點保衛戰。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:28]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][negative]</strong> Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid <code>nytbusiness</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國收緊聯邦醫療補助資格，對醫療保險與相關生技醫療類股結構或消費者可支配所得有些微影響。</p>
+</li>
+<li>
+<p><strong>[12-22 23:17]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Shoppers Are Returning to Malls This Holiday Season <code>nytbusiness</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 佳節期間實體商場人潮回流，顯示消費韌性，對零售與實體通路類股帶來正面情緒支持。</p>
+</li>
+<li>
+<p><strong>[12-22 23:43]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Down 50% This Year, Is Nike the Best Value Stock to Buy Now? - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Nike今年股價大跌50%，市場探討其是否具備價值投資吸引力，短期對大盤影響有限。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NKE</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:40]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - SRN News <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI交易，拖累標普500與那斯達克指數開低，半導體股面臨政策逆風。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: S&amp;P 500 and Nasdaq Fall as $500B Wiped Out in 30 Minutes - Coinpaper <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股S&amp;P 500與Nasdaq短線急跌，30分鐘內市值蒸發5000億美元，引發短線修正壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:25]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&amp;P 500 also fall; Nvidia, Intel and Sa - The Economic Times <code>google-news:stock market selloff</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 科技股領跌，Nasdaq大跌逾1%，輝達與英特爾等半導體巨頭面臨顯著賣壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,INTC,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:20]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Prediction: The Invesco QQQ Trust Will Be the Top-Performing Index ETF in 2027 - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場機構預測QQQ將成為2027年表現最佳指數ETF，帶動長線科技股信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:03]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> S&amp;P 500 and Nasdaq open lower as Congress passes chip export curbs - PrimeXBT <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國國會通過晶片出口管制法案，標普500與那斯達克開低，半導體與AI供應鏈面臨直接衝擊。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:01]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: Dow, S&amp;P 500 and Nasdaq slip as 4-day rebound rally runs out of steam - MarketWatch <code>google-news:stock market rally</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數因4日反彈動能耗盡而拉回，市場交投轉趨保守，權值股普遍下滑。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DJI,SPX,IXIC</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:51]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> Why Is Oil Up Today? U.S. Crude Jumps 2.7% to $84.15 as Houthi Attacks Hit Saudi Energy Sites - Around Prague <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 胡塞組織攻擊沙烏地能源設施導致原油大漲2.7%至84.15美元，直接推升全球能源成本與通膨壓力。</p>
+</li>
+<li>
+<p><strong>[12-22 23:45]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[債市][negative]</strong> 歐元債市：公債收益率隨油價上漲，指標德債收益率升至兩周高點 - TradingView <code>google-news:油價</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 受油價上漲帶動通膨預期影響，歐洲公債收益率走揚，德國公債收益率升至兩週高點。</p>
+</li>
+<li>
+<p><strong>[12-22 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][neutral]</strong> Big Tech Emissions Soar on Growing AI Demand - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI需求強勁導致大型科技公司碳排放激增，長遠可能面臨更高ESG法規成本或推升綠能相關投資。</p>
+</li>
+<li>
+<p><strong>[12-22 23:24]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> 美眾院通過晶片管制法案 美股走跌國際油價飆漲近3% - LINE TODAY <code>google-news:油價</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美眾院通過晶片管制法案加深供應鏈疑慮致美股走跌，同時國際油價飆漲近3%增添通膨壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSM,2330,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[地緣政治][negative]</strong> 美芯片限制與中東緊張拖累美股、推高油價 - TradingView <code>google-news:油價</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國晶片限制法案與中東緊張局勢同步升溫，重創美股科技股並推高國際油價，避險情緒推升美元。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:53]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][negative]</strong> Treasury Yields Hold Steady As Oil Rises And Stocks Fall - Finimize <code>google-news:Treasury yields</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 油價上揚推升通膨預期，公債殖利率持穩，美股因評價與成本壓力而回檔。</p>
+</li>
+<li>
+<p><strong>[12-22 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][negative]</strong> Rising Oil Prices, Treasury Yields Help Stall S&amp;P 500 Santa Rally - Investor's Business Daily <code>google-news:Treasury yields</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 油價上升與公債殖利率走高，打亂美股聖誕行情，使S&amp;P 500漲勢暫歇。</p>
+</li>
+<li>
+<p><strong>[12-22 23:11]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數- 突破下降趨勢線後，回測才是真正的考驗從台指期目前的技術線... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台股加權指數突破下降趨勢線後進行技術性回測，市場正檢驗支撐力道與籌碼穩定度。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數 - 中東軍事緊張歐盟俄羅斯股價卻大漲？？ - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東軍事緊張下，歐俄股市逆勢大漲，顯示區域性資金配置與避險邏輯出現分歧，資訊不足以全面解讀。</p>
+</li>
+<li>
+<p><strong>[12-22 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[匯市][negative]</strong> 日圓避險光環失色 龐大對外資產反成地緣政治風險提款機 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 日圓避險功能減弱，龐大對外資產在地緣政治風險下使日圓面臨潛在賣壓與弱勢格局。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:12]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> AI晶片出口管制衝擊！美股早盤費半摔5% <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 嚴格AI晶片出口管制衝擊美股費半大跌逾5%，台指期夜盤同步大跌近600點，台股現貨面臨沉重賣壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,2330,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 晶片出口管制法案衝擊AI類股　美股開低 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國通過晶片出口管制法案，打擊AI與半導體類股評價，引發美股與費半指數重挫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,AMD</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> 澤倫斯基：烏國產FP-7彈道飛彈 首度成功打擊俄目標 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 烏克蘭成功使用國產彈道飛彈打擊俄羅斯目標，戰事升級加劇地緣政治風險。</p>
+</li>
+<li>
+<p><strong>[12-22 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 美國眾院通過晶片出口管制法案　美股三大指數開盤走低 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 眾院通過晶片出口管制法案，引發市場對科技股貿易疑慮，拖累標普500與那斯達克指數走低。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:40]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 快訊》晶片股領跌 費半慘崩逾5％ 台指期夜盤陷38K保衛戰 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案全數通過引發費半暴跌逾5%，台指期夜盤失守關鍵防線。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,台指期</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> US consumer confidence falls in December amid stock market selloff - Reuters <code>google-news:stock market selloff</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國12月消費者信心受股市回檔拖累而下滑，反映民間消費動能可能因資產效應減弱。</p>
+</li>
+<li>
+<p><strong>[12-22 23:14]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: Dow Slips 66 Points, S&amp;P 500 Falls 0.8% and Nasdaq Drops 1.4% as Chip Stocks Slide - Around Prague <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片股遭拋售拖累美股四大指數全面走跌，道瓊微跌、標普與那指跌幅顯著，連動台股夜盤下挫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock market today: Dow, S&amp;P 500, and Nasdaq slip as chip stock rally pauses - Yahoo Finance <code>google-news:stock market rally</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片股漲勢暫歇導致美股主要指數普遍滑落，科技類股短線賣壓出籠。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> Festive 1p supermarket veg sale causes farmer fury <code>bbcbusiness</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 超級市場蔬菜促銷引發農民抗議，對整體宏觀與金融市場無實質重大衝擊。</p>
+</li>
+<li>
+<p><strong>[12-22 22:42]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - The Globe and Mail <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股開盤焦點聚焦各大指數表現，屬於常規市場開盤資訊。</p>
+</li>
+<li>
+<p><strong>[12-22 23:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[匯市][positive]</strong> 油價上漲、美元走軟，加元擴大漲幅 - FXStreet <code>google-news:油價</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 油價上揚與美元走軟推動商品貨幣加元擴大漲幅，短期有利加幣資產。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> U.S. Intelligence Links Russia to Deadly Blasts at Major European TNT Plant - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美情報指控俄國涉及歐洲TNT工廠爆炸案，地緣政治風險升溫，推升能源與商品市場避險情緒。</p>
+</li>
+<li>
+<p><strong>[12-22 23:20]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[地緣政治][neutral]</strong> TWA00 加權指數- 今日戰況：前線大捷！烏軍「維瓦爾第」行動第5階段收官，再收1... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 烏軍軍事行動進展對台股實質影響有限，主要為國際地緣政治新聞情緒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:42]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI相關交易，美股四大指數開盤走低，科技股賣壓沈重。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][negative]</strong> Earnings call transcript: Gatekeeper Systems Q4 2026 revenue misses as stock falls 13% <code>investing-com</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Gatekeeper Systems Q4 2026 營收不如預期，股價大跌13%，屬單一公司財報利空。</p>
+</li>
+<li>
+<p><strong>[12-22 22:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Jensen Huang is ’all in.’ But has Nvidia stock already peaked? <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場討論輝達執行長黃仁勳全面押注AI，但股價是否已見頂引發市場分歧與觀望。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade By Reuters - Investing.com <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI供應鏈，美股標普500與那斯達克開盤走低，半導體與科技股面臨強大賣壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達自低點反彈18%後面臨晶片出口管制利空，多空交織，牽動整體AI族群情緒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - The Economic Times <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI相關交易，導致標普500與那斯達克指數開低，對半導體與科技股構成壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - marketscreener.com <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案利空發酵，拖累美股大盤開低，AI晶片供應鏈承受賣壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][neutral]</strong> MARC Ratings Sees Brent Crude Averaging US$80-US$90 In 2027, As Global Supply Recovers - BusinessToday Malaysia <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 機構預測2027年布蘭特原油均價在80至90美元，顯示長期全球原油供給逐步恢復平衡。</p>
+</li>
+<li>
+<p><strong>[12-22 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][positive]</strong> 美股異動 | 中東局勢推升油價 石油股盤前走強 西方石油(OXY.US)漲近2% 作者 智通財經 - Investing.com 香港 - 股市報價&amp; 財經新聞 <code>google-news:油價</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 中東局勢緊張推升油價，帶動石油股盤前走強，西方石油(OXY.US)漲近2%。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>OXY</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 快訊／美股開盤急殺！費半崩跌5% 台積電ADR重挫逾4% - TVBS新聞 <code>google-news:台股 大跌</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股盤中急殺，費半指數崩跌5%且台積電ADR重挫逾4%，拖累全球半導體與台股隔日開盤表現。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>TSM,NVDA</code></li>
+</ul>
+<p><strong>其他同時段收錄（未分析，共 15 筆）</strong>：</p>
+<ul>
+<li><strong>[12-22 23:31]</strong> ‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?（<code>marketwatch</code>）</li>
+<li><strong>[12-22 22:39]</strong> 〈美股早盤〉美對中晶片管制再升級！那指、標普雙雙開低 年底行情遇亂流（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-22 23:42]</strong> Brian Roberts is Selling His Stake in Owner of CNBC and MS NOW（<code>nytbusiness</code>）</li>
+<li><strong>[12-22 23:30]</strong> US consumer confidence falls in December amid stock market selloff By Reuters - Investing.com（<code>google-news:stock market selloff</code>）</li>
+<li><strong>[12-22 22:28]</strong> TWA00 加權指數- 靠北，井裡人，你不止是臺灣害蟲，也是外資幫兇....草泥馬 - 股市爆料同學會 - CMoney（<code>google-news:加權指數</code>）</li>
+<li><strong>[12-22 23:17]</strong> S&amp;P 500® Hedged Equity Income ETF declares monthly distribution of $0.3509（<code>seekingalpha</code>）</li>
+<li><strong>[12-22 22:34]</strong> 2027美股怎麼押？華爾街四大共識曝光 「買AI應用股」真有那麼簡單？（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-22 22:40]</strong> The Best Blue Chip Stock for First-Time Investors to Buy Before the New Year - Nasdaq（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-22 22:36]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - The Economic Times（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-22 22:31]</strong> Nasdaq, S&amp;P 500 fall as tech rally faces renewed pressure (COMP:IND) - Seeking Alpha（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-22 22:30]</strong> TWA00 加權指數- 上下雙巴心很累，想留個安靜角落嗎? - 股市爆料同學會 - CMoney（<code>google-news:加權指數</code>）</li>
+<li><strong>[12-22 22:45]</strong> My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?（<code>marketwatch</code>）</li>
+<li><strong>[12-22 22:45]</strong> You could have over $400 in unused perks hiding in your subscriptions（<code>marketwatch</code>）</li>
+<li><strong>[12-22 22:45]</strong> 迦納最大IPO募資近14億 Fidelity Bank宣布撥款強化資安防護（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-22 22:30]</strong> Japan Redraws Fukushima Cleanup Plan as 2051 Deadline Wobbles - Crude Oil Prices Today | OilPrice.com（<code>google-news:oil price crude</code>）</li>
+</ul>
+<hr />
+<h2 id="_3">市場行情快照</h2>
+<pre><code>加權指數            38,667.49    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-2.16%
+台積電              2,145.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.28%
+鴻海                 225.50  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.10%
+聯發科              3,730.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.61%
+台達電              1,060.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-4.50%
+富邦金                128.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.16%
+S&amp;P 500          7,294.25    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.75%
+納斯達克            24,630.71    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-1.55%
+費城半導體指數          9,537.22    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-5.81%
+道瓊              49,689.13    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.22%
+日經225           61,013.60    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.69%
+上證指數             3,603.06    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.59%
+Apple              341.37  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.19%
+Microsoft          457.23  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.33%
+NVIDIA             135.33  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-4.32%
+Amazon             271.26  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.61%
+Tesla              388.45  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.79%
+美元/日圓              161.63  JPY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.04%
+美元/台幣               33.10  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.01%
+歐元/美元                1.07  EUR <span style="color:#c0392b;font-weight:bold">▲</span>+0.16%
+美元/人民幣               6.70  CNY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.14%
+WTI原油               84.59  USD <span style="color:#c0392b;font-weight:bold">▲</span>+3.23%
+布蘭特原油               91.30  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.76%
+黃金               3,617.60  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.50%
+美元指數DXY            106.13    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.03%
+美債10年殖利率             5.02    % <span style="color:#c0392b;font-weight:bold">▲</span>+0.20%
+</code></pre>
+<blockquote>
+<p>（快照資料時間：2026-12-22 22:30，台股收盤為最近一個交易日）</p>
+</blockquote>
+<h2 id="severity-2">重大事件（severity ≥ 2）</h2>
+<ul>
+<li><strong>[12-22 23:51]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> Why Is Oil Up Today? U.S. Crude Jumps 2.7% to $84.15 as Houthi Attacks Hit Saudi Energy Sites - Around Prague</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 胡塞組織攻擊沙烏地能源設施導致原油大漲2.7%至84.15美元，直接推升全球能源成本與通膨壓力。</p>
+</li>
+<li>
+<p><strong>[12-22 23:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達執行長黃仁勳說明合規重組以重建信任並抑制出口漏洞，影響AI晶片出貨與地緣政治合規性。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:40]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - SRN News</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI交易，拖累標普500與那斯達克指數開低，半導體股面臨政策逆風。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: S&amp;P 500 and Nasdaq Fall as $500B Wiped Out in 30 Minutes - Coinpaper</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股S&amp;P 500與Nasdaq短線急跌，30分鐘內市值蒸發5000億美元，引發短線修正壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:25]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&amp;P 500 also fall; Nvidia, Intel and Sa - The Economic Times</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 科技股領跌，Nasdaq大跌逾1%，輝達與英特爾等半導體巨頭面臨顯著賣壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,INTC,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:24]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> 美眾院通過晶片管制法案 美股走跌國際油價飆漲近3% - LINE TODAY</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美眾院通過晶片管制法案加深供應鏈疑慮致美股走跌，同時國際油價飆漲近3%增添通膨壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSM,2330,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[匯市][negative]</strong> 日圓避險光環失色 龐大對外資產反成地緣政治風險提款機</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 日圓避險功能減弱，龐大對外資產在地緣政治風險下使日圓面臨潛在賣壓與弱勢格局。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> US consumer confidence falls in December amid stock market selloff - Reuters</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國12月消費者信心受股市回檔拖累而下滑，反映民間消費動能可能因資產效應減弱。</p>
+</li>
+<li>
+<p><strong>[12-22 23:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[地緣政治][negative]</strong> 美芯片限制與中東緊張拖累美股、推高油價 - TradingView</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國晶片限制法案與中東緊張局勢同步升溫，重創美股科技股並推高國際油價，避險情緒推升美元。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:14]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: Dow Slips 66 Points, S&amp;P 500 Falls 0.8% and Nasdaq Drops 1.4% as Chip Stocks Slide - Around Prague</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片股遭拋售拖累美股四大指數全面走跌，道瓊微跌、標普與那指跌幅顯著，連動台股夜盤下挫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:12]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> AI晶片出口管制衝擊！美股早盤費半摔5%</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 嚴格AI晶片出口管制衝擊美股費半大跌逾5%，台指期夜盤同步大跌近600點，台股現貨面臨沉重賣壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,2330,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:03]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> S&amp;P 500 and Nasdaq open lower as Congress passes chip export curbs - PrimeXBT</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國國會通過晶片出口管制法案，標普500與那斯達克開低，半導體與AI供應鏈面臨直接衝擊。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock market today: Dow, S&amp;P 500, and Nasdaq slip as chip stock rally pauses - Yahoo Finance</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片股漲勢暫歇導致美股主要指數普遍滑落，科技類股短線賣壓出籠。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:01]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: Dow, S&amp;P 500 and Nasdaq slip as 4-day rebound rally runs out of steam - MarketWatch</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數因4日反彈動能耗盡而拉回，市場交投轉趨保守，權值股普遍下滑。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DJI,SPX,IXIC</code></p>
+</li>
+<li>
+<p><strong>[12-22 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> U.S. Intelligence Links Russia to Deadly Blasts at Major European TNT Plant - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美情報指控俄國涉及歐洲TNT工廠爆炸案，地緣政治風險升溫，推升能源與商品市場避險情緒。</p>
+</li>
+<li>
+<p><strong>[12-22 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 晶片出口管制法案衝擊AI類股　美股開低</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國通過晶片出口管制法案，打擊AI與半導體類股評價，引發美股與費半指數重挫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,AMD</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 中國半導體協會籲強力反制美國！點名關稅、制裁兩大手段 聲明卻遭下架</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 中國半導體協會呼籲反制美國晶片新規，擬祭出關稅與制裁，加劇美中科技對立，衝擊全球半導體情緒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade By Reuters - Investing.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI供應鏈，美股標普500與那斯達克開盤走低，半導體與科技股面臨強大賣壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 快訊／美股開盤急殺！費半崩跌5% 台積電ADR重挫逾4% - TVBS新聞</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股盤中急殺，費半指數崩跌5%且台積電ADR重挫逾4%，拖累全球半導體與台股隔日開盤表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSM,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> 澤倫斯基：烏國產FP-7彈道飛彈 首度成功打擊俄目標</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 烏克蘭成功使用國產彈道飛彈打擊俄羅斯目標，戰事升級加劇地緣政治風險。</p>
+</li>
+<li>
+<p><strong>[12-22 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 美國眾院通過晶片出口管制法案　美股三大指數開盤走低</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 眾院通過晶片出口管制法案，引發市場對科技股貿易疑慮，拖累標普500與那斯達克指數走低。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:42]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI相關交易，美股四大指數開盤走低，科技股賣壓沈重。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:40]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 快訊》那指下挫逾300點 費半狂瀉6％ 台指期夜盤陷38K保衛戰</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國通過出口管制現代化法案，引發費半暴跌逾6%、那指重挫逾300點，台指期夜盤面臨38000點保衛戰。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:40]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 快訊》晶片股領跌 費半慘崩逾5％ 台指期夜盤陷38K保衛戰</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案全數通過引發費半暴跌逾5%，台指期夜盤失守關鍵防線。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,台指期</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - Nasdaq</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 輝達自低點反彈18%後面臨晶片出口管制利空，多空交織，牽動整體AI族群情緒。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - The Economic Times</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI相關交易，導致標普500與那斯達克指數開低，對半導體與科技股構成壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][positive]</strong> 美股異動 | 中東局勢推升油價 石油股盤前走強 西方石油(OXY.US)漲近2% 作者 智通財經 - Investing.com 香港 - 股市報價&amp; 財經新聞</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 中東局勢緊張推升油價，帶動石油股盤前走強，西方石油(OXY.US)漲近2%。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>OXY</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - marketscreener.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案利空發酵，拖累美股大盤開低，AI晶片供應鏈承受賣壓。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:27]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 央行鬆綁房市信用管制  愛山林4301億元銀彈上膛</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 央行鬆綁房市信用管制，減輕購屋族壓力，激勵建商如愛山林等推案與資金動能。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2542</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][positive]</strong> Citi’s Chronert sets S&amp;P 500 PT at 8,300, with peak Fed hawkishness in Q1</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 花旗預估S&amp;P 500目標價上看8,300點，並預期聯準會鷹派立場將於Q1見頂，提振股市中長期信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> Earnings call transcript: MHP posts Q3 2026 loss as war pressures deepen</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 戰爭壓力加深導致企業財報虧損，對區域農糧與實體經濟商品市場帶來負面衝擊。</p>
+</li>
+<li>
+<p><strong>[12-22 22:06]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 台股挫853點失月線！台積電跌50元 專家：破底機率低 - 東森新聞</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台股大跌853點失守月線，台積電挫跌50元，拖累整體台股權值股短線賣壓出籠。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,台股</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:04]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[地緣政治][negative]</strong> China and EU criticise US move to restrict AI chip exports</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美方擴大AI晶片出口限制引發中歐批評並揚言反制，對全球科技供應鏈與半導體股帶來高度不確定性。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AMD,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-22 22:02]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> Stock Market Today: Dow, S&amp;P 500 and Nasdaq set for weak start after four-day rally; Nvidia and other microchip stocks slump: live updates - MarketWatch</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股因連續4天漲後迎來弱勢開盤，輝達等微晶片股走跌，拖累道瓊、標普500與那斯達克指數期貨表現。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT</code></li>
+</ul>
+<hr />
+<h2 id="_4">分類彙整</h2>
+<h3 id="40">股市（40）</h3>
+<ul>
+<li><strong>[12-22 23:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達執行長黃仁勳說明合規重組以重建信任並抑制出口漏洞，影響AI晶片出貨與地緣政治合規性。</p>
+</li>
+<li>
+<p><strong>[12-22 23:43]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Down 50% This Year, Is Nike the Best Value Stock to Buy Now? - Nasdaq</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Nike今年股價大跌50%，市場探討其是否具備價值投資吸引力，短期對大盤影響有限。</p>
+</li>
+<li>
+<p><strong>[12-22 23:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Brian Roberts is Selling His Stake in Owner of CNBC and MS NOW</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Comcast董事長出售所持Versant股份給億萬富翁投資人，屬公司高層股權調整，對整體金融市場無直接重大影響。</p>
+</li>
+<li>
+<p><strong>[12-22 23:40]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - SRN News</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI交易，拖累標普500與那斯達克指數開低，半導體股面臨政策逆風。</p>
+</li>
+<li>
+<p><strong>[12-22 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Rising Oil Prices, Treasury Yields Help Stall S&amp;P 500 Santa Rally - Investor's Business Daily</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 油價上升與公債殖利率走高，打亂美股聖誕行情，使S&amp;P 500漲勢暫歇。</p>
+</li>
+<li>
+<p><strong>[12-22 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Stock Market Today: S&amp;P 500 and Nasdaq Fall as $500B Wiped Out in 30 Minutes - Coinpaper</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股S&amp;P 500與Nasdaq短線急跌，30分鐘內市值蒸發5000億美元，引發短線修正壓力。</p>
+</li>
+<li>
+<p><strong>[12-22 23:25]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&amp;P 500 also fall; Nvidia, Intel and Sa - The Economic Times</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 科技股領跌，Nasdaq大跌逾1%，輝達與英特爾等半導體巨頭面臨顯著賣壓。</p>
+</li>
+<li>
+<p><strong>[12-22 23:20]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Prediction: The Invesco QQQ Trust Will Be the Top-Performing Index ETF in 2027 - Nasdaq</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 市場機構預測QQQ將成為2027年表現最佳指數ETF，帶動長線科技股信心。</p>
+</li>
+<li>
+<p><strong>[12-22 23:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> S&amp;P 500® Hedged Equity Income ETF declares monthly distribution of $0.3509</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: ETF例行宣佈每月配息，對整體金融市場無重大實質影響。</p>
+</li>
+<li>
+<p><strong>[12-22 23:17]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Shoppers Are Returning to Malls This Holiday Season</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 佳節期間實體商場人潮回流，顯示消費韌性，對零售與實體通路類股帶來正面情緒支持。</p>
+</li>
+<li>
+<p><strong>[12-22 23:14]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Stock Market Today: Dow Slips 66 Points, S&amp;P 500 Falls 0.8% and Nasdaq Drops 1.4% as Chip Stocks Slide - Around Prague</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶片股遭拋售拖累美股四大指數全面走跌，道瓊微跌、標普與那指跌幅顯著，連動台股夜盤下挫。</p>
+</li>
+<li>
+<p><strong>[12-22 23:12]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> AI晶片出口管制衝擊！美股早盤費半摔5%</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 嚴格AI晶片出口管制衝擊美股費半大跌逾5%，台指期夜盤同步大跌近600點，台股現貨面臨沉重賣壓。</p>
+</li>
+<li>
+<p><strong>[12-22 23:11]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- 突破下降趨勢線後，回測才是真正的考驗從台指期目前的技術線... - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股加權指數突破下降趨勢線後進行技術性回測，市場正檢驗支撐力道與籌碼穩定度。</p>
+</li>
+<li>
+<p><strong>[12-22 23:03]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> S&amp;P 500 and Nasdaq open lower as Congress passes chip export curbs - PrimeXBT</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國國會通過晶片出口管制法案，標普500與那斯達克開低，半導體與AI供應鏈面臨直接衝擊。</p>
+</li>
+<li>
+<p><strong>[12-22 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Stock market today: Dow, S&amp;P 500, and Nasdaq slip as chip stock rally pauses - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶片股漲勢暫歇導致美股主要指數普遍滑落，科技類股短線賣壓出籠。</p>
+</li>
+<li>
+<p><strong>[12-22 23:01]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Stock Market Today: Dow, S&amp;P 500 and Nasdaq slip as 4-day rebound rally runs out of steam - MarketWatch</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股四大指數因4日反彈動能耗盡而拉回，市場交投轉趨保守，權值股普遍下滑。</p>
+</li>
+<li>
+<p><strong>[12-22 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 晶片出口管制法案衝擊AI類股　美股開低</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國通過晶片出口管制法案，打擊AI與半導體類股評價，引發美股與費半指數重挫。</p>
+</li>
+<li>
+<p><strong>[12-22 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 中國半導體協會籲強力反制美國！點名關稅、制裁兩大手段 聲明卻遭下架</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中國半導體協會呼籲反制美國晶片新規，擬祭出關稅與制裁，加劇美中科技對立，衝擊全球半導體情緒。</p>
+</li>
+<li>
+<p><strong>[12-22 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade By Reuters - Investing.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI供應鏈，美股標普500與那斯達克開盤走低，半導體與科技股面臨強大賣壓。</p>
+</li>
+<li>
+<p><strong>[12-22 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 快訊／美股開盤急殺！費半崩跌5% 台積電ADR重挫逾4% - TVBS新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股盤中急殺，費半指數崩跌5%且台積電ADR重挫逾4%，拖累全球半導體與台股隔日開盤表現。</p>
+</li>
+<li>
+<p><strong>[12-22 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 美國眾院通過晶片出口管制法案　美股三大指數開盤走低</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 眾院通過晶片出口管制法案，引發市場對科技股貿易疑慮，拖累標普500與那斯達克指數走低。</p>
+</li>
+<li>
+<p><strong>[12-22 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 迦納最大IPO募資近14億 Fidelity Bank宣布撥款強化資安防護</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 迦納最大IPO與資安防護升級為地方性金融新聞，對全球宏觀及主要股債市無直接影響。</p>
+</li>
+<li>
+<p><strong>[12-22 22:42]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI相關交易，美股四大指數開盤走低，科技股賣壓沈重。</p>
+</li>
+<li>
+<p><strong>[12-22 22:42]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - The Globe and Mail</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股開盤焦點聚焦各大指數表現，屬於常規市場開盤資訊。</p>
+</li>
+<li>
+<p><strong>[12-22 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數 - 中東軍事緊張歐盟俄羅斯股價卻大漲？？ - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東軍事緊張下，歐俄股市逆勢大漲，顯示區域性資金配置與避險邏輯出現分歧，資訊不足以全面解讀。</p>
+</li>
+<li>
+<p><strong>[12-22 22:40]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 快訊》那指下挫逾300點 費半狂瀉6％ 台指期夜盤陷38K保衛戰</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國通過出口管制現代化法案，引發費半暴跌逾6%、那指重挫逾300點，台指期夜盤面臨38000點保衛戰。</p>
+</li>
+<li>
+<p><strong>[12-22 22:40]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 快訊》晶片股領跌 費半慘崩逾5％ 台指期夜盤陷38K保衛戰</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案全數通過引發費半暴跌逾5%，台指期夜盤失守關鍵防線。</p>
+</li>
+<li>
+<p><strong>[12-22 22:40]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> The Best Blue Chip Stock for First-Time Investors to Buy Before the New Year - Nasdaq</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 跨年前夕藍籌股投資建議，屬常規理財分析資訊。</p>
+</li>
+<li>
+<p><strong>[12-22 22:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - Nasdaq</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 輝達自低點反彈18%後面臨晶片出口管制利空，多空交織，牽動整體AI族群情緒。</p>
+</li>
+<li>
+<p><strong>[12-22 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - The Economic Times</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案打擊AI相關交易，導致標普500與那斯達克指數開低，對半導體與科技股構成壓力。</p>
+</li>
+<li>
+<p><strong>[12-22 22:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Earnings call transcript: Gatekeeper Systems Q4 2026 revenue misses as stock falls 13%</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Gatekeeper Systems Q4 2026 營收不如預期，股價大跌13%，屬單一公司財報利空。</p>
+</li>
+<li>
+<p><strong>[12-22 22:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Jensen Huang is ’all in.’ But has Nvidia stock already peaked?</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 市場討論輝達執行長黃仁勳全面押注AI，但股價是否已見頂引發市場分歧與觀望。</p>
+</li>
+<li>
+<p><strong>[12-22 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - marketscreener.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶片出口管制法案利空發酵，拖累美股大盤開低，AI晶片供應鏈承受賣壓。</p>
+</li>
+<li>
+<p><strong>[12-22 22:27]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 央行鬆綁房市信用管制  愛山林4301億元銀彈上膛</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 央行鬆綁房市信用管制，減輕購屋族壓力，激勵建商如愛山林等推案與資金動能。</p>
+</li>
+<li>
+<p><strong>[12-22 22:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股三大指數開盤焦點受到晶片法案與地緣政治多空交織影響，盤面呈現觀望震盪。</p>
+</li>
+<li>
+<p><strong>[12-22 22:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股四大指數開盤焦點關注，常規市場波動，對整體股價無顯著單一方向引導。</p>
+</li>
+<li>
+<p><strong>[12-22 22:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 行員稱「不簽明天就沒了」恐踩紅線！金管會列四大禁止行為 拚明年H1上路 - 鉅亨網</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 金管會針對銀行不當推銷列出四大禁止行為，規範理財與信貸銷售，對整體金融股短線合規成本微幅增加。</p>
+</li>
+<li>
+<p><strong>[12-22 22:10]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 金管會鬆綁！新保單定價不再限看3至5年資料最快明年3月底上路- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 金管會鬆綁新保單定價限制，有利壽險業商品設計彈性，對金融股屬中長期利多。</p>
+</li>
+<li>
+<p><strong>[12-22 22:06]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 台股挫853點失月線！台積電跌50元 專家：破底機率低 - 東森新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股大跌853點失守月線，台積電挫跌50元，拖累整體台股權值股短線賣壓出籠。</p>
+</li>
+<li>
+<p><strong>[12-22 22:02]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Stock Market Today: Dow, S&amp;P 500 and Nasdaq set for weak start after four-day rally; Nvidia and other microchip stocks slump: live updates - MarketWatch</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股因連續4天漲後迎來弱勢開盤，輝達等微晶片股走跌，拖累道瓊、標普500與那斯達克指數期貨表現。</li>
+</ul>
+<h3 id="5">債市（5）</h3>
+<ul>
+<li><strong>[12-22 23:45]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> 歐元債市：公債收益率隨油價上漲，指標德債收益率升至兩周高點 - TradingView</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 受油價上漲帶動通膨預期影響，歐洲公債收益率走揚，德國公債收益率升至兩週高點。</p>
+</li>
+<li>
+<p><strong>[12-22 22:19]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> SPDR Bloomberg Emerging Markets USD Bond ETF declares $0.1229 dividend</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 新興市場美元債ETF宣布配息0.1229美元，屬常規配息公告，對債市流動性與價格無重大影響。</p>
+</li>
+<li>
+<p><strong>[12-22 22:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> State Street® SPDR® Portfolio Intermediate Term Corporate Bond Index ETF declares $0.1355 dividend</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: SPDR中期公司債ETF宣布常規配息，對整體債券市場價格與殖利率曲線無實質衝擊。</p>
+</li>
+<li>
+<p><strong>[12-22 22:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> State Street® SPDR® Portfolio Aggregate Bond Index ETF declares $0.1089 dividend</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: SPDR綜合債券ETF發布常規配息公告，對宏觀債市影響有限。</p>
+</li>
+<li>
+<p><strong>[12-22 22:16]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> SPDR Bloomberg Short Term High Yield Bond ETF declares $0.1679 dividend</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 短天期高收益債ETF例行配息，不影響整體債市信用利差與資金流向。</li>
+</ul>
+<h3 id="2">匯市（2）</h3>
+<ul>
+<li><strong>[12-22 23:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 油價上漲、美元走軟，加元擴大漲幅 - FXStreet</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 油價上揚與美元走軟推動商品貨幣加元擴大漲幅，短期有利加幣資產。</p>
+</li>
+<li>
+<p><strong>[12-22 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 日圓避險光環失色 龐大對外資產反成地緣政治風險提款機</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 日圓避險功能減弱，龐大對外資產在地緣政治風險下使日圓面臨潛在賣壓與弱勢格局。</li>
+</ul>
+<h3 id="6">商品(油金)（6）</h3>
+<ul>
+<li><strong>[12-22 23:51]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Why Is Oil Up Today? U.S. Crude Jumps 2.7% to $84.15 as Houthi Attacks Hit Saudi Energy Sites - Around Prague</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 胡塞組織攻擊沙烏地能源設施導致原油大漲2.7%至84.15美元，直接推升全球能源成本與通膨壓力。</p>
+</li>
+<li>
+<p><strong>[12-22 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Big Tech Emissions Soar on Growing AI Demand - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI需求強勁導致大型科技公司碳排放激增，長遠可能面臨更高ESG法規成本或推升綠能相關投資。</p>
+</li>
+<li>
+<p><strong>[12-22 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> MARC Ratings Sees Brent Crude Averaging US$80-US$90 In 2027, As Global Supply Recovers - BusinessToday Malaysia</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 機構預測2027年布蘭特原油均價在80至90美元，顯示長期全球原油供給逐步恢復平衡。</p>
+</li>
+<li>
+<p><strong>[12-22 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 美股異動 | 中東局勢推升油價 石油股盤前走強 西方石油(OXY.US)漲近2% 作者 智通財經 - Investing.com 香港 - 股市報價&amp; 財經新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東局勢緊張推升油價，帶動石油股盤前走強，西方石油(OXY.US)漲近2%。</p>
+</li>
+<li>
+<p><strong>[12-22 22:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Japan Redraws Fukushima Cleanup Plan as 2051 Deadline Wobbles - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 日本福島清理計畫因2051年期限動搖而重新繪製，對全球金融與大宗商品市場無直接顯著影響。</p>
+</li>
+<li>
+<p><strong>[12-22 22:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TSX futures edge down amid mixed commodity prices</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 加股市期貨(TSX)受商品價格混合影響微幅走低，連動加拿大礦產與能源類股走勢偏弱。</li>
+</ul>
+<h3 id="7">地緣政治（7）</h3>
+<ul>
+<li><strong>[12-22 23:24]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 美眾院通過晶片管制法案 美股走跌國際油價飆漲近3% - LINE TODAY</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美眾院通過晶片管制法案加深供應鏈疑慮致美股走跌，同時國際油價飆漲近3%增添通膨壓力。</p>
+</li>
+<li>
+<p><strong>[12-22 23:20]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- 今日戰況：前線大捷！烏軍「維瓦爾第」行動第5階段收官，再收1... - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 烏軍軍事行動進展對台股實質影響有限，主要為國際地緣政治新聞情緒。</p>
+</li>
+<li>
+<p><strong>[12-22 23:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 美芯片限制與中東緊張拖累美股、推高油價 - TradingView</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國晶片限制法案與中東緊張局勢同步升溫，重創美股科技股並推高國際油價，避險情緒推升美元。</p>
+</li>
+<li>
+<p><strong>[12-22 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> U.S. Intelligence Links Russia to Deadly Blasts at Major European TNT Plant - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美情報指控俄國涉及歐洲TNT工廠爆炸案，地緣政治風險升溫，推升能源與商品市場避險情緒。</p>
+</li>
+<li>
+<p><strong>[12-22 22:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 澤倫斯基：烏國產FP-7彈道飛彈 首度成功打擊俄目標</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 烏克蘭成功使用國產彈道飛彈打擊俄羅斯目標，戰事升級加劇地緣政治風險。</p>
+</li>
+<li>
+<p><strong>[12-22 22:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Earnings call transcript: MHP posts Q3 2026 loss as war pressures deepen</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 戰爭壓力加深導致企業財報虧損，對區域農糧與實體經濟商品市場帶來負面衝擊。</p>
+</li>
+<li>
+<p><strong>[12-22 22:04]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> China and EU criticise US move to restrict AI chip exports</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美方擴大AI晶片出口限制引發中歐批評並揚言反制，對全球科技供應鏈與半導體股帶來高度不確定性。</li>
+</ul>
+<h3 id="8">總體經濟（8）</h3>
+<ul>
+<li><strong>[12-22 23:53]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Treasury Yields Hold Steady As Oil Rises And Stocks Fall - Finimize</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 油價上揚推升通膨預期，公債殖利率持穩，美股因評價與成本壓力而回檔。</p>
+</li>
+<li>
+<p><strong>[12-22 23:31]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> ‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 個人理財與退休規劃個案，對整體金融市場無直接影響。</p>
+</li>
+<li>
+<p><strong>[12-22 23:28]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國收緊聯邦醫療補助資格，對醫療保險與相關生技醫療類股結構或消費者可支配所得有些微影響。</p>
+</li>
+<li>
+<p><strong>[12-22 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> US consumer confidence falls in December amid stock market selloff - Reuters</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國12月消費者信心受股市回檔拖累而下滑，反映民間消費動能可能因資產效應減弱。</p>
+</li>
+<li>
+<p><strong>[12-22 23:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Festive 1p supermarket veg sale causes farmer fury</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 超級市場蔬菜促銷引發農民抗議，對整體宏觀與金融市場無實質重大衝擊。</p>
+</li>
+<li>
+<p><strong>[12-22 22:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Citi’s Chronert sets S&amp;P 500 PT at 8,300, with peak Fed hawkishness in Q1</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 花旗預估S&amp;P 500目標價上看8,300點，並預期聯準會鷹派立場將於Q1見頂，提振股市中長期信心。</p>
+</li>
+<li>
+<p><strong>[12-22 22:18]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 高利率擋不住投資潮 歐洲大型企業借貸強勁回溫</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 歐洲企業在高利率下借貸回溫，受AI與綠能基建驅動，對歐股實體經濟與基礎建設板塊具正面支撐。</p>
+</li>
+<li>
+<p><strong>[12-22 22:05]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 銀行銷售四類紅線曝光 金管會力拚明年上半年納管 - BigGo 財經</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 金管會力拚明年上半年納管銀行銷售四類紅線，加強金融消費者保護與規範。</li>
+</ul>
+<h3 id="12">其他（12）</h3>
+<ul>
+<li><strong>[12-22 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> US consumer confidence falls in December amid stock market selloff By Reuters - Investing.com</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-22 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 個人社交與房屋貸款觀點的社論，對總體經濟與金融市場無影響。</p>
+</li>
+<li>
+<p><strong>[12-22 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> You could have over $400 in unused perks hiding in your subscriptions</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 個人理財與訂閱服務檢視的消費教育文章，對整體金融市場無實質影響。</p>
+</li>
+<li>
+<p><strong>[12-22 22:39]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 〈美股早盤〉美對中晶片管制再升級！那指、標普雙雙開低 年底行情遇亂流</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-22 22:36]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - The Economic Times</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-22 22:34]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 2027美股怎麼押？華爾街四大共識曝光 「買AI應用股」真有那麼簡單？</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-22 22:31]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Nasdaq, S&amp;P 500 fall as tech rally faces renewed pressure (COMP:IND) - Seeking Alpha</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-22 22:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 上下雙巴心很累，想留個安靜角落嗎? - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-22 22:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 靠北，井裡人，你不止是臺灣害蟲，也是外資幫兇....草泥馬 - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-22 22:27]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 用15天賺贏上半年！奧丁丁穩定幣平台營收爆發 王俊凱揭密：42州執照到手</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-22 22:13]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 冬至安康，股市也要紅通通！😆 按贊天天賺~ 祝福各位股友明... - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 社群論壇的節慶祝賀與情緒抒發，對實際台股加權指數走勢無實質影響。</p>
+</li>
+<li>
+<p><strong>[12-22 22:13]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 川普還沒簽字 晶片股先倒一片！輝達盤前跌逾4%、ASML警告恐適得其反</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 無</li>
+</ul>
+<hr />
+<h2 id="_5">全部事件</h2>
+<ul>
+<li><strong>[12-22 23:53]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Treasury Yields Hold Steady As Oil Rises And Stocks Fall - Finimize <code>google-news:Treasury yields</code></li>
+<li><strong>[12-22 23:51]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Why Is Oil Up Today? U.S. Crude Jumps 2.7% to $84.15 as Houthi Attacks Hit Saudi Energy Sites - Around Prague <code>google-news:oil price crude</code></li>
+<li><strong>[12-22 23:45]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 歐元債市：公債收益率隨油價上漲，指標德債收益率升至兩周高點 - TradingView <code>google-news:油價</code></li>
+<li><strong>[12-22 23:43]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Nvidia CEO Huang details compliance overhaul to rebuild trust, curb export leaks <code>investing-com</code></li>
+<li><strong>[12-22 23:43]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Down 50% This Year, Is Nike the Best Value Stock to Buy Now? - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 23:42]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Brian Roberts is Selling His Stake in Owner of CNBC and MS NOW <code>nytbusiness</code></li>
+<li><strong>[12-22 23:40]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - SRN News <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Rising Oil Prices, Treasury Yields Help Stall S&amp;P 500 Santa Rally - Investor's Business Daily <code>google-news:Treasury yields</code></li>
+<li><strong>[12-22 23:31]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> ‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do? <code>marketwatch</code></li>
+<li><strong>[12-22 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: S&amp;P 500 and Nasdaq Fall as $500B Wiped Out in 30 Minutes - Coinpaper <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> US consumer confidence falls in December amid stock market selloff By Reuters - Investing.com <code>google-news:stock market selloff</code></li>
+<li><strong>[12-22 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Big Tech Emissions Soar on Growing AI Demand - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-22 23:28]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid <code>nytbusiness</code></li>
+<li><strong>[12-22 23:25]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&amp;P 500 also fall; Nvidia, Intel and Sa - The Economic Times <code>google-news:stock market selloff</code></li>
+<li><strong>[12-22 23:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 油價上漲、美元走軟，加元擴大漲幅 - FXStreet <code>google-news:油價</code></li>
+<li><strong>[12-22 23:24]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美眾院通過晶片管制法案 美股走跌國際油價飆漲近3% - LINE TODAY <code>google-news:油價</code></li>
+<li><strong>[12-22 23:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 日圓避險光環失色 龐大對外資產反成地緣政治風險提款機 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 23:21]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> US consumer confidence falls in December amid stock market selloff - Reuters <code>google-news:stock market selloff</code></li>
+<li><strong>[12-22 23:20]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 今日戰況：前線大捷！烏軍「維瓦爾第」行動第5階段收官，再收1... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-22 23:20]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Prediction: The Invesco QQQ Trust Will Be the Top-Performing Index ETF in 2027 - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 23:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 美芯片限制與中東緊張拖累美股、推高油價 - TradingView <code>google-news:油價</code></li>
+<li><strong>[12-22 23:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> S&amp;P 500® Hedged Equity Income ETF declares monthly distribution of $0.3509 <code>seekingalpha</code></li>
+<li><strong>[12-22 23:17]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Shoppers Are Returning to Malls This Holiday Season <code>nytbusiness</code></li>
+<li><strong>[12-22 23:14]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: Dow Slips 66 Points, S&amp;P 500 Falls 0.8% and Nasdaq Drops 1.4% as Chip Stocks Slide - Around Prague <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 23:12]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> AI晶片出口管制衝擊！美股早盤費半摔5% <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 23:11]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 突破下降趨勢線後，回測才是真正的考驗從台指期目前的技術線... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-22 23:03]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> S&amp;P 500 and Nasdaq open lower as Congress passes chip export curbs - PrimeXBT <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock market today: Dow, S&amp;P 500, and Nasdaq slip as chip stock rally pauses - Yahoo Finance <code>google-news:stock market rally</code></li>
+<li><strong>[12-22 23:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Festive 1p supermarket veg sale causes farmer fury <code>bbcbusiness</code></li>
+<li><strong>[12-22 23:01]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: Dow, S&amp;P 500 and Nasdaq slip as 4-day rebound rally runs out of steam - MarketWatch <code>google-news:stock market rally</code></li>
+<li><strong>[12-22 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> U.S. Intelligence Links Russia to Deadly Blasts at Major European TNT Plant - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-22 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 晶片出口管制法案衝擊AI類股　美股開低 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:50]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 中國半導體協會籲強力反制美國！點名關稅、制裁兩大手段 聲明卻遭下架 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade By Reuters - Investing.com <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 快訊／美股開盤急殺！費半崩跌5% 台積電ADR重挫逾4% - TVBS新聞 <code>google-news:台股 大跌</code></li>
+<li><strong>[12-22 22:45]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 澤倫斯基：烏國產FP-7彈道飛彈 首度成功打擊俄目標 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 美國眾院通過晶片出口管制法案　美股三大指數開盤走低 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 迦納最大IPO募資近14億 Fidelity Bank宣布撥款強化資安防護 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship? <code>marketwatch</code></li>
+<li><strong>[12-22 22:45]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> You could have over $400 in unused perks hiding in your subscriptions <code>marketwatch</code></li>
+<li><strong>[12-22 22:42]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade <code>investing-com</code></li>
+<li><strong>[12-22 22:42]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - The Globe and Mail <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> MARC Ratings Sees Brent Crude Averaging US$80-US$90 In 2027, As Global Supply Recovers - BusinessToday Malaysia <code>google-news:oil price crude</code></li>
+<li><strong>[12-22 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數 - 中東軍事緊張歐盟俄羅斯股價卻大漲？？ - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-22 22:40]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 快訊》那指下挫逾300點 費半狂瀉6％ 台指期夜盤陷38K保衛戰 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:40]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 快訊》晶片股領跌 費半慘崩逾5％ 台指期夜盤陷38K保衛戰 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:40]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> The Best Blue Chip Stock for First-Time Investors to Buy Before the New Year - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 22:39]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 〈美股早盤〉美對中晶片管制再升級！那指、標普雙雙開低 年底行情遇亂流 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Is Nvidia Stock a Buy After Its 18% Rebound From a 19-Month Low? - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 22:36]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - The Economic Times <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - The Economic Times <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 22:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美股異動 | 中東局勢推升油價 石油股盤前走強 西方石油(OXY.US)漲近2% 作者 智通財經 - Investing.com 香港 - 股市報價&amp; 財經新聞 <code>google-news:油價</code></li>
+<li><strong>[12-22 22:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Earnings call transcript: Gatekeeper Systems Q4 2026 revenue misses as stock falls 13% <code>investing-com</code></li>
+<li><strong>[12-22 22:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Jensen Huang is ’all in.’ But has Nvidia stock already peaked? <code>investing-com</code></li>
+<li><strong>[12-22 22:34]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 2027美股怎麼押？華爾街四大共識曝光 「買AI應用股」真有那麼簡單？ <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> S&amp;P 500, Nasdaq open lower as chip export-control bill hits AI trade - marketscreener.com <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 22:31]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Nasdaq, S&amp;P 500 fall as tech rally faces renewed pressure (COMP:IND) - Seeking Alpha <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 22:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 上下雙巴心很累，想留個安靜角落嗎? - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-22 22:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Japan Redraws Fukushima Cleanup Plan as 2051 Deadline Wobbles - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-22 22:28]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 靠北，井裡人，你不止是臺灣害蟲，也是外資幫兇....草泥馬 - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-22 22:27]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 央行鬆綁房市信用管制  愛山林4301億元銀彈上膛 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:27]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 用15天賺贏上半年！奧丁丁穩定幣平台營收爆發 王俊凱揭密：42州執照到手 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - Yahoo Finance <code>google-news:stock market rally</code></li>
+<li><strong>[12-22 22:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St. <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-22 22:22]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Citi’s Chronert sets S&amp;P 500 PT at 8,300, with peak Fed hawkishness in Q1 <code>seekingalpha</code></li>
+<li><strong>[12-22 22:19]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> SPDR Bloomberg Emerging Markets USD Bond ETF declares $0.1229 dividend <code>seekingalpha</code></li>
+<li><strong>[12-22 22:18]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 高利率擋不住投資潮 歐洲大型企業借貸強勁回溫 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> State Street® SPDR® Portfolio Intermediate Term Corporate Bond Index ETF declares $0.1355 dividend <code>seekingalpha</code></li>
+<li><strong>[12-22 22:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> State Street® SPDR® Portfolio Aggregate Bond Index ETF declares $0.1089 dividend <code>seekingalpha</code></li>
+<li><strong>[12-22 22:16]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> SPDR Bloomberg Short Term High Yield Bond ETF declares $0.1679 dividend <code>seekingalpha</code></li>
+<li><strong>[12-22 22:13]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 冬至安康，股市也要紅通通！😆 按贊天天賺~ 祝福各位股友明... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-22 22:13]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 川普還沒簽字 晶片股先倒一片！輝達盤前跌逾4%、ASML警告恐適得其反 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-22 22:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 行員稱「不簽明天就沒了」恐踩紅線！金管會列四大禁止行為 拚明年H1上路 - 鉅亨網 <code>google-news:金管會</code></li>
+<li><strong>[12-22 22:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TSX futures edge down amid mixed commodity prices <code>investing-com</code></li>
+<li><strong>[12-22 22:12]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Earnings call transcript: MHP posts Q3 2026 loss as war pressures deepen <code>investing-com</code></li>
+<li><strong>[12-22 22:10]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 金管會鬆綁！新保單定價不再限看3至5年資料最快明年3月底上路- 股市爆料同學會 - CMoney <code>google-news:金管會</code></li>
+<li><strong>[12-22 22:06]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 台股挫853點失月線！台積電跌50元 專家：破底機率低 - 東森新聞 <code>google-news:台股 大跌</code></li>
+<li><strong>[12-22 22:05]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 銀行銷售四類紅線曝光 金管會力拚明年上半年納管 - BigGo 財經 <code>google-news:金管會</code></li>
+<li><strong>[12-22 22:04]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> China and EU criticise US move to restrict AI chip exports <code>bbcbusiness</code></li>
+<li><strong>[12-22 22:02]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: Dow, S&amp;P 500 and Nasdaq set for weak start after four-day rally; Nvidia and other microchip stocks slump: live updates - MarketWatch <code>google-news:stock market rally</code></li>
+</ul>
+    </article>
+  
+</div>
+<footer>由金融情報系統自動發佈 · 僅供參考，不構成投資建議</footer>
+<script>
+const WEEK = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function nowParts(tz){
+  const p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', month: 'short',
+    day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  }).formatToParts(new Date()).forEach(x => p[x.type] = x.value);
+  return p;
+}
+function marketOpen(tz, open, close){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  return wd>=1 && wd<=5 && m>=open && m<close;
+}
+// Taiwan index-futures night session 15:00 -> next-day 05:00 (crosses midnight):
+// 15:00-24:00 Mon-Fri, plus 00:00-05:00 Tue-Sat (Sat 00:00-05:00 is Fri night session).
+function nightOpen(tz){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  if (m >= 5*60 && m < 15*60) return false;   // 05:00-15:00 recess
+  if (m >= 15*60) return wd >= 1 && wd <= 5;   // 15:00-24:00 Mon-Fri
+  return wd >= 2 && wd <= 6;                   // 00:00-05:00 Tue-Sat
+}
+function pad(n){ return String(n).padStart(2,'0'); }
+function setMkt(id, open, label){
+  const el = document.getElementById(id);
+  el.className = 'mkt ' + (open ? 'open' : 'closed');
+  el.textContent = (label ? label + ' ' : '') + (open ? '開盤中' : '未開盤');
+}
+function tick(){
+  const tw = nowParts('Asia/Taipei');
+  const ny = nowParts('America/New_York');
+  document.getElementById('clk-tw').textContent = pad(tw.hour)+':'+pad(tw.minute)+':'+pad(tw.second);
+  document.getElementById('clk-ny').textContent = pad(ny.hour)+':'+pad(ny.minute)+':'+pad(ny.second);
+  // Taiwan: TWSE weighted index 09:00-13:30; TX futures day 08:45-13:45; TX night 15:00-05:00
+  setMkt('tw-idx',  marketOpen('Asia/Taipei', 9*60, 13*60+30), '加權');
+  setMkt('tx-day',  marketOpen('Asia/Taipei', 8*60+45, 13*60+45), '期日盤');
+  setMkt('tx-night', nightOpen('Asia/Taipei'), '期夜盤');
+  // US: regular session 09:30-16:00 ET; after-hours 16:00-20:00 ET
+  setMkt('ny-mkt',  marketOpen('America/New_York', 9*60+30, 16*60), '美股');
+  setMkt('ny-night', marketOpen('America/New_York', 16*60, 20*60), '美股夜');
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
