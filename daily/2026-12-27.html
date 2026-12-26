@@ -1,0 +1,1649 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日報告 2026-12-27</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; margin: 0;
+         background: #f5f6f8; color: #1c1e21; line-height: 1.7; }
+  header { background: #1b2a4a; color: #fff; padding: 14px 24px;
+           display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  header nav a { color: #cdd8ee; text-decoration: none; margin-left: 14px; font-size: 14px; }
+  header nav a:hover, header nav a.active { color: #fff; text-decoration: underline; }
+  #clock { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 13px; }
+  .clk { background: rgba(255,255,255,.08); border-radius: 6px; padding: 4px 10px; }
+  .clk-city { color: #9fb0cf; margin-right: 6px; }
+  .clk-time { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .mkt { margin-left: 8px; font-size: 12px; padding: 1px 7px; border-radius: 9px; }
+  .mkt.open { background: #2e7d32; color: #fff; }
+  .mkt.closed { background: #5a6474; color: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px; }
+  .card { background: #fff; border-radius: 8px; padding: 18px 22px; margin: 14px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .card h3 { margin: 0 0 6px; }
+  .card a { color: #1b2a4a; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  .muted { color: #666; font-size: 13px; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px;
+           color: #fff; margin-left: 6px; }
+  .b-daily { background: #2e7d32; }
+  .b-deep { background: #b45309; }
+  .day-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .day-nav a { font-size: 13px; padding: 3px 10px; background: #e8ecf3; border-radius: 12px;
+               color: #33415c; text-decoration: none; }
+  .day-nav a:hover { background: #d2dbea; }
+  article.card { line-height: 1.15; }
+  article.card p { margin: 3px 0; }
+  article.card ul, article.card ol { margin: 3px 0 6px; padding-left: 22px; }
+  article.card h1, article.card h2, article.card h3 { padding-bottom: 4px; }
+  article.card h1, article.card h2 { border-bottom: 2px solid #33415c; }
+  article.card h1 { font-size: 30px; margin-top: 8px; }
+  article.card h2 { font-size: 23px; margin-top: 12px; color: #1b2a4a;
+        border-left: 6px solid #1459c8; padding-left: 12px; }
+  article.card h3 { font-size: 19px; margin-top: 10px; color: #24365c;
+        background: #eef4fb; border-radius: 6px; padding: 4px 12px; }
+  article.card h4 { font-size: 17px; margin-top: 18px; color: #145c3a;
+        background: #e8f5ee; border-left: 4px solid #2e7d32;
+        padding: 5px 10px; border-radius: 4px; }
+  article.card h5 { font-size: 15px; margin-top: 14px; color: #4a5568;
+        font-weight: 600; }
+  article.card h4, article.card h5 { margin-bottom: 2px; }
+  article.card strong { font-weight: 700; }
+  article.card blockquote { border-left: 4px solid #9fb0cf; margin: 4px 0;
+        padding: 2px 12px; color: #4a5568; background: #f4f6fa; }
+  article.card hr { border: none; border-top: 1px dashed #c3ccdb; margin: 12px 0; }
+  article.card code { background: #eef0f4; padding: 1px 5px; border-radius: 4px;
+        font-size: 14px; font-family: Consolas, monospace; }
+  article.card pre { background: #1b2a4a; color: #e6ecf7; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  article.card pre code { background: transparent; color: inherit; padding: 0; }
+  article.card table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  article.card th, article.card td { border: 1px solid #d8dce3; padding: 6px 10px; }
+  article.card th { background: #eef1f6; }
+  article.card a { color: #1459c8; }
+  footer { text-align: center; color: #999; font-size: 12px; padding: 20px; }
+</style>
+</head>
+<body>
+  <header>
+  <h1>金融情報系統報告</h1>
+  <nav>
+    <a href="../index.html" class="">首頁</a>
+    <a href="../calendar.html" class="">行事曆</a>
+    <a href="../daily/2026-12-27.html" class="active">最新每日</a>
+    <a href="../deep/2026-12-26-pm.html" class="">最新深度</a>
+  </nav>
+  <div id="clock">
+    <span class="clk"><span class="clk-city">台北</span><span class="clk-time" id="clk-tw">--:--:--</span><span class="mkt closed" id="tw-idx">…</span><span class="mkt closed" id="tx-day">…</span><span class="mkt closed" id="tx-night">…</span></span>
+    <span class="clk"><span class="clk-city">紐約</span><span class="clk-time" id="clk-ny">--:--:--</span><span class="mkt closed" id="ny-mkt">…</span><span class="mkt closed" id="ny-night">…</span></span>
+  </div>
+</header>
+<div class="wrap">
+  
+    <div class="day-nav">
+      <a href="../index.html">← 首頁</a>
+      
+        
+        <a href="../daily/2026-12-27.html">2026-12-27</a>
+        
+        <a href="../daily/2026-12-26.html">2026-12-26</a>
+        
+        <a href="../daily/2026-12-25.html">2026-12-25</a>
+        
+        <a href="../daily/2026-12-24.html">2026-12-24</a>
+        
+        <a href="../daily/2026-12-23.html">2026-12-23</a>
+        
+        <a href="../daily/2026-12-22.html">2026-12-22</a>
+        
+        <a href="../daily/2026-12-21.html">2026-12-21</a>
+        
+        <a href="../daily/2026-12-20.html">2026-12-20</a>
+        
+        <a href="../daily/2026-12-19.html">2026-12-19</a>
+        
+        <a href="../daily/2026-12-18.html">2026-12-18</a>
+        
+        <a href="../daily/2026-12-17.html">2026-12-17</a>
+        
+        <a href="../daily/2026-12-16.html">2026-12-16</a>
+        
+        <a href="../daily/2026-12-15.html">2026-12-15</a>
+        
+        <a href="../daily/2026-12-14.html">2026-12-14</a>
+        
+        <a href="../daily/2026-12-13.html">2026-12-13</a>
+        
+        <a href="../daily/2026-12-12.html">2026-12-12</a>
+        
+        <a href="../daily/2026-12-11.html">2026-12-11</a>
+        
+        <a href="../daily/2026-12-10.html">2026-12-10</a>
+        
+        <a href="../daily/2026-12-09.html">2026-12-09</a>
+        
+        <a href="../daily/2026-12-08.html">2026-12-08</a>
+        
+        <a href="../daily/2026-12-07.html">2026-12-07</a>
+        
+        <a href="../daily/2026-12-06.html">2026-12-06</a>
+        
+        <a href="../daily/2026-12-05.html">2026-12-05</a>
+        
+        <a href="../daily/2026-12-04.html">2026-12-04</a>
+        
+        <a href="../daily/2026-12-03.html">2026-12-03</a>
+        
+        <a href="../daily/2026-12-02.html">2026-12-02</a>
+        
+        <a href="../daily/2026-12-01.html">2026-12-01</a>
+        
+        <a href="../daily/2026-11-30.html">2026-11-30</a>
+        
+        <a href="../daily/2026-11-29.html">2026-11-29</a>
+        
+        <a href="../daily/2026-11-28.html">2026-11-28</a>
+        
+        <a href="../daily/2026-11-27.html">2026-11-27</a>
+        
+        <a href="../daily/2026-11-26.html">2026-11-26</a>
+        
+        <a href="../daily/2026-11-25.html">2026-11-25</a>
+        
+        <a href="../daily/2026-11-24.html">2026-11-24</a>
+        
+        <a href="../daily/2026-11-23.html">2026-11-23</a>
+        
+        <a href="../daily/2026-11-22.html">2026-11-22</a>
+        
+        <a href="../daily/2026-11-21.html">2026-11-21</a>
+        
+        <a href="../daily/2026-11-20.html">2026-11-20</a>
+        
+        <a href="../daily/2026-11-19.html">2026-11-19</a>
+        
+        <a href="../daily/2026-11-18.html">2026-11-18</a>
+        
+        <a href="../daily/2026-11-17.html">2026-11-17</a>
+        
+        <a href="../daily/2026-11-16.html">2026-11-16</a>
+        
+        <a href="../daily/2026-11-15.html">2026-11-15</a>
+        
+        <a href="../daily/2026-11-14.html">2026-11-14</a>
+        
+        <a href="../daily/2026-11-13.html">2026-11-13</a>
+        
+        <a href="../daily/2026-11-12.html">2026-11-12</a>
+        
+        <a href="../daily/2026-11-11.html">2026-11-11</a>
+        
+        <a href="../daily/2026-11-10.html">2026-11-10</a>
+        
+        <a href="../daily/2026-11-09.html">2026-11-09</a>
+        
+        <a href="../daily/2026-11-08.html">2026-11-08</a>
+        
+        <a href="../daily/2026-11-07.html">2026-11-07</a>
+        
+        <a href="../daily/2026-11-06.html">2026-11-06</a>
+        
+        <a href="../daily/2026-11-05.html">2026-11-05</a>
+        
+        <a href="../daily/2026-11-04.html">2026-11-04</a>
+        
+        <a href="../daily/2026-11-03.html">2026-11-03</a>
+        
+        <a href="../daily/2026-11-02.html">2026-11-02</a>
+        
+        <a href="../daily/2026-11-01.html">2026-11-01</a>
+        
+        <a href="../daily/2026-10-31.html">2026-10-31</a>
+        
+        <a href="../daily/2026-10-30.html">2026-10-30</a>
+        
+        <a href="../daily/2026-10-29.html">2026-10-29</a>
+        
+        <a href="../daily/2026-10-28.html">2026-10-28</a>
+        
+        <a href="../daily/2026-10-27.html">2026-10-27</a>
+        
+        <a href="../daily/2026-10-26.html">2026-10-26</a>
+        
+        <a href="../daily/2026-10-25.html">2026-10-25</a>
+        
+        <a href="../daily/2026-10-24.html">2026-10-24</a>
+        
+        <a href="../daily/2026-10-23.html">2026-10-23</a>
+        
+        <a href="../daily/2026-10-22.html">2026-10-22</a>
+        
+        <a href="../daily/2026-10-21.html">2026-10-21</a>
+        
+        <a href="../daily/2026-10-20.html">2026-10-20</a>
+        
+        <a href="../daily/2026-10-19.html">2026-10-19</a>
+        
+        <a href="../daily/2026-10-18.html">2026-10-18</a>
+        
+        <a href="../daily/2026-10-17.html">2026-10-17</a>
+        
+        <a href="../daily/2026-10-16.html">2026-10-16</a>
+        
+        <a href="../daily/2026-10-15.html">2026-10-15</a>
+        
+        <a href="../daily/2026-10-14.html">2026-10-14</a>
+        
+        <a href="../daily/2026-10-13.html">2026-10-13</a>
+        
+        <a href="../daily/2026-10-12.html">2026-10-12</a>
+        
+        <a href="../daily/2026-10-11.html">2026-10-11</a>
+        
+        <a href="../daily/2026-10-10.html">2026-10-10</a>
+        
+        <a href="../daily/2026-10-09.html">2026-10-09</a>
+        
+        <a href="../daily/2026-10-08.html">2026-10-08</a>
+        
+        <a href="../daily/2026-10-07.html">2026-10-07</a>
+        
+        <a href="../daily/2026-10-06.html">2026-10-06</a>
+        
+        <a href="../daily/2026-10-05.html">2026-10-05</a>
+        
+        <a href="../daily/2026-10-04.html">2026-10-04</a>
+        
+        <a href="../daily/2026-10-03.html">2026-10-03</a>
+        
+        <a href="../daily/2026-10-02.html">2026-10-02</a>
+        
+        <a href="../daily/2026-10-01.html">2026-10-01</a>
+        
+        <a href="../daily/2026-09-30.html">2026-09-30</a>
+        
+        <a href="../daily/2026-09-29.html">2026-09-29</a>
+        
+        <a href="../daily/2026-09-28.html">2026-09-28</a>
+        
+        <a href="../daily/2026-09-27.html">2026-09-27</a>
+        
+        <a href="../daily/2026-09-26.html">2026-09-26</a>
+        
+        <a href="../daily/2026-09-25.html">2026-09-25</a>
+        
+        <a href="../daily/2026-09-24.html">2026-09-24</a>
+        
+        <a href="../daily/2026-09-23.html">2026-09-23</a>
+        
+        <a href="../daily/2026-09-22.html">2026-09-22</a>
+        
+        <a href="../daily/2026-09-21.html">2026-09-21</a>
+        
+        <a href="../daily/2026-09-20.html">2026-09-20</a>
+        
+        <a href="../daily/2026-09-19.html">2026-09-19</a>
+        
+        <a href="../daily/2026-09-18.html">2026-09-18</a>
+        
+        <a href="../daily/2026-09-17.html">2026-09-17</a>
+        
+        <a href="../daily/2026-09-16.html">2026-09-16</a>
+        
+        <a href="../daily/2026-09-15.html">2026-09-15</a>
+        
+        <a href="../daily/2026-09-14.html">2026-09-14</a>
+        
+        <a href="../daily/2026-09-13.html">2026-09-13</a>
+        
+        <a href="../daily/2026-09-12.html">2026-09-12</a>
+        
+        <a href="../daily/2026-09-11.html">2026-09-11</a>
+        
+        <a href="../daily/2026-09-10.html">2026-09-10</a>
+        
+        <a href="../daily/2026-09-09.html">2026-09-09</a>
+        
+        <a href="../daily/2026-09-08.html">2026-09-08</a>
+        
+        <a href="../daily/2026-09-07.html">2026-09-07</a>
+        
+        <a href="../daily/2026-09-06.html">2026-09-06</a>
+        
+        <a href="../daily/2026-09-05.html">2026-09-05</a>
+        
+        <a href="../daily/2026-09-04.html">2026-09-04</a>
+        
+        <a href="../daily/2026-09-03.html">2026-09-03</a>
+        
+        <a href="../daily/2026-09-02.html">2026-09-02</a>
+        
+        <a href="../daily/2026-09-01.html">2026-09-01</a>
+        
+        <a href="../daily/2026-08-31.html">2026-08-31</a>
+        
+        <a href="../daily/2026-08-30.html">2026-08-30</a>
+        
+        <a href="../daily/2026-08-29.html">2026-08-29</a>
+        
+        <a href="../daily/2026-08-28.html">2026-08-28</a>
+        
+        <a href="../daily/2026-08-27.html">2026-08-27</a>
+        
+        <a href="../daily/2026-08-26.html">2026-08-26</a>
+        
+        <a href="../daily/2026-08-25.html">2026-08-25</a>
+        
+        <a href="../daily/2026-08-24.html">2026-08-24</a>
+        
+        <a href="../daily/2026-08-23.html">2026-08-23</a>
+        
+        <a href="../daily/2026-08-22.html">2026-08-22</a>
+        
+        <a href="../daily/2026-08-21.html">2026-08-21</a>
+        
+        <a href="../daily/2026-08-20.html">2026-08-20</a>
+        
+        <a href="../daily/2026-08-19.html">2026-08-19</a>
+        
+        <a href="../daily/2026-08-18.html">2026-08-18</a>
+        
+        <a href="../daily/2026-08-17.html">2026-08-17</a>
+        
+        <a href="../daily/2026-08-16.html">2026-08-16</a>
+        
+        <a href="../daily/2026-08-15.html">2026-08-15</a>
+        
+        <a href="../daily/2026-08-14.html">2026-08-14</a>
+        
+        <a href="../daily/2026-08-13.html">2026-08-13</a>
+        
+        <a href="../daily/2026-08-12.html">2026-08-12</a>
+        
+        <a href="../daily/2026-08-11.html">2026-08-11</a>
+        
+        <a href="../daily/2026-08-10.html">2026-08-10</a>
+        
+        <a href="../daily/2026-08-09.html">2026-08-09</a>
+        
+        <a href="../daily/2026-08-08.html">2026-08-08</a>
+        
+        <a href="../daily/2026-08-07.html">2026-08-07</a>
+        
+        <a href="../daily/2026-08-06.html">2026-08-06</a>
+        
+        <a href="../daily/2026-08-05.html">2026-08-05</a>
+        
+        <a href="../daily/2026-08-04.html">2026-08-04</a>
+        
+        <a href="../daily/2026-08-03.html">2026-08-03</a>
+        
+        <a href="../daily/2026-08-02.html">2026-08-02</a>
+        
+      
+    </div>
+    <article class="card">
+      <div class="muted">2026-12-27
+        <span class="badge b-daily">
+          每日報告
+        </span>
+      </div>
+      <h1 id="2026-12-27">金融重點報告 2026-12-27</h1>
+<blockquote>
+<p>產出時間: 2026-12-27 00:11（台灣時間）
+資料截止: 12-26 23:56（收錄庫最新事件，若久久未前進代表蒐集上游疑中斷）
+品質儀表板: 資料新鮮度 ≤34min | 去重率 28.9% | 最大來源佔 17.8% | 驗證覆蓋 24.6% | ⚠️疑似誤殺 221
+本報告由 AI 自動生成，僅供參考，不構成投資建議。</p>
+</blockquote>
+<h2 id="_1">🆕 本次新增事件（置頂：最新產出）</h2>
+<blockquote>
+<p>本次新增 <strong>60 筆</strong>，重要 54 筆</p>
+</blockquote>
+<p><strong>重要事件（severity ≥ 1）</strong>：</p>
+<ul>
+<li><strong>[12-26 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> 台股 ETF 科技題材相對亮眼 第一金太空衛星、國泰網路資安並列第一 - 經濟日報 <code>google-news:加權指數</code></li>
+<li><strong style="color:#174ea6">影響</strong>: 太空衛星與網路資安等科技題材ETF表現亮眼，資金持續流入台股科技供應鏈，對大盤氣氛偏向正面。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> TWA00 加權指數- 台股大反彈，國安基金可動用銀彈暴增5倍 - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 國安基金可動用資金暴增，提升市場對台股下檔支撐的信心，有利於台股大反彈時的籌碼穩定與多方士氣。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00,2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> 前亞投行首席經濟學家示警 中國過度押注科技難癒疫後創傷 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中國過度押注科技而內需疲弱，對中概股及亞洲供應鏈形成結構性壓抑。</p>
+</li>
+<li>
+<p><strong>[12-26 22:57]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 中國證監會央行聯手穩市  研究：成效取決於資金規模及基本面 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中證監與人行協同穩市，短期對A股發揮托底作用，但效果取決於具體資金規模。</p>
+</li>
+<li>
+<p><strong>[12-26 22:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Meta第三季營收達646億美元 AI助攻廣告年增26% <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Meta第三季營收受AI助攻強勁成長，激勵美股大型科技股及AI相關概念股信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>META</code></p>
+</li>
+<li>
+<p><strong>[12-26 22:10]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[地緣政治][negative]</strong> 2026年國際局勢回顧：美伊戰爭、委內瑞拉、川普爭奪格陵蘭、俄烏戰火 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 回顧美伊戰爭、俄烏戰火及荷姆茲海峽封鎖，地緣政治風險持續推升全球能源與通膨疑慮。</p>
+</li>
+<li>
+<p><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> TWA00 加權指數- 外資大砍伺服器股，華南金遭投信狂賣淪賣超王- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 外資大砍台股伺服器股、投信狂賣金融股，加權指數面臨籌碼鬆動與調節壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,2884,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][positive]</strong> 全球銅礦至2050年投資缺口達3320億美元 供需失衡恐衝擊AI綠能供應鏈 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 全球銅礦長期投資缺口巨大，供需失衡結構對AI與綠能供應鏈的成本構成潛在壓力與利多題材。</p>
+</li>
+<li>
+<p><strong>[12-26 22:17]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> 金價自高點重摔33%跌破4,000美元 黃金ETF迎升息考驗 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國際金價自高點重摔跌破4,000美元，升息環境與資金成本對黃金ETF及貴金屬買氣形成考驗。</p>
+</li>
+<li>
+<p><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][neutral]</strong> Xinhua Headlines: Mideast seeks way out of turmoil as conflicts reshape geopolitics in 2026 - Xinhua <code>google-news:geopolitical conflict</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東地緣政治持續重塑，對全球能源供應與區域風險維持不確定性影響。</p>
+</li>
+<li>
+<p><strong>[12-26 22:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數- <strong>上市上櫃再生醫療生技類股，政策才是最好的題材</strong> - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 再生醫療生技類股受政策題材引導，為台股盤面提供特定族群的點狀表現機會。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-26 22:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數- 盤跌好煎熬、留現金怕踏空？明年慢牛開局，空手才是底牌- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台股加權指數呈現盤跌格局，市場對明年初步走勢保守，資金在持股與空手之間拉鋸。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-26 22:09]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> 美儲蓄帳戶2026年利息僅37美元 報酬率仍跑贏比特幣與黃金 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 反映特定時期加密貨幣與黃金回檔或低利率環境下的特殊資產表現，對傳統金融與總體市場無直接重大衝擊。</p>
+</li>
+<li>
+<p><strong>[12-26 18:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][neutral]</strong> 中東風險推升油價 中油仍凍漲 下週汽柴油維持不變、累計吸收385.8億元 - BigGo 財經 <code>google-news:油價</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東地緣政治風險推升國際油價，但國內油價凍漲，有助於短期抑制輸入性通膨，對台股與消費面影響中性。</p>
+</li>
+<li>
+<p><strong>[12-26 22:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> TWA00 加權指數- 台積電產能逼近97%，先進製程傳調漲- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台積電產能利用率逼近97%且先進製程傳調漲，顯示AI與高效能運算需求強勁，利好台股加權指數及半導體供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,台積電</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Amazon said to be eyeing Meta, OpenAI for AI shopping assistants <code>seekingalpha</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 亞馬遜考慮引入Meta與OpenAI技術開發AI購物助理，帶動美股大型科技股AI應用落地題材。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>AMZN,META</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Buffett's children remain in control at Berkshire... for now <code>cnbc</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 巴菲特遺產信託正式擁有波克夏近30%投票權，家族維持控制權，對美股波克夏股價與大盤無直接實質衝擊。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>BRK.A,BRK.B</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:45]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> Boxing Day sales off to steady start, early data suggests <code>bbcbusiness</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 英國Boxing Day零售人潮微幅下滑0.2%，顯示消費動能持平，對英鎊與英國零售類股影響有限。</p>
+</li>
+<li>
+<p><strong>[12-26 21:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 狂飆近4倍後急墜40%！韓股跌速慘過金融海嘯 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 韓股KOSPI自高點急墜40%，跌速超越金融海嘯，引發區域性散戶信心崩潰與亞洲股市資金動盪。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>KOSPI</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 矽谷投資人預測2027年AI趨勢（輝達市占降至50%、OpenAI換帥等），引發市場對AI硬體格局重組的預期。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,GOOGL</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> TWA00 加權指數- 先進製程需求滿載，台積電領軍帶動封測鏈- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 先進製程需求滿載，台積電領軍帶動封測鏈，推升台股加權指數多頭氣勢與半導體供應鏈信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TPE:2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:06]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> TWA00 加權指數- 晶片安全法案中的獲益者台光電- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台光電受惠於晶片安全法案與高階材料需求，激勵台股相關網通及PCB供應鏈表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2383,TPE:2383</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:01]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> The S&amp;P 500’s earnings growth runs through Nvidia and Micron — for now <code>marketwatch</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股S&amp;P 500盈餘成長高度集中於輝達與美光等AI硬體供應商，支撐大盤多頭氣勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,MU</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:06]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> 英國AI資安新創Sablefell獲700萬美元種子輪融資 研發防禦型模型抵禦自動化攻擊 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 資安新創獲融資顯示AI防禦需求升溫，對整體資安概念股有正面但有限的點狀激勵。</p>
+</li>
+<li>
+<p><strong>[12-26 20:55]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][positive]</strong> 捷克學者：半導體為台捷關係支柱  看好技術人才合作 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台捷半導體與人才合作深化，鞏固台灣半導體全球供應鏈樞紐地位。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 20:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> 英仕曼集團示警：AI泡沫若破裂恐釀雙重金融危機 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 避險基金大咖示警AI泡沫可能引發雙重金融危機，增添市場對高估值科技股的潛在賣壓。</p>
+</li>
+<li>
+<p><strong>[12-26 20:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 外媒分析台積電致勝秘密！全球晶圓代工市占達72.3%、狠甩三星65.7個百分點 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台積電全球晶圓代工市占率達72.3%且先進製程產線滿載，展現強大護城河，利好台股半導體供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 20:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> 2330 台積電 - 外資買253億，空單還壓9.9萬口｜12/26專題 - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 外資現貨買超與高檔空單並存，顯示多空拉鋸激烈，對台積電股價短線形成震盪壓抑。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-26 20:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> 外資買超 671 億，台股為何還跌？｜台美股市場週報 FinChart Weekly Vol. 004 - vocus.cc <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 外資大幅買超但加權指數下跌，反映權值股與內資/特定類股籌碼分歧，台股上檔賣壓沈重。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-26 19:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][neutral]</strong> TWA00 加權指數- 白宮力推，1月初再來一戰！65年國防法案卡死，2350億軍費... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國國防法案與軍費卡關，短期內對台灣及美國軍工概念股資金動能造成觀望與波動壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00,2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 19:19]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數- 陳立白形容，「七傷拳是傷人三分、自傷七分- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 業界大老評論產業競爭如「七傷拳」，暗示部分市況殺價競爭或非理性擴產對獲利造成隱憂。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-26 19:47]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> 台股ETF新兵！00428A 1月4日開募 2026最後3個交易日看這裡  年初換股效應要注意 聯準會12月升息會議紀錄出爐 揭露2027升息節奏關鍵細節 中油宣布油價凍漲！｜投資早知道 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 主動型ETF新兵00428A開募有助推升台股內資動能，半導體ETF年初換股效應將對相關成分股帶來短期資金調節壓力。</p>
+</li>
+<li>
+<p><strong>[12-26 19:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[其他][negative]</strong> 體育合約占營收八成 Kalshi與Polymarket陷非法賭博爭議遭47州圍剿 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 預測市場平台Kalshi與Polymarket遭47州圍剿，打擊新興金融科技與衍生性商品市場的發展信心。</p>
+</li>
+<li>
+<p><strong>[12-26 19:29]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 就業下滑美聯儲仍升息！2027美股可能走勢曝 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI投資回報疑慮加上美聯儲在就業下滑背景下仍維持升息考量，導致美股標普500與那斯達克指數面臨估值修正與利率走升雙重壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-26 19:10]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[其他][negative]</strong> 南韓海關遭AI網攻！86萬人個資恐外洩、含護照號碼與申報資料 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 南韓海關遭AI網攻致86萬人個資外洩，突顯亞太地區政府與關鍵基礎設施面臨的資安威脅加劇。</p>
+</li>
+<li>
+<p><strong>[12-26 19:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> 台股ETF新兵！00428A 1月4日開募2026最後3個交易日看這裡年初換股效應要注意聯準會12月升息會議紀錄出爐揭露2027升息節奏關鍵細節中油宣布油價凍漲！｜投資早知道 - Yahoo股市 <code>google-news:油價</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股ETF新兵募集與年底換股效應將牽動台股資金流向；聯準會12月升息會議紀錄將揭露2027升息節奏，影響全球匯市與美股債市走勢。</p>
+</li>
+<li>
+<p><strong>[12-26 19:17]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> 今年來資安漲91%、日本機器人漲逾24%！　法人看好2027年4大主題ETF潛力 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 法人看好2027年資安、實體AI、太空與自主發電等主題ETF，帶動相關概念股投資氣氛。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-26 19:08]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> 美股動盪避風港 外媒點名嬌生等3檔大型醫療股抗跌 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股波動之際，醫療保健板塊因具剛性需求成為資金避風港，有助於防禦型類股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>JNJ</code></p>
+</li>
+<li>
+<p><strong>[12-26 19:01]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> 越南營建徵才大增21% IT職缺驟減逾三成且薪資下滑 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 越南就業市場出現傳統產業回溫、IT職缺縮減的結構轉變，反映區域勞動成本與產業聚落遷移。</p>
+</li>
+<li>
+<p><strong>[12-26 18:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> 外資2027年展望！通膨壓力未退、美股多空分歧  AI資本支出飆至9250億美元 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 外資預期2027年通膨未退、Fed可能升息，但四大科技巨頭資本支出預估飆至9250億美元，多空分歧加劇。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,MSFT,GOOGL,AMZN</code></p>
+</li>
+<li>
+<p><strong>[12-26 19:18]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][positive]</strong> China's central bank to maintain moderately loose monetary policy: PBOC - 巴士的報 <code>google-news:central bank policy</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 中國人行維持適度寬鬆貨幣政策，有助於支撐內需與資本市場流動性，對亞幣及陸港股具溫和正面效果。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-26 19:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> Trump and Federal Reserve set for confrontation in 2027 - The Hill <code>google-news:Fed Powell</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 川普與聯準會2027年恐面臨政策對抗，增添美國貨幣政策獨立性與市場不確定性，波動度上升。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-26 18:32]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數- 駭客頻擾！晶豪科遭駭，資安產業逆勢成亮點- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 晶豪科等企業頻遭駭客攻擊，凸顯資安防護需求急迫，激勵資安概念股逆勢成為盤面亮點。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>3006</code></p>
+</li>
+<li>
+<p><strong>[12-26 18:16]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> Crude Oil Prices Hover At $90 Per Barrel - MarketForces Africa <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國際原油價格維持在每桶90美元高檔震盪，推升全球能源成本，加劇各國央行對核心通膨黏著的擔憂。</p>
+</li>
+<li>
+<p><strong>[12-26 18:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][neutral]</strong> 國際油價高檔震盪，為穩定國內物價及減輕民眾負擔，台灣中油26日宣布，自28日凌晨零時起至2027年1月3日止，國內汽、柴油價格均維持不變，油價將以凍漲迎接新年。 - Facebook <code>google-news:油價</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台灣中油宣佈國內油價凍漲，有助於短期穩定國內物價與民生消費，對國際油價與大宗商品市場無實質影響。</p>
+</li>
+<li>
+<p><strong>[12-26 17:58]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> TWA00 加權指數- 上週四美股最關鍵的費半收跌! 台指夜盤由紅翻黑! 收盤下跌近... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 受美股費城半導體指數收跌拖累，台指夜盤由紅翻黑且收跌近百點，直接衝擊台股半導體供應鏈與電子股開盤表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,台指期</code></p>
+</li>
+<li>
+<p><strong>[12-26 18:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 砸進台股704億仍大賣主動式ETF！外資本周狂撤00406A逾14萬張居冠0050也失血33億、遭砍4.35萬張 - FTNN 新聞網 <code>google-news:台股 大跌</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 外資雖投入台股但大舉調節主動式ETF與0050等被動指標，顯示法人資金在年底進行結構性調節與獲利了結，對權值股帶來籌碼面壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>0050,00406A,2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 18:16]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 2026全球最狂股市現在如何？下半年崩跌得比金融海嘯時還慘烈 - 經濟日報 <code>google-news:台股 大跌</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 2026年部分全球熱門股市下半年出現劇烈崩跌，顯示流動性收緊與高估值泡沫破裂，引發全球風險性資產去槓桿化。</p>
+</li>
+<li>
+<p><strong>[12-26 18:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> 歐盟通膨降至3.7% 耶誕餐桌物價與能源壓力揭示民眾荷包極限 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 歐元區通膨降至3.7%但生活開銷仍高，歐洲央行貨幣政策維持觀望，對歐股與歐元影響中性。</p>
+</li>
+<li>
+<p><strong>[12-26 18:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Globe and Mail <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 投資人對川普經濟政策傳出負面消息，美股市場警戒，對風險資產造成壓力。</p>
+</li>
+<li>
+<p><strong>[12-26 17:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 美股科技權重衝破40%創千禧年後新高 專家示警回檔恐相當痛苦 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 科技股占比破40%，提升市場波動，若回檔恐拖累大盤。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>AAPL,MSFT,NVDA,GOOGL</code></p>
+</li>
+<li>
+<p><strong>[12-26 17:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[其他][negative]</strong> 希臘數位銀行Snappi遭網攻 逾2萬名用戶個資恐外洩 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Snappi約2萬用戶資料外洩，提升歐洲金融資安風險。</p>
+</li>
+<li>
+<p><strong>[12-26 17:44]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> 目標價下修照樣創高？ 達麗明年迎4案交屋潮！ <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 目標價下修至63元，仍維持高殖利率，對股價影響有限。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>6177</code></p>
+</li>
+<li>
+<p><strong>[12-26 17:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[商品(油金)][positive]</strong> 戰火推油價!八大石油巨頭最受惠獲利翻倍| 國際 - 非凡新聞台 <code>google-news:油價</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 戰爭推升油價，八大油企獲利翻倍，提振能源商品。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>XOM,CVX,COP,BP</code></li>
+</ul>
+<p><strong>其他同時段收錄（未分析，共 6 筆）</strong>：</p>
+<ul>
+<li><strong>[12-26 22:06]</strong> Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?（<code>cnbc</code>）</li>
+<li><strong>[12-26 20:57]</strong> TWA00 加權指數- 帳面腰斬差點離開台股！熬過低潮後我只留下這4條習慣- 股市爆料同學會 - CMoney（<code>google-news:加權指數</code>）</li>
+<li><strong>[12-26 20:44]</strong> 台灣中油宣布：12/28-1/3汽、柴油價格 維持不調整 - 蕃新聞（<code>google-news:油價</code>）</li>
+<li><strong>[12-26 19:56]</strong> TWA00 加權指數- 帳戶虧損過百萬才懂：把這5條其中一條走透就夠了- 股市爆料同學會 - CMoney（<code>google-news:加權指數</code>）</li>
+<li><strong>[12-26 19:29]</strong> 郭哲榮1萬份雞排珍奶發放地點出爐  財經專家給建議 開家All in 雞排店（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-26 18:00]</strong> A Father, a Son and the Stick Shift That Thawed Their Icy Relationship（<code>nytbusiness</code>）</li>
+</ul>
+<hr />
+<h2 id="_2">市場行情快照</h2>
+<pre><code>加權指數            38,040.02    點 <span style="color:#c0392b;font-weight:bold">▲</span>+2.06%
+台積電              2,120.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+2.66%
+鴻海                 225.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+2.51%
+聯發科              3,515.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+0.14%
+台達電              1,035.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+4.55%
+富邦金                124.50  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.80%
+S&amp;P 500          7,430.93    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.71%
+納斯達克            25,187.15    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.63%
+費城半導體指數          9,743.25    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.90%
+道瓊              50,539.15    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.86%
+日經225           60,245.04    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.61%
+上證指數             3,557.74    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.73%
+Apple              345.67  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.95%
+Microsoft          466.63  USD <span style="color:#c0392b;font-weight:bold">▲</span>+1.40%
+NVIDIA             141.83  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.72%
+Amazon             274.21  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.36%
+Tesla              393.52  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.13%
+美元/日圓              161.80  JPY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.01%
+美元/台幣               32.98  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.21%
+歐元/美元                1.07  EUR <span style="color:#c0392b;font-weight:bold">▲</span>+0.28%
+美元/人民幣               6.67  CNY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.51%
+WTI原油               80.93  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.44%
+布蘭特原油               90.80  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.17%
+黃金               3,646.70  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.78%
+美元指數DXY            106.06    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.29%
+美債10年殖利率             5.03    % ―+0.00%
+</code></pre>
+<blockquote>
+<p>（快照資料時間：2026-12-27 00:04，台股收盤為最近一個交易日）</p>
+</blockquote>
+<h2 id="severity-2">重大事件（severity ≥ 2）</h2>
+<ul>
+<li><strong>[12-26 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> 前亞投行首席經濟學家示警 中國過度押注科技難癒疫後創傷</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中國過度押注科技而內需疲弱，對中概股及亞洲供應鏈形成結構性壓抑。</p>
+</li>
+<li>
+<p><strong>[12-26 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> TWA00 加權指數- 台股大反彈，國安基金可動用銀彈暴增5倍 - 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 國安基金可動用資金暴增，提升市場對台股下檔支撐的信心，有利於台股大反彈時的籌碼穩定與多方士氣。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00,2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 22:57]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 中國證監會央行聯手穩市  研究：成效取決於資金規模及基本面</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中證監與人行協同穩市，短期對A股發揮托底作用，但效果取決於具體資金規模。</p>
+</li>
+<li>
+<p><strong>[12-26 22:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Meta第三季營收達646億美元 AI助攻廣告年增26%</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Meta第三季營收受AI助攻強勁成長，激勵美股大型科技股及AI相關概念股信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>META</code></p>
+</li>
+<li>
+<p><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][neutral]</strong> Xinhua Headlines: Mideast seeks way out of turmoil as conflicts reshape geopolitics in 2026 - Xinhua</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東地緣政治持續重塑，對全球能源供應與區域風險維持不確定性影響。</p>
+</li>
+<li>
+<p><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][positive]</strong> 全球銅礦至2050年投資缺口達3320億美元 供需失衡恐衝擊AI綠能供應鏈</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 全球銅礦長期投資缺口巨大，供需失衡結構對AI與綠能供應鏈的成本構成潛在壓力與利多題材。</p>
+</li>
+<li>
+<p><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> TWA00 加權指數- 外資大砍伺服器股，華南金遭投信狂賣淪賣超王- 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 外資大砍台股伺服器股、投信狂賣金融股，加權指數面臨籌碼鬆動與調節壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,2884,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-26 22:17]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> 金價自高點重摔33%跌破4,000美元 黃金ETF迎升息考驗</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國際金價自高點重摔跌破4,000美元，升息環境與資金成本對黃金ETF及貴金屬買氣形成考驗。</p>
+</li>
+<li>
+<p><strong>[12-26 22:10]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[地緣政治][negative]</strong> 2026年國際局勢回顧：美伊戰爭、委內瑞拉、川普爭奪格陵蘭、俄烏戰火</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 回顧美伊戰爭、俄烏戰火及荷姆茲海峽封鎖，地緣政治風險持續推升全球能源與通膨疑慮。</p>
+</li>
+<li>
+<p><strong>[12-26 22:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> TWA00 加權指數- 台積電產能逼近97%，先進製程傳調漲- 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台積電產能利用率逼近97%且先進製程傳調漲，顯示AI與高效能運算需求強勁，利好台股加權指數及半導體供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,台積電</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Amazon said to be eyeing Meta, OpenAI for AI shopping assistants</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 亞馬遜考慮引入Meta與OpenAI技術開發AI購物助理，帶動美股大型科技股AI應用落地題材。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>AMZN,META</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> TWA00 加權指數- 先進製程需求滿載，台積電領軍帶動封測鏈- 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 先進製程需求滿載，台積電領軍帶動封測鏈，推升台股加權指數多頭氣勢與半導體供應鏈信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TPE:2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[股市][negative]</strong> 狂飆近4倍後急墜40%！韓股跌速慘過金融海嘯</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 韓股KOSPI自高點急墜40%，跌速超越金融海嘯，引發區域性散戶信心崩潰與亞洲股市資金動盪。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>KOSPI</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 矽谷投資人預測2027年AI趨勢（輝達市占降至50%、OpenAI換帥等），引發市場對AI硬體格局重組的預期。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,GOOGL</code></p>
+</li>
+<li>
+<p><strong>[12-26 21:01]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> The S&amp;P 500’s earnings growth runs through Nvidia and Micron — for now</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股S&amp;P 500盈餘成長高度集中於輝達與美光等AI硬體供應商，支撐大盤多頭氣勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,MU</code></p>
+</li>
+<li>
+<p><strong>[12-26 20:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> 英仕曼集團示警：AI泡沫若破裂恐釀雙重金融危機</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 避險基金大咖示警AI泡沫可能引發雙重金融危機，增添市場對高估值科技股的潛在賣壓。</p>
+</li>
+<li>
+<p><strong>[12-26 20:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> 外媒分析台積電致勝秘密！全球晶圓代工市占達72.3%、狠甩三星65.7個百分點</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台積電全球晶圓代工市占率達72.3%且先進製程產線滿載，展現強大護城河，利好台股半導體供應鏈。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 19:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][neutral]</strong> TWA00 加權指數- 白宮力推，1月初再來一戰！65年國防法案卡死，2350億軍費... - 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國國防法案與軍費卡關，短期內對台灣及美國軍工概念股資金動能造成觀望與波動壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00,2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 19:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> 台股ETF新兵！00428A 1月4日開募2026最後3個交易日看這裡年初換股效應要注意聯準會12月升息會議紀錄出爐揭露2027升息節奏關鍵細節中油宣布油價凍漲！｜投資早知道 - Yahoo股市</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股ETF新兵募集與年底換股效應將牽動台股資金流向；聯準會12月升息會議紀錄將揭露2027升息節奏，影響全球匯市與美股債市走勢。</p>
+</li>
+<li>
+<p><strong>[12-26 19:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[其他][negative]</strong> 體育合約占營收八成 Kalshi與Polymarket陷非法賭博爭議遭47州圍剿</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 預測市場平台Kalshi與Polymarket遭47州圍剿，打擊新興金融科技與衍生性商品市場的發展信心。</p>
+</li>
+<li>
+<p><strong>[12-26 19:29]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 就業下滑美聯儲仍升息！2027美股可能走勢曝</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI投資回報疑慮加上美聯儲在就業下滑背景下仍維持升息考量，導致美股標普500與那斯達克指數面臨估值修正與利率走升雙重壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-26 19:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> Trump and Federal Reserve set for confrontation in 2027 - The Hill</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 川普與聯準會2027年恐面臨政策對抗，增添美國貨幣政策獨立性與市場不確定性，波動度上升。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-26 18:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 砸進台股704億仍大賣主動式ETF！外資本周狂撤00406A逾14萬張居冠0050也失血33億、遭砍4.35萬張 - FTNN 新聞網</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 外資雖投入台股但大舉調節主動式ETF與0050等被動指標，顯示法人資金在年底進行結構性調節與獲利了結，對權值股帶來籌碼面壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>0050,00406A,2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 18:16]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> Crude Oil Prices Hover At $90 Per Barrel - MarketForces Africa</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國際原油價格維持在每桶90美元高檔震盪，推升全球能源成本，加劇各國央行對核心通膨黏著的擔憂。</p>
+</li>
+<li>
+<p><strong>[12-26 18:16]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][negative]</strong> 2026全球最狂股市現在如何？下半年崩跌得比金融海嘯時還慘烈 - 經濟日報</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 2026年部分全球熱門股市下半年出現劇烈崩跌，顯示流動性收緊與高估值泡沫破裂，引發全球風險性資產去槓桿化。</p>
+</li>
+<li>
+<p><strong>[12-26 18:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> 外資2027年展望！通膨壓力未退、美股多空分歧  AI資本支出飆至9250億美元</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 外資預期2027年通膨未退、Fed可能升息，但四大科技巨頭資本支出預估飆至9250億美元，多空分歧加劇。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,MSFT,GOOGL,AMZN</code></p>
+</li>
+<li>
+<p><strong>[12-26 18:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Globe and Mail</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 投資人對川普經濟政策傳出負面消息，美股市場警戒，對風險資產造成壓力。</p>
+</li>
+<li>
+<p><strong>[12-26 17:58]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> TWA00 加權指數- 上週四美股最關鍵的費半收跌! 台指夜盤由紅翻黑! 收盤下跌近... - 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 受美股費城半導體指數收跌拖累，台指夜盤由紅翻黑且收跌近百點，直接衝擊台股半導體供應鏈與電子股開盤表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,台指期</code></p>
+</li>
+<li>
+<p><strong>[12-26 17:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 美股科技權重衝破40%創千禧年後新高 專家示警回檔恐相當痛苦</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 科技股占比破40%，提升市場波動，若回檔恐拖累大盤。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>AAPL,MSFT,NVDA,GOOGL</code></p>
+</li>
+<li>
+<p><strong>[12-26 17:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[其他][negative]</strong> 希臘數位銀行Snappi遭網攻 逾2萬名用戶個資恐外洩</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Snappi約2萬用戶資料外洩，提升歐洲金融資安風險。</p>
+</li>
+<li>
+<p><strong>[12-26 17:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[商品(油金)][positive]</strong> 戰火推油價!八大石油巨頭最受惠獲利翻倍| 國際 - 非凡新聞台</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 戰爭推升油價，八大油企獲利翻倍，提振能源商品。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>XOM,CVX,COP,BP</code></p>
+</li>
+<li>
+<p><strong>[12-26 17:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Globe and Mail</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 聯準會釋出罕見警告，歷史經驗暗示2027年可能潛藏市場風險，影響美股投資人信心。</p>
+</li>
+<li>
+<p><strong>[12-26 17:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> TWA00 加權指數- 台積電產能滿載傳漲價，半導體供應鏈迎挑戰- 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台積電產能滿載，預計提價，供應鏈壓力升高。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSM,2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 17:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> 台積電從2590元重摔明年還會漲？陳重銘點破2利多 看「1指標」喊衝「3字頭」 - Yahoo股市</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台積電股價跌至2590，分析師指出兩大利多，短期波動可能加大。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSM,2330</code></p>
+</li>
+<li>
+<p><strong>[12-26 17:24]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[匯市][negative]</strong> 印尼盾重貶跌破1.8萬關卡 央行連番升息砸重金防禦恐陷惡性循環</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 印尼盾重貶跌破1.8萬關卡，央行升息與干預面臨困境，恐引發新興市場貨幣骨牌效應。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-26 17:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Stock Market Today: Santa Rally Starts With a Trade Truce, but Trump Says He'll Sign the Chip Export Bill Anyway - ChartMill</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 貿易休兵激勵美股聖誕行情，但川普確認將簽署晶片出口法案，對半導體供應鏈增添政策變數。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></li>
+</ul>
+<hr />
+<h2 id="_3">分類彙整</h2>
+<h3 id="35">股市（35）</h3>
+<ul>
+<li><strong>[12-26 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 台股 ETF 科技題材相對亮眼 第一金太空衛星、國泰網路資安並列第一 - 經濟日報</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 太空衛星與網路資安等科技題材ETF表現亮眼，資金持續流入台股科技供應鏈，對大盤氣氛偏向正面。</p>
+</li>
+<li>
+<p><strong>[12-26 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> TWA00 加權指數- 台股大反彈，國安基金可動用銀彈暴增5倍 - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國安基金可動用資金暴增，提升市場對台股下檔支撐的信心，有利於台股大反彈時的籌碼穩定與多方士氣。</p>
+</li>
+<li>
+<p><strong>[12-26 22:57]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 中國證監會央行聯手穩市  研究：成效取決於資金規模及基本面</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中證監與人行協同穩市，短期對A股發揮托底作用，但效果取決於具體資金規模。</p>
+</li>
+<li>
+<p><strong>[12-26 22:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Meta第三季營收達646億美元 AI助攻廣告年增26%</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Meta第三季營收受AI助攻強勁成長，激勵美股大型科技股及AI相關概念股信心。</p>
+</li>
+<li>
+<p><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> TWA00 加權指數- 外資大砍伺服器股，華南金遭投信狂賣淪賣超王- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 外資大砍台股伺服器股、投信狂賣金融股，加權指數面臨籌碼鬆動與調節壓力。</p>
+</li>
+<li>
+<p><strong>[12-26 22:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- <strong>上市上櫃再生醫療生技類股，政策才是最好的題材</strong> - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 再生醫療生技類股受政策題材引導，為台股盤面提供特定族群的點狀表現機會。</p>
+</li>
+<li>
+<p><strong>[12-26 22:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- 盤跌好煎熬、留現金怕踏空？明年慢牛開局，空手才是底牌- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股加權指數呈現盤跌格局，市場對明年初步走勢保守，資金在持股與空手之間拉鋸。</p>
+</li>
+<li>
+<p><strong>[12-26 22:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> TWA00 加權指數- 台積電產能逼近97%，先進製程傳調漲- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台積電產能利用率逼近97%且先進製程傳調漲，顯示AI與高效能運算需求強勁，利好台股加權指數及半導體供應鏈。</p>
+</li>
+<li>
+<p><strong>[12-26 21:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Buffett's children remain in control at Berkshire... for now</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 巴菲特遺產信託正式擁有波克夏近30%投票權，家族維持控制權，對美股波克夏股價與大盤無直接實質衝擊。</p>
+</li>
+<li>
+<p><strong>[12-26 21:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Amazon said to be eyeing Meta, OpenAI for AI shopping assistants</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 亞馬遜考慮引入Meta與OpenAI技術開發AI購物助理，帶動美股大型科技股AI應用落地題材。</p>
+</li>
+<li>
+<p><strong>[12-26 21:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> TWA00 加權指數- 先進製程需求滿載，台積電領軍帶動封測鏈- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 先進製程需求滿載，台積電領軍帶動封測鏈，推升台股加權指數多頭氣勢與半導體供應鏈信心。</p>
+</li>
+<li>
+<p><strong>[12-26 21:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 狂飆近4倍後急墜40%！韓股跌速慘過金融海嘯</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 韓股KOSPI自高點急墜40%，跌速超越金融海嘯，引發區域性散戶信心崩潰與亞洲股市資金動盪。</p>
+</li>
+<li>
+<p><strong>[12-26 21:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 矽谷投資人預測2027年AI趨勢（輝達市占降至50%、OpenAI換帥等），引發市場對AI硬體格局重組的預期。</p>
+</li>
+<li>
+<p><strong>[12-26 21:06]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> TWA00 加權指數- 晶片安全法案中的獲益者台光電- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台光電受惠於晶片安全法案與高階材料需求，激勵台股相關網通及PCB供應鏈表現。</p>
+</li>
+<li>
+<p><strong>[12-26 21:06]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 英國AI資安新創Sablefell獲700萬美元種子輪融資 研發防禦型模型抵禦自動化攻擊</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 資安新創獲融資顯示AI防禦需求升溫，對整體資安概念股有正面但有限的點狀激勵。</p>
+</li>
+<li>
+<p><strong>[12-26 21:01]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> The S&amp;P 500’s earnings growth runs through Nvidia and Micron — for now</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股S&amp;P 500盈餘成長高度集中於輝達與美光等AI硬體供應商，支撐大盤多頭氣勢。</p>
+</li>
+<li>
+<p><strong>[12-26 20:57]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 帳面腰斬差點離開台股！熬過低潮後我只留下這4條習慣- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 個人投資心得分享，屬散戶心理建設與經驗談，對整體金融市場無實質影響。</p>
+</li>
+<li>
+<p><strong>[12-26 20:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 2330 台積電 - 外資買253億，空單還壓9.9萬口｜12/26專題 - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 外資現貨買超與高檔空單並存，顯示多空拉鋸激烈，對台積電股價短線形成震盪壓抑。</p>
+</li>
+<li>
+<p><strong>[12-26 20:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 外媒分析台積電致勝秘密！全球晶圓代工市占達72.3%、狠甩三星65.7個百分點</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台積電全球晶圓代工市占率達72.3%且先進製程產線滿載，展現強大護城河，利好台股半導體供應鏈。</p>
+</li>
+<li>
+<p><strong>[12-26 20:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 外資買超 671 億，台股為何還跌？｜台美股市場週報 FinChart Weekly Vol. 004 - vocus.cc</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 外資大幅買超但加權指數下跌，反映權值股與內資/特定類股籌碼分歧，台股上檔賣壓沈重。</p>
+</li>
+<li>
+<p><strong>[12-26 19:56]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 帳戶虧損過百萬才懂：把這5條其中一條走透就夠了- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 資訊不足，屬於散戶投資心得與風險教育文章，對大盤無實質直接影響。</p>
+</li>
+<li>
+<p><strong>[12-26 19:47]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 台股ETF新兵！00428A 1月4日開募 2026最後3個交易日看這裡  年初換股效應要注意 聯準會12月升息會議紀錄出爐 揭露2027升息節奏關鍵細節 中油宣布油價凍漲！｜投資早知道</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 主動型ETF新兵00428A開募有助推升台股內資動能，半導體ETF年初換股效應將對相關成分股帶來短期資金調節壓力。</p>
+</li>
+<li>
+<p><strong>[12-26 19:19]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- 陳立白形容，「七傷拳是傷人三分、自傷七分- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 業界大老評論產業競爭如「七傷拳」，暗示部分市況殺價競爭或非理性擴產對獲利造成隱憂。</p>
+</li>
+<li>
+<p><strong>[12-26 19:17]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 今年來資安漲91%、日本機器人漲逾24%！　法人看好2027年4大主題ETF潛力</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 法人看好2027年資安、實體AI、太空與自主發電等主題ETF，帶動相關概念股投資氣氛。</p>
+</li>
+<li>
+<p><strong>[12-26 19:08]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 美股動盪避風港 外媒點名嬌生等3檔大型醫療股抗跌</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股波動之際，醫療保健板塊因具剛性需求成為資金避風港，有助於防禦型類股表現。</p>
+</li>
+<li>
+<p><strong>[12-26 18:32]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- 駭客頻擾！晶豪科遭駭，資安產業逆勢成亮點- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 晶豪科等企業頻遭駭客攻擊，凸顯資安防護需求急迫，激勵資安概念股逆勢成為盤面亮點。</p>
+</li>
+<li>
+<p><strong>[12-26 18:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 砸進台股704億仍大賣主動式ETF！外資本周狂撤00406A逾14萬張居冠0050也失血33億、遭砍4.35萬張 - FTNN 新聞網</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 外資雖投入台股但大舉調節主動式ETF與0050等被動指標，顯示法人資金在年底進行結構性調節與獲利了結，對權值股帶來籌碼面壓力。</p>
+</li>
+<li>
+<p><strong>[12-26 17:58]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> TWA00 加權指數- 上週四美股最關鍵的費半收跌! 台指夜盤由紅翻黑! 收盤下跌近... - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 受美股費城半導體指數收跌拖累，台指夜盤由紅翻黑且收跌近百點，直接衝擊台股半導體供應鏈與電子股開盤表現。</p>
+</li>
+<li>
+<p><strong>[12-26 17:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 美股科技權重衝破40%創千禧年後新高 專家示警回檔恐相當痛苦</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 科技股占比破40%，提升市場波動，若回檔恐拖累大盤。</p>
+</li>
+<li>
+<p><strong>[12-26 17:44]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 目標價下修照樣創高？ 達麗明年迎4案交屋潮！</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 目標價下修至63元，仍維持高殖利率，對股價影響有限。</p>
+</li>
+<li>
+<p><strong>[12-26 17:44]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 產線爆滿！ 精剛訂單看到2027第三季</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 訂單能見度至2027 Q3，需求來自油氣、半導體等，提升營收前景。</p>
+</li>
+<li>
+<p><strong>[12-26 17:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> TWA00 加權指數- 台積電產能滿載傳漲價，半導體供應鏈迎挑戰- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台積電產能滿載，預計提價，供應鏈壓力升高。</p>
+</li>
+<li>
+<p><strong>[12-26 17:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 台積電從2590元重摔明年還會漲？陳重銘點破2利多 看「1指標」喊衝「3字頭」 - Yahoo股市</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台積電股價跌至2590，分析師指出兩大利多，短期波動可能加大。</p>
+</li>
+<li>
+<p><strong>[12-26 17:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 2145萬人次在買ETF，今年冠軍不是0050：半導體包辦前五，主動龍頭卻跑輸大盤 - vocus.cc</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股ETF投資熱度延續，半導體類股包辦前五名，顯示資金高度集中於半導體供應鏈。</p>
+</li>
+<li>
+<p><strong>[12-26 17:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Stock Market Today: Santa Rally Starts With a Trade Truce, but Trump Says He'll Sign the Chip Export Bill Anyway - ChartMill</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 貿易休兵激勵美股聖誕行情，但川普確認將簽署晶片出口法案，對半導體供應鏈增添政策變數。</li>
+</ul>
+<h3 id="1">匯市（1）</h3>
+<ul>
+<li><strong>[12-26 17:24]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 印尼盾重貶跌破1.8萬關卡 央行連番升息砸重金防禦恐陷惡性循環</li>
+<li><strong style="color:#174ea6">影響</strong>: 印尼盾重貶跌破1.8萬關卡，央行升息與干預面臨困境，恐引發新興市場貨幣骨牌效應。</li>
+</ul>
+<h3 id="17">商品(油金)（17）</h3>
+<ul>
+<li><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 全球銅礦至2050年投資缺口達3320億美元 供需失衡恐衝擊AI綠能供應鏈</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 全球銅礦長期投資缺口巨大，供需失衡結構對AI與綠能供應鏈的成本構成潛在壓力與利多題材。</p>
+</li>
+<li>
+<p><strong>[12-26 22:17]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 金價自高點重摔33%跌破4,000美元 黃金ETF迎升息考驗</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國際金價自高點重摔跌破4,000美元，升息環境與資金成本對黃金ETF及貴金屬買氣形成考驗。</p>
+</li>
+<li>
+<p><strong>[12-26 20:44]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 台灣中油宣布：12/28-1/3汽、柴油價格 維持不調整 - 蕃新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國內油價凍漲，對通膨與總體經濟無實質外溢影響。</p>
+</li>
+<li>
+<p><strong>[12-26 18:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 中東風險推升油價 中油仍凍漲 下週汽柴油維持不變、累計吸收385.8億元 - BigGo 財經</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東地緣政治風險推升國際油價，但國內油價凍漲，有助於短期抑制輸入性通膨，對台股與消費面影響中性。</p>
+</li>
+<li>
+<p><strong>[12-26 18:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 國際油價高檔震盪，為穩定國內物價及減輕民眾負擔，台灣中油26日宣布，自28日凌晨零時起至2027年1月3日止，國內汽、柴油價格均維持不變，油價將以凍漲迎接新年。 - Facebook</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台灣中油宣佈國內油價凍漲，有助於短期穩定國內物價與民生消費，對國際油價與大宗商品市場無實質影響。</p>
+</li>
+<li>
+<p><strong>[12-26 18:16]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Crude Oil Prices Hover At $90 Per Barrel - MarketForces Africa</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國際原油價格維持在每桶90美元高檔震盪，推升全球能源成本，加劇各國央行對核心通膨黏著的擔憂。</p>
+</li>
+<li>
+<p><strong>[12-26 17:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[positive]</strong> 戰火推油價!八大石油巨頭最受惠獲利翻倍| 國際 - 非凡新聞台</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 戰爭推升油價，八大油企獲利翻倍，提振能源商品。</p>
+</li>
+<li>
+<p><strong>[12-26 17:32]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 連33週凍漲！下週汽柴油價格不調整 | NOWNEWS今日新聞 - LINE TODAY</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國內汽柴油價格連續33週凍漲，對整體總經通膨無直接擴大壓力，對實體經濟與大宗商品期貨市場影響微乎其微。</p>
+</li>
+<li>
+<p><strong>[12-26 17:29]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 跨年油價確定不漲！中油第33度凍漲 95無鉛維持32.7元 - 壹蘋新聞網</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中油宣布跨年油價凍漲（第33度），國內油價維持穩定，對抑制國內通膨短期有正面效果。</p>
+</li>
+<li>
+<p><strong>[12-26 17:28]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 再凍漲！中油宣布下周汽柴油價格不調整 累計吸收385億元 - UDN</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中油持續吸收成本實施油價凍漲，雖減輕民眾負擔，但中油財務壓力持續累積。</p>
+</li>
+<li>
+<p><strong>[12-26 17:25]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 國際油價高檔震盪！中油宣布下週汽、柴油價格不調整 - Yahoo新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 反映國際油價高檔震盪，中油持續吸收成本凍漲，對台灣總體經濟及零售物價帶來緩衝。</p>
+</li>
+<li>
+<p><strong>[12-26 17:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 國際油價高檔震盪！中油扛成本 下週汽柴油凍漲 - 鏡新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國際油價高檔震盪，中油扛成本維持下週汽柴油凍漲，對國內交通與運輸成本提供短期支撐。</p>
+</li>
+<li>
+<p><strong>[12-26 17:15]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 國內油價33度凍漲 95汽油維持32.7元 - 自由財經</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國內油價凍漲有助抑制短期通膨預期，對台股消費與整體總經實質影響有限。</p>
+</li>
+<li>
+<p><strong>[12-26 17:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 中油：12/28起汽柴油價格不調整　累計吸收385億元</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中油持續吸收油價漲幅，雖減輕國內通膨壓力，但中油財務負擔加重，對大宗商品市場無實質影響。</p>
+</li>
+<li>
+<p><strong>[12-26 17:11]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 連33週凍漲！下週汽柴油價格不調整 - PChome Online 新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國內汽柴油連33週凍漲，有助穩定國內短期通膨預期，對國際商品期貨市場無影響。</p>
+</li>
+<li>
+<p><strong>[12-26 17:11]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 快訊／國際油價高檔震盪中！中油宣布下週油價了 - Yahoo新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 國際油價高檔震盪，國內油價配合平穩機制不調整，對能源與相關台股供應鏈影響中性。</p>
+</li>
+<li>
+<p><strong>[12-26 17:10]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 油價凍漲至明年1/3 中油累計吸收金額逾385億 - Rti 中央廣播電臺</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 中油持續吸收油價漲幅，政策性凍漲有助抑制國內短期物價波動。</li>
+</ul>
+<h3 id="4">地緣政治（4）</h3>
+<ul>
+<li><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Xinhua Headlines: Mideast seeks way out of turmoil as conflicts reshape geopolitics in 2026 - Xinhua</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中東地緣政治持續重塑，對全球能源供應與區域風險維持不確定性影響。</p>
+</li>
+<li>
+<p><strong>[12-26 22:10]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 2026年國際局勢回顧：美伊戰爭、委內瑞拉、川普爭奪格陵蘭、俄烏戰火</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 回顧美伊戰爭、俄烏戰火及荷姆茲海峽封鎖，地緣政治風險持續推升全球能源與通膨疑慮。</p>
+</li>
+<li>
+<p><strong>[12-26 19:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> TWA00 加權指數- 白宮力推，1月初再來一戰！65年國防法案卡死，2350億軍費... - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國國防法案與軍費卡關，短期內對台灣及美國軍工概念股資金動能造成觀望與波動壓力。</p>
+</li>
+<li>
+<p><strong>[12-26 17:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 蘇丹內戰升溫 衣索比亞稱憂心並否認涉入攻擊</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 蘇丹內戰升溫且鄰近衣索比亞邊境，區域地緣政治風險上升，但對全球金融與台美股直接實質影響有限。</li>
+</ul>
+<h3 id="16">總體經濟（16）</h3>
+<ul>
+<li><strong>[12-26 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 前亞投行首席經濟學家示警 中國過度押注科技難癒疫後創傷</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中國過度押注科技而內需疲弱，對中概股及亞洲供應鏈形成結構性壓抑。</p>
+</li>
+<li>
+<p><strong>[12-26 22:09]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 美儲蓄帳戶2026年利息僅37美元 報酬率仍跑贏比特幣與黃金</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 反映特定時期加密貨幣與黃金回檔或低利率環境下的特殊資產表現，對傳統金融與總體市場無直接重大衝擊。</p>
+</li>
+<li>
+<p><strong>[12-26 21:45]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Boxing Day sales off to steady start, early data suggests</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 英國Boxing Day零售人潮微幅下滑0.2%，顯示消費動能持平，對英鎊與英國零售類股影響有限。</p>
+</li>
+<li>
+<p><strong>[12-26 20:55]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 捷克學者：半導體為台捷關係支柱  看好技術人才合作</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台捷半導體與人才合作深化，鞏固台灣半導體全球供應鏈樞紐地位。</p>
+</li>
+<li>
+<p><strong>[12-26 20:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 英仕曼集團示警：AI泡沫若破裂恐釀雙重金融危機</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 避險基金大咖示警AI泡沫可能引發雙重金融危機，增添市場對高估值科技股的潛在賣壓。</p>
+</li>
+<li>
+<p><strong>[12-26 19:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 台股ETF新兵！00428A 1月4日開募2026最後3個交易日看這裡年初換股效應要注意聯準會12月升息會議紀錄出爐揭露2027升息節奏關鍵細節中油宣布油價凍漲！｜投資早知道 - Yahoo股市</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股ETF新兵募集與年底換股效應將牽動台股資金流向；聯準會12月升息會議紀錄將揭露2027升息節奏，影響全球匯市與美股債市走勢。</p>
+</li>
+<li>
+<p><strong>[12-26 19:29]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 就業下滑美聯儲仍升息！2027美股可能走勢曝</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI投資回報疑慮加上美聯儲在就業下滑背景下仍維持升息考量，導致美股標普500與那斯達克指數面臨估值修正與利率走升雙重壓力。</p>
+</li>
+<li>
+<p><strong>[12-26 19:18]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> China's central bank to maintain moderately loose monetary policy: PBOC - 巴士的報</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中國人行維持適度寬鬆貨幣政策，有助於支撐內需與資本市場流動性，對亞幣及陸港股具溫和正面效果。</p>
+</li>
+<li>
+<p><strong>[12-26 19:01]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 越南營建徵才大增21% IT職缺驟減逾三成且薪資下滑</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 越南就業市場出現傳統產業回溫、IT職缺縮減的結構轉變，反映區域勞動成本與產業聚落遷移。</p>
+</li>
+<li>
+<p><strong>[12-26 19:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Trump and Federal Reserve set for confrontation in 2027 - The Hill</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普與聯準會2027年恐面臨政策對抗，增添美國貨幣政策獨立性與市場不確定性，波動度上升。</p>
+</li>
+<li>
+<p><strong>[12-26 18:16]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[negative]</strong> 2026全球最狂股市現在如何？下半年崩跌得比金融海嘯時還慘烈 - 經濟日報</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 2026年部分全球熱門股市下半年出現劇烈崩跌，顯示流動性收緊與高估值泡沫破裂，引發全球風險性資產去槓桿化。</p>
+</li>
+<li>
+<p><strong>[12-26 18:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 外資2027年展望！通膨壓力未退、美股多空分歧  AI資本支出飆至9250億美元</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 外資預期2027年通膨未退、Fed可能升息，但四大科技巨頭資本支出預估飆至9250億美元，多空分歧加劇。</p>
+</li>
+<li>
+<p><strong>[12-26 18:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Globe and Mail</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 投資人對川普經濟政策傳出負面消息，美股市場警戒，對風險資產造成壓力。</p>
+</li>
+<li>
+<p><strong>[12-26 18:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 歐盟通膨降至3.7% 耶誕餐桌物價與能源壓力揭示民眾荷包極限</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 歐元區通膨降至3.7%但生活開銷仍高，歐洲央行貨幣政策維持觀望，對歐股與歐元影響中性。</p>
+</li>
+<li>
+<p><strong>[12-26 17:38]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 快訊／連33度凍漲！中油宣布下週汽柴油價格維持不調整 - 東森新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 中油宣布下週油價不調，短期油品成本維持，對通膨影響有限。</p>
+</li>
+<li>
+<p><strong>[12-26 17:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Globe and Mail</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 聯準會釋出罕見警告，歷史經驗暗示2027年可能潛藏市場風險，影響美股投資人信心。</li>
+</ul>
+<h3 id="7">其他（7）</h3>
+<ul>
+<li><strong>[12-26 22:06]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 生活風格與個人決策專欄，與國際金融、總體經濟及資本市場無直接關聯。</p>
+</li>
+<li>
+<p><strong>[12-26 19:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 體育合約占營收八成 Kalshi與Polymarket陷非法賭博爭議遭47州圍剿</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 預測市場平台Kalshi與Polymarket遭47州圍剿，打擊新興金融科技與衍生性商品市場的發展信心。</p>
+</li>
+<li>
+<p><strong>[12-26 19:29]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 郭哲榮1萬份雞排珍奶發放地點出爐  財經專家給建議 開家All in 雞排店</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台股網紅達人兌現承諾發放雞排珍奶，屬於娛樂與話題性質，對整體資本市場無實質影響。</p>
+</li>
+<li>
+<p><strong>[12-26 19:10]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> 南韓海關遭AI網攻！86萬人個資恐外洩、含護照號碼與申報資料</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 南韓海關遭AI網攻致86萬人個資外洩，突顯亞太地區政府與關鍵基礎設施面臨的資安威脅加劇。</p>
+</li>
+<li>
+<p><strong>[12-26 18:00]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> A Father, a Son and the Stick Shift That Thawed Their Icy Relationship</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 手排車文化與市場趨勢的專題報導，對全球金融與資本市場無實質影響。</p>
+</li>
+<li>
+<p><strong>[12-26 17:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 希臘數位銀行Snappi遭網攻 逾2萬名用戶個資恐外洩</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Snappi約2萬用戶資料外洩，提升歐洲金融資安風險。</p>
+</li>
+<li>
+<p><strong>[12-26 17:33]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 下週起- 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 資訊不足，無法評估具體市場影響。</li>
+</ul>
+<hr />
+<h2 id="_4">全部事件</h2>
+<ul>
+<li><strong>[12-26 23:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 台股 ETF 科技題材相對亮眼 第一金太空衛星、國泰網路資安並列第一 - 經濟日報 <code>google-news:加權指數</code></li>
+<li><strong>[12-26 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 前亞投行首席經濟學家示警 中國過度押注科技難癒疫後創傷 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 23:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數- 台股大反彈，國安基金可動用銀彈暴增5倍 - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 22:57]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 中國證監會央行聯手穩市  研究：成效取決於資金規模及基本面 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 22:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Meta第三季營收達646億美元 AI助攻廣告年增26% <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Xinhua Headlines: Mideast seeks way out of turmoil as conflicts reshape geopolitics in 2026 - Xinhua <code>google-news:geopolitical conflict</code></li>
+<li><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 全球銅礦至2050年投資缺口達3320億美元 供需失衡恐衝擊AI綠能供應鏈 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數- 外資大砍伺服器股，華南金遭投信狂賣淪賣超王- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 22:17]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 金價自高點重摔33%跌破4,000美元 黃金ETF迎升息考驗 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 22:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- <strong>上市上櫃再生醫療生技類股，政策才是最好的題材</strong> - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 22:12]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 盤跌好煎熬、留現金怕踏空？明年慢牛開局，空手才是底牌- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 22:10]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 2026年國際局勢回顧：美伊戰爭、委內瑞拉、川普爭奪格陵蘭、俄烏戰火 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 22:09]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 美儲蓄帳戶2026年利息僅37美元 報酬率仍跑贏比特幣與黃金 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 22:06]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside? <code>cnbc</code></li>
+<li><strong>[12-26 22:03]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數- 台積電產能逼近97%，先進製程傳調漲- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 21:52]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Buffett's children remain in control at Berkshire... for now <code>cnbc</code></li>
+<li><strong>[12-26 21:45]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Boxing Day sales off to steady start, early data suggests <code>bbcbusiness</code></li>
+<li><strong>[12-26 21:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Amazon said to be eyeing Meta, OpenAI for AI shopping assistants <code>seekingalpha</code></li>
+<li><strong>[12-26 21:31]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數- 先進製程需求滿載，台積電領軍帶動封測鏈- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 21:18]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 狂飆近4倍後急墜40%！韓股跌速慘過金融海嘯 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 21:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 21:06]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 晶片安全法案中的獲益者台光電- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 21:06]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 英國AI資安新創Sablefell獲700萬美元種子輪融資 研發防禦型模型抵禦自動化攻擊 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 21:01]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> The S&amp;P 500’s earnings growth runs through Nvidia and Micron — for now <code>marketwatch</code></li>
+<li><strong>[12-26 20:57]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 帳面腰斬差點離開台股！熬過低潮後我只留下這4條習慣- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 20:55]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 捷克學者：半導體為台捷關係支柱  看好技術人才合作 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 20:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 英仕曼集團示警：AI泡沫若破裂恐釀雙重金融危機 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 20:44]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 台灣中油宣布：12/28-1/3汽、柴油價格 維持不調整 - 蕃新聞 <code>google-news:油價</code></li>
+<li><strong>[12-26 20:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 2330 台積電 - 外資買253億，空單還壓9.9萬口｜12/26專題 - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 20:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 外媒分析台積電致勝秘密！全球晶圓代工市占達72.3%、狠甩三星65.7個百分點 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 20:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 外資買超 671 億，台股為何還跌？｜台美股市場週報 FinChart Weekly Vol. 004 - vocus.cc <code>google-news:加權指數</code></li>
+<li><strong>[12-26 19:56]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 帳戶虧損過百萬才懂：把這5條其中一條走透就夠了- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 19:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數- 白宮力推，1月初再來一戰！65年國防法案卡死，2350億軍費... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 19:47]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 台股ETF新兵！00428A 1月4日開募 2026最後3個交易日看這裡  年初換股效應要注意 聯準會12月升息會議紀錄出爐 揭露2027升息節奏關鍵細節 中油宣布油價凍漲！｜投資早知道 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 19:47]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 台股ETF新兵！00428A 1月4日開募2026最後3個交易日看這裡年初換股效應要注意聯準會12月升息會議紀錄出爐揭露2027升息節奏關鍵細節中油宣布油價凍漲！｜投資早知道 - Yahoo股市 <code>google-news:油價</code></li>
+<li><strong>[12-26 19:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 體育合約占營收八成 Kalshi與Polymarket陷非法賭博爭議遭47州圍剿 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 19:29]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 就業下滑美聯儲仍升息！2027美股可能走勢曝 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 19:29]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 郭哲榮1萬份雞排珍奶發放地點出爐  財經專家給建議 開家All in 雞排店 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 19:19]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 陳立白形容，「七傷拳是傷人三分、自傷七分- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 19:18]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> China's central bank to maintain moderately loose monetary policy: PBOC - 巴士的報 <code>google-news:central bank policy</code></li>
+<li><strong>[12-26 19:17]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 今年來資安漲91%、日本機器人漲逾24%！　法人看好2027年4大主題ETF潛力 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 19:10]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 南韓海關遭AI網攻！86萬人個資恐外洩、含護照號碼與申報資料 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 19:08]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 美股動盪避風港 外媒點名嬌生等3檔大型醫療股抗跌 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 19:01]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 越南營建徵才大增21% IT職缺驟減逾三成且薪資下滑 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 19:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Trump and Federal Reserve set for confrontation in 2027 - The Hill <code>google-news:Fed Powell</code></li>
+<li><strong>[12-26 18:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 中東風險推升油價 中油仍凍漲 下週汽柴油維持不變、累計吸收385.8億元 - BigGo 財經 <code>google-news:油價</code></li>
+<li><strong>[12-26 18:32]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 駭客頻擾！晶豪科遭駭，資安產業逆勢成亮點- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 18:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 國際油價高檔震盪，為穩定國內物價及減輕民眾負擔，台灣中油26日宣布，自28日凌晨零時起至2027年1月3日止，國內汽、柴油價格均維持不變，油價將以凍漲迎接新年。 - Facebook <code>google-news:油價</code></li>
+<li><strong>[12-26 18:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 砸進台股704億仍大賣主動式ETF！外資本周狂撤00406A逾14萬張居冠0050也失血33億、遭砍4.35萬張 - FTNN 新聞網 <code>google-news:台股 大跌</code></li>
+<li><strong>[12-26 18:16]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Crude Oil Prices Hover At $90 Per Barrel - MarketForces Africa <code>google-news:oil price crude</code></li>
+<li><strong>[12-26 18:16]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 2026全球最狂股市現在如何？下半年崩跌得比金融海嘯時還慘烈 - 經濟日報 <code>google-news:台股 大跌</code></li>
+<li><strong>[12-26 18:10]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 外資2027年展望！通膨壓力未退、美股多空分歧  AI資本支出飆至9250億美元 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 18:08]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Globe and Mail <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-26 18:03]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 歐盟通膨降至3.7% 耶誕餐桌物價與能源壓力揭示民眾荷包極限 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 18:00]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> A Father, a Son and the Stick Shift That Thawed Their Icy Relationship <code>nytbusiness</code></li>
+<li><strong>[12-26 17:58]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數- 上週四美股最關鍵的費半收跌! 台指夜盤由紅翻黑! 收盤下跌近... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 17:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 美股科技權重衝破40%創千禧年後新高 專家示警回檔恐相當痛苦 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 17:49]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 希臘數位銀行Snappi遭網攻 逾2萬名用戶個資恐外洩 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 17:45]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> 戰火推油價!八大石油巨頭最受惠獲利翻倍| 國際 - 非凡新聞台 <code>google-news:油價</code></li>
+<li><strong>[12-26 17:44]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 目標價下修照樣創高？ 達麗明年迎4案交屋潮！ <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 17:44]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 產線爆滿！ 精剛訂單看到2027第三季 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 17:38]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 快訊／連33度凍漲！中油宣布下週汽柴油價格維持不調整 - 東森新聞 <code>google-news:油價</code></li>
+<li><strong>[12-26 17:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027. - The Globe and Mail <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-26 17:33]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 下週起- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 17:32]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 連33週凍漲！下週汽柴油價格不調整 | NOWNEWS今日新聞 - LINE TODAY <code>google-news:油價</code></li>
+<li><strong>[12-26 17:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數- 台積電產能滿載傳漲價，半導體供應鏈迎挑戰- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-26 17:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 台積電從2590元重摔明年還會漲？陳重銘點破2利多 看「1指標」喊衝「3字頭」 - Yahoo股市 <code>google-news:加權指數</code></li>
+<li><strong>[12-26 17:29]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 跨年油價確定不漲！中油第33度凍漲 95無鉛維持32.7元 - 壹蘋新聞網 <code>google-news:油價</code></li>
+<li><strong>[12-26 17:28]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 再凍漲！中油宣布下周汽柴油價格不調整 累計吸收385億元 - UDN <code>google-news:油價</code></li>
+<li><strong>[12-26 17:25]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 國際油價高檔震盪！中油宣布下週汽、柴油價格不調整 - Yahoo新聞 <code>google-news:油價</code></li>
+<li><strong>[12-26 17:24]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 印尼盾重貶跌破1.8萬關卡 央行連番升息砸重金防禦恐陷惡性循環 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 17:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 國際油價高檔震盪！中油扛成本 下週汽柴油凍漲 - 鏡新聞 <code>google-news:油價</code></li>
+<li><strong>[12-26 17:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 蘇丹內戰升溫 衣索比亞稱憂心並否認涉入攻擊 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 17:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 2145萬人次在買ETF，今年冠軍不是0050：半導體包辦前五，主動龍頭卻跑輸大盤 - vocus.cc <code>google-news:加權指數</code></li>
+<li><strong>[12-26 17:18]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: Santa Rally Starts With a Trade Truce, but Trump Says He'll Sign the Chip Export Bill Anyway - ChartMill <code>google-news:stock market rally</code></li>
+<li><strong>[12-26 17:15]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 國內油價33度凍漲 95汽油維持32.7元 - 自由財經 <code>google-news:油價</code></li>
+<li><strong>[12-26 17:13]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 中油：12/28起汽柴油價格不調整　累計吸收385億元 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-26 17:11]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 連33週凍漲！下週汽柴油價格不調整 - PChome Online 新聞 <code>google-news:油價</code></li>
+<li><strong>[12-26 17:11]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 快訊／國際油價高檔震盪中！中油宣布下週油價了 - Yahoo新聞 <code>google-news:油價</code></li>
+<li><strong>[12-26 17:10]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 油價凍漲至明年1/3 中油累計吸收金額逾385億 - Rti 中央廣播電臺 <code>google-news:油價</code></li>
+</ul>
+    </article>
+  
+</div>
+<footer>由金融情報系統自動發佈 · 僅供參考，不構成投資建議</footer>
+<script>
+const WEEK = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function nowParts(tz){
+  const p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', month: 'short',
+    day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  }).formatToParts(new Date()).forEach(x => p[x.type] = x.value);
+  return p;
+}
+function marketOpen(tz, open, close){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  return wd>=1 && wd<=5 && m>=open && m<close;
+}
+// Taiwan index-futures night session 15:00 -> next-day 05:00 (crosses midnight):
+// 15:00-24:00 Mon-Fri, plus 00:00-05:00 Tue-Sat (Sat 00:00-05:00 is Fri night session).
+function nightOpen(tz){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  if (m >= 5*60 && m < 15*60) return false;   // 05:00-15:00 recess
+  if (m >= 15*60) return wd >= 1 && wd <= 5;   // 15:00-24:00 Mon-Fri
+  return wd >= 2 && wd <= 6;                   // 00:00-05:00 Tue-Sat
+}
+function pad(n){ return String(n).padStart(2,'0'); }
+function setMkt(id, open, label){
+  const el = document.getElementById(id);
+  el.className = 'mkt ' + (open ? 'open' : 'closed');
+  el.textContent = (label ? label + ' ' : '') + (open ? '開盤中' : '未開盤');
+}
+function tick(){
+  const tw = nowParts('Asia/Taipei');
+  const ny = nowParts('America/New_York');
+  document.getElementById('clk-tw').textContent = pad(tw.hour)+':'+pad(tw.minute)+':'+pad(tw.second);
+  document.getElementById('clk-ny').textContent = pad(ny.hour)+':'+pad(ny.minute)+':'+pad(ny.second);
+  // Taiwan: TWSE weighted index 09:00-13:30; TX futures day 08:45-13:45; TX night 15:00-05:00
+  setMkt('tw-idx',  marketOpen('Asia/Taipei', 9*60, 13*60+30), '加權');
+  setMkt('tx-day',  marketOpen('Asia/Taipei', 8*60+45, 13*60+45), '期日盤');
+  setMkt('tx-night', nightOpen('Asia/Taipei'), '期夜盤');
+  // US: regular session 09:30-16:00 ET; after-hours 16:00-20:00 ET
+  setMkt('ny-mkt',  marketOpen('America/New_York', 9*60+30, 16*60), '美股');
+  setMkt('ny-night', marketOpen('America/New_York', 16*60, 20*60), '美股夜');
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
