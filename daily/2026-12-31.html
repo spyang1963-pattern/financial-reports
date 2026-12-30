@@ -1,0 +1,1590 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日報告 2026-12-31</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", "Microsoft JhengHei", sans-serif; margin: 0;
+         background: #f5f6f8; color: #1c1e21; line-height: 1.7; }
+  header { background: #1b2a4a; color: #fff; padding: 14px 24px;
+           display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  header h1 { font-size: 18px; margin: 0; flex: 1; }
+  header nav a { color: #cdd8ee; text-decoration: none; margin-left: 14px; font-size: 14px; }
+  header nav a:hover, header nav a.active { color: #fff; text-decoration: underline; }
+  #clock { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 13px; }
+  .clk { background: rgba(255,255,255,.08); border-radius: 6px; padding: 4px 10px; }
+  .clk-city { color: #9fb0cf; margin-right: 6px; }
+  .clk-time { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .mkt { margin-left: 8px; font-size: 12px; padding: 1px 7px; border-radius: 9px; }
+  .mkt.open { background: #2e7d32; color: #fff; }
+  .mkt.closed { background: #5a6474; color: #fff; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 20px; }
+  .card { background: #fff; border-radius: 8px; padding: 18px 22px; margin: 14px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .card h3 { margin: 0 0 6px; }
+  .card a { color: #1b2a4a; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+  .muted { color: #666; font-size: 13px; }
+  .badge { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px;
+           color: #fff; margin-left: 6px; }
+  .b-daily { background: #2e7d32; }
+  .b-deep { background: #b45309; }
+  .day-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .day-nav a { font-size: 13px; padding: 3px 10px; background: #e8ecf3; border-radius: 12px;
+               color: #33415c; text-decoration: none; }
+  .day-nav a:hover { background: #d2dbea; }
+  article.card { line-height: 1.15; }
+  article.card p { margin: 3px 0; }
+  article.card ul, article.card ol { margin: 3px 0 6px; padding-left: 22px; }
+  article.card h1, article.card h2, article.card h3 { padding-bottom: 4px; }
+  article.card h1, article.card h2 { border-bottom: 2px solid #33415c; }
+  article.card h1 { font-size: 30px; margin-top: 8px; }
+  article.card h2 { font-size: 23px; margin-top: 12px; color: #1b2a4a;
+        border-left: 6px solid #1459c8; padding-left: 12px; }
+  article.card h3 { font-size: 19px; margin-top: 10px; color: #24365c;
+        background: #eef4fb; border-radius: 6px; padding: 4px 12px; }
+  article.card h4 { font-size: 17px; margin-top: 18px; color: #145c3a;
+        background: #e8f5ee; border-left: 4px solid #2e7d32;
+        padding: 5px 10px; border-radius: 4px; }
+  article.card h5 { font-size: 15px; margin-top: 14px; color: #4a5568;
+        font-weight: 600; }
+  article.card h4, article.card h5 { margin-bottom: 2px; }
+  article.card strong { font-weight: 700; }
+  article.card blockquote { border-left: 4px solid #9fb0cf; margin: 4px 0;
+        padding: 2px 12px; color: #4a5568; background: #f4f6fa; }
+  article.card hr { border: none; border-top: 1px dashed #c3ccdb; margin: 12px 0; }
+  article.card code { background: #eef0f4; padding: 1px 5px; border-radius: 4px;
+        font-size: 14px; font-family: Consolas, monospace; }
+  article.card pre { background: #1b2a4a; color: #e6ecf7; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  article.card pre code { background: transparent; color: inherit; padding: 0; }
+  article.card table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+  article.card th, article.card td { border: 1px solid #d8dce3; padding: 6px 10px; }
+  article.card th { background: #eef1f6; }
+  article.card a { color: #1459c8; }
+  footer { text-align: center; color: #999; font-size: 12px; padding: 20px; }
+</style>
+</head>
+<body>
+  <header>
+  <h1>金融情報系統報告</h1>
+  <nav>
+    <a href="../index.html" class="">首頁</a>
+    <a href="../calendar.html" class="">行事曆</a>
+    <a href="../daily/2026-12-31.html" class="active">最新每日</a>
+    <a href="../deep/2026-12-30-am.html" class="">最新深度</a>
+  </nav>
+  <div id="clock">
+    <span class="clk"><span class="clk-city">台北</span><span class="clk-time" id="clk-tw">--:--:--</span><span class="mkt closed" id="tw-idx">…</span><span class="mkt closed" id="tx-day">…</span><span class="mkt closed" id="tx-night">…</span></span>
+    <span class="clk"><span class="clk-city">紐約</span><span class="clk-time" id="clk-ny">--:--:--</span><span class="mkt closed" id="ny-mkt">…</span><span class="mkt closed" id="ny-night">…</span></span>
+  </div>
+</header>
+<div class="wrap">
+  
+    <div class="day-nav">
+      <a href="../index.html">← 首頁</a>
+      
+        
+        <a href="../daily/2026-12-31.html">2026-12-31</a>
+        
+        <a href="../daily/2026-12-30.html">2026-12-30</a>
+        
+        <a href="../daily/2026-12-29.html">2026-12-29</a>
+        
+        <a href="../daily/2026-12-28.html">2026-12-28</a>
+        
+        <a href="../daily/2026-12-27.html">2026-12-27</a>
+        
+        <a href="../daily/2026-12-26.html">2026-12-26</a>
+        
+        <a href="../daily/2026-12-25.html">2026-12-25</a>
+        
+        <a href="../daily/2026-12-24.html">2026-12-24</a>
+        
+        <a href="../daily/2026-12-23.html">2026-12-23</a>
+        
+        <a href="../daily/2026-12-22.html">2026-12-22</a>
+        
+        <a href="../daily/2026-12-21.html">2026-12-21</a>
+        
+        <a href="../daily/2026-12-20.html">2026-12-20</a>
+        
+        <a href="../daily/2026-12-19.html">2026-12-19</a>
+        
+        <a href="../daily/2026-12-18.html">2026-12-18</a>
+        
+        <a href="../daily/2026-12-17.html">2026-12-17</a>
+        
+        <a href="../daily/2026-12-16.html">2026-12-16</a>
+        
+        <a href="../daily/2026-12-15.html">2026-12-15</a>
+        
+        <a href="../daily/2026-12-14.html">2026-12-14</a>
+        
+        <a href="../daily/2026-12-13.html">2026-12-13</a>
+        
+        <a href="../daily/2026-12-12.html">2026-12-12</a>
+        
+        <a href="../daily/2026-12-11.html">2026-12-11</a>
+        
+        <a href="../daily/2026-12-10.html">2026-12-10</a>
+        
+        <a href="../daily/2026-12-09.html">2026-12-09</a>
+        
+        <a href="../daily/2026-12-08.html">2026-12-08</a>
+        
+        <a href="../daily/2026-12-07.html">2026-12-07</a>
+        
+        <a href="../daily/2026-12-06.html">2026-12-06</a>
+        
+        <a href="../daily/2026-12-05.html">2026-12-05</a>
+        
+        <a href="../daily/2026-12-04.html">2026-12-04</a>
+        
+        <a href="../daily/2026-12-03.html">2026-12-03</a>
+        
+        <a href="../daily/2026-12-02.html">2026-12-02</a>
+        
+        <a href="../daily/2026-12-01.html">2026-12-01</a>
+        
+        <a href="../daily/2026-11-30.html">2026-11-30</a>
+        
+        <a href="../daily/2026-11-29.html">2026-11-29</a>
+        
+        <a href="../daily/2026-11-28.html">2026-11-28</a>
+        
+        <a href="../daily/2026-11-27.html">2026-11-27</a>
+        
+        <a href="../daily/2026-11-26.html">2026-11-26</a>
+        
+        <a href="../daily/2026-11-25.html">2026-11-25</a>
+        
+        <a href="../daily/2026-11-24.html">2026-11-24</a>
+        
+        <a href="../daily/2026-11-23.html">2026-11-23</a>
+        
+        <a href="../daily/2026-11-22.html">2026-11-22</a>
+        
+        <a href="../daily/2026-11-21.html">2026-11-21</a>
+        
+        <a href="../daily/2026-11-20.html">2026-11-20</a>
+        
+        <a href="../daily/2026-11-19.html">2026-11-19</a>
+        
+        <a href="../daily/2026-11-18.html">2026-11-18</a>
+        
+        <a href="../daily/2026-11-17.html">2026-11-17</a>
+        
+        <a href="../daily/2026-11-16.html">2026-11-16</a>
+        
+        <a href="../daily/2026-11-15.html">2026-11-15</a>
+        
+        <a href="../daily/2026-11-14.html">2026-11-14</a>
+        
+        <a href="../daily/2026-11-13.html">2026-11-13</a>
+        
+        <a href="../daily/2026-11-12.html">2026-11-12</a>
+        
+        <a href="../daily/2026-11-11.html">2026-11-11</a>
+        
+        <a href="../daily/2026-11-10.html">2026-11-10</a>
+        
+        <a href="../daily/2026-11-09.html">2026-11-09</a>
+        
+        <a href="../daily/2026-11-08.html">2026-11-08</a>
+        
+        <a href="../daily/2026-11-07.html">2026-11-07</a>
+        
+        <a href="../daily/2026-11-06.html">2026-11-06</a>
+        
+        <a href="../daily/2026-11-05.html">2026-11-05</a>
+        
+        <a href="../daily/2026-11-04.html">2026-11-04</a>
+        
+        <a href="../daily/2026-11-03.html">2026-11-03</a>
+        
+        <a href="../daily/2026-11-02.html">2026-11-02</a>
+        
+        <a href="../daily/2026-11-01.html">2026-11-01</a>
+        
+        <a href="../daily/2026-10-31.html">2026-10-31</a>
+        
+        <a href="../daily/2026-10-30.html">2026-10-30</a>
+        
+        <a href="../daily/2026-10-29.html">2026-10-29</a>
+        
+        <a href="../daily/2026-10-28.html">2026-10-28</a>
+        
+        <a href="../daily/2026-10-27.html">2026-10-27</a>
+        
+        <a href="../daily/2026-10-26.html">2026-10-26</a>
+        
+        <a href="../daily/2026-10-25.html">2026-10-25</a>
+        
+        <a href="../daily/2026-10-24.html">2026-10-24</a>
+        
+        <a href="../daily/2026-10-23.html">2026-10-23</a>
+        
+        <a href="../daily/2026-10-22.html">2026-10-22</a>
+        
+        <a href="../daily/2026-10-21.html">2026-10-21</a>
+        
+        <a href="../daily/2026-10-20.html">2026-10-20</a>
+        
+        <a href="../daily/2026-10-19.html">2026-10-19</a>
+        
+        <a href="../daily/2026-10-18.html">2026-10-18</a>
+        
+        <a href="../daily/2026-10-17.html">2026-10-17</a>
+        
+        <a href="../daily/2026-10-16.html">2026-10-16</a>
+        
+        <a href="../daily/2026-10-15.html">2026-10-15</a>
+        
+        <a href="../daily/2026-10-14.html">2026-10-14</a>
+        
+        <a href="../daily/2026-10-13.html">2026-10-13</a>
+        
+        <a href="../daily/2026-10-12.html">2026-10-12</a>
+        
+        <a href="../daily/2026-10-11.html">2026-10-11</a>
+        
+        <a href="../daily/2026-10-10.html">2026-10-10</a>
+        
+        <a href="../daily/2026-10-09.html">2026-10-09</a>
+        
+        <a href="../daily/2026-10-08.html">2026-10-08</a>
+        
+        <a href="../daily/2026-10-07.html">2026-10-07</a>
+        
+        <a href="../daily/2026-10-06.html">2026-10-06</a>
+        
+        <a href="../daily/2026-10-05.html">2026-10-05</a>
+        
+        <a href="../daily/2026-10-04.html">2026-10-04</a>
+        
+        <a href="../daily/2026-10-03.html">2026-10-03</a>
+        
+        <a href="../daily/2026-10-02.html">2026-10-02</a>
+        
+        <a href="../daily/2026-10-01.html">2026-10-01</a>
+        
+        <a href="../daily/2026-09-30.html">2026-09-30</a>
+        
+        <a href="../daily/2026-09-29.html">2026-09-29</a>
+        
+        <a href="../daily/2026-09-28.html">2026-09-28</a>
+        
+        <a href="../daily/2026-09-27.html">2026-09-27</a>
+        
+        <a href="../daily/2026-09-26.html">2026-09-26</a>
+        
+        <a href="../daily/2026-09-25.html">2026-09-25</a>
+        
+        <a href="../daily/2026-09-24.html">2026-09-24</a>
+        
+        <a href="../daily/2026-09-23.html">2026-09-23</a>
+        
+        <a href="../daily/2026-09-22.html">2026-09-22</a>
+        
+        <a href="../daily/2026-09-21.html">2026-09-21</a>
+        
+        <a href="../daily/2026-09-20.html">2026-09-20</a>
+        
+        <a href="../daily/2026-09-19.html">2026-09-19</a>
+        
+        <a href="../daily/2026-09-18.html">2026-09-18</a>
+        
+        <a href="../daily/2026-09-17.html">2026-09-17</a>
+        
+        <a href="../daily/2026-09-16.html">2026-09-16</a>
+        
+        <a href="../daily/2026-09-15.html">2026-09-15</a>
+        
+        <a href="../daily/2026-09-14.html">2026-09-14</a>
+        
+        <a href="../daily/2026-09-13.html">2026-09-13</a>
+        
+        <a href="../daily/2026-09-12.html">2026-09-12</a>
+        
+        <a href="../daily/2026-09-11.html">2026-09-11</a>
+        
+        <a href="../daily/2026-09-10.html">2026-09-10</a>
+        
+        <a href="../daily/2026-09-09.html">2026-09-09</a>
+        
+        <a href="../daily/2026-09-08.html">2026-09-08</a>
+        
+        <a href="../daily/2026-09-07.html">2026-09-07</a>
+        
+        <a href="../daily/2026-09-06.html">2026-09-06</a>
+        
+        <a href="../daily/2026-09-05.html">2026-09-05</a>
+        
+        <a href="../daily/2026-09-04.html">2026-09-04</a>
+        
+        <a href="../daily/2026-09-03.html">2026-09-03</a>
+        
+        <a href="../daily/2026-09-02.html">2026-09-02</a>
+        
+        <a href="../daily/2026-09-01.html">2026-09-01</a>
+        
+        <a href="../daily/2026-08-31.html">2026-08-31</a>
+        
+        <a href="../daily/2026-08-30.html">2026-08-30</a>
+        
+        <a href="../daily/2026-08-29.html">2026-08-29</a>
+        
+        <a href="../daily/2026-08-28.html">2026-08-28</a>
+        
+        <a href="../daily/2026-08-27.html">2026-08-27</a>
+        
+        <a href="../daily/2026-08-26.html">2026-08-26</a>
+        
+        <a href="../daily/2026-08-25.html">2026-08-25</a>
+        
+        <a href="../daily/2026-08-24.html">2026-08-24</a>
+        
+        <a href="../daily/2026-08-23.html">2026-08-23</a>
+        
+        <a href="../daily/2026-08-22.html">2026-08-22</a>
+        
+        <a href="../daily/2026-08-21.html">2026-08-21</a>
+        
+        <a href="../daily/2026-08-20.html">2026-08-20</a>
+        
+        <a href="../daily/2026-08-19.html">2026-08-19</a>
+        
+        <a href="../daily/2026-08-18.html">2026-08-18</a>
+        
+        <a href="../daily/2026-08-17.html">2026-08-17</a>
+        
+        <a href="../daily/2026-08-16.html">2026-08-16</a>
+        
+        <a href="../daily/2026-08-15.html">2026-08-15</a>
+        
+        <a href="../daily/2026-08-14.html">2026-08-14</a>
+        
+        <a href="../daily/2026-08-13.html">2026-08-13</a>
+        
+        <a href="../daily/2026-08-12.html">2026-08-12</a>
+        
+        <a href="../daily/2026-08-11.html">2026-08-11</a>
+        
+        <a href="../daily/2026-08-10.html">2026-08-10</a>
+        
+        <a href="../daily/2026-08-09.html">2026-08-09</a>
+        
+        <a href="../daily/2026-08-08.html">2026-08-08</a>
+        
+        <a href="../daily/2026-08-07.html">2026-08-07</a>
+        
+        <a href="../daily/2026-08-06.html">2026-08-06</a>
+        
+        <a href="../daily/2026-08-05.html">2026-08-05</a>
+        
+        <a href="../daily/2026-08-04.html">2026-08-04</a>
+        
+        <a href="../daily/2026-08-03.html">2026-08-03</a>
+        
+        <a href="../daily/2026-08-02.html">2026-08-02</a>
+        
+      
+    </div>
+    <article class="card">
+      <div class="muted">2026-12-31
+        <span class="badge b-daily">
+          每日報告
+        </span>
+      </div>
+      <h1 id="2026-12-31">金融重點報告 2026-12-31</h1>
+<blockquote>
+<p>產出時間: 2026-12-31 00:25（台灣時間）
+資料截止: 12-30 23:56（收錄庫最新事件，若久久未前進代表蒐集上游疑中斷）
+品質儀表板: 資料新鮮度 ≤30min | 去重率 29.0% | 最大來源佔 18.0% | 驗證覆蓋 24.4% | ⚠️疑似誤殺 232
+本報告由 AI 自動生成，僅供參考，不構成投資建議。</p>
+</blockquote>
+<h2 id="_1">🆕 本次新增事件（置頂：最新產出）</h2>
+<blockquote>
+<p>本次新增 <strong>60 筆</strong>，重要 49 筆</p>
+</blockquote>
+<p><strong>重要事件（severity ≥ 1）</strong>：</p>
+<ul>
+<li><strong>[12-30 23:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 華爾街掀AI轉型浪潮 大型對沖基金慘跌六成曝模型盲點 <code>yahoo-tw-finance</code></li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 華爾街導入AI轉型暴露出模型盲點與對沖基金巨幅虧損，引發市場對金融機構AI風控的疑慮。</p>
+</li>
+<li>
+<p><strong>[12-30 23:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> The secret to value stocks’ blowout success in 2026 came from an unlikely source <code>marketwatch</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 罗素1000價值股指數表現大幅領先成長股，創下2000年以來最大差距，資金風格轉向價值型標的。</p>
+</li>
+<li>
+<p><strong>[12-30 23:27]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][negative]</strong> How Elon Musk Copied Anthropic’s A.I. and Got Caught <code>nytbusiness</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: SpaceX工程師違規使用Anthropic模型訓練Grok，凸顯AI產業資料與模型版權爭議升溫。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Stock Market Today: Dow Slips 87 Points, S&amp;P 500 Is Flat and Nasdaq Edges Up Ahead of Fed Minutes - Around Prague <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數在聯準會會議紀要前量縮狹幅震盪，道瓊下跌，科技股微揚。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DJI,SPX,IXIC</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:25]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> AI Stock Buying Returns as S&amp;P 500, Nasdaq Open Slightly Higher - BigGo Finance <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI概念股買盤回流，帶動標普500與那斯達克指數微幅開高，提振美股科技股多頭信心。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT,SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[總體經濟][neutral]</strong> US Stock markets holiday 31st Dec 2026: Are Nasdaq, S&amp;P 500 and Dow Jones open or closed on New Year's Eve? - Livemint <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國股市跨年夜與元旦前後假期安排，市場交易時間調整，流動性可能於封關前後降低。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][negative]</strong> Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 奈及利亞提高原油產量目標，增加全球原油供給壓力，對原油期貨價格形成短線回跌壓力。</p>
+</li>
+<li>
+<p><strong>[12-30 23:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[匯市][neutral]</strong> Dollar Index Approaches 22-Month High Ahead of FED Minutes! Analyst Warns of Correction - Cryptonews.net <code>google-news:dollar index DXY</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美元指數逼近22個月高點，市場觀望FOMC會議紀要，匯市波動加劇，壓抑非美貨幣與商品價格。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> Treasury Yields Split As Investors Await Fed Minutes - Finimize <code>google-news:Treasury yields</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國公債殖利率分歧，投資人聚焦聯準會會議紀要，債市觀望氣氛濃厚。</p>
+</li>
+<li>
+<p><strong>[12-30 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> Treasury Yields Tick Up Ahead of Fed Minutes - Briefs Finance <code>google-news:Treasury yields</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美債殖利率在聯準會會議紀要公布前夕微幅上揚，市場預期偏向謹慎。</p>
+</li>
+<li>
+<p><strong>[12-30 23:19]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> TWA00 加權指數 - 夜盤又洗下去了，就是日夜反著做 12/31 指數上4000... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台指期夜盤震盪洗盤，散戶情緒焦慮，反映台股期貨市場多空交戰激烈與結算前夕的高波動。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Google程式碼遭竊引爆買盤 這些股票正在大漲 - 優分析 UAnalyze <code>google-news:台股 大漲</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Google相關程式碼與資安話題引發特定個股買盤追價，激化資安或相關供應鏈題材發酵。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>GOOGL</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:55]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> AI概念股回穩　美股三大指數開盤漲跌互見 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI概念股回穩帶動美股開盤漲跌互見，地緣政治擔憂使投資人保持謹慎，對大盤短期動能呈中性影響。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM,AAPL</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:50]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> 資料中心能耗與冷卻遇瓶頸 石油與汽車巨頭跨界搶攻解方 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 資料中心能耗與散熱瓶頸促使傳統大廠跨界搶攻解方，利好散熱供應鏈與基礎設施相關個股。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> AI股回穩　美股標普500、那指開高 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI熱潮重拾動能推升標普500與那指開高，市場仍關注聯準會動向及地緣政治變數。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,GOOGL</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][positive]</strong> 俄烏新年停火將生效 雙方再度交換各350戰俘 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄烏新年停火將生效並大規模換囚，緩解地緣政治緊張，對全球風險情緒與商品供應鏈屬利多。</p>
+</li>
+<li>
+<p><strong>[12-30 22:41]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> 快訊》台指期夜盤站穩39K 美股開盤漲跌互見 靜待Fed會議紀要 <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台指期夜盤站穩39K高檔，市場靜待Fed會議紀要與升息機率變化，權值股高檔震盪。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>台指期,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> 〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed <code>yahoo-tw-finance</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股早盤受AI回神激勵開高，市場緊盯Fed 12月會議紀要與升息預期（交易員押注1月升息1碼機率近90%），殖利率攀升持續壓抑盤勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:27]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> 失勢的川普更危險？《彭博》專欄用一場「鼠王實驗」示警2027年變局 <code>yahoo-tw-finance</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普若因政治失勢可能轉向外交與地緣政治施壓，加劇區域衝突風險。</p>
+</li>
+<li>
+<p><strong>[12-30 23:08]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> U.S. equities and yields tread water into year-end <code>seekingalpha</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 年終將至，美股與美債殖利率交投清淡、呈現窄幅震盪，對市場無實質方向性影響。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ,DJIA</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:56]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][negative]</strong> Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims <code>nytbusiness</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Snap因社群媒體成癮訴訟將支付3.5億美元並更改App功能，對公司財務與營運模式帶來短期負面衝擊。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SNAP</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:01]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Nasdaq edges up as tech leads, while the Dow is flat ahead of the Fed minutes - Quartz <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 科技股領漲帶動那斯達克指數微幅走高，道瓊指數則在聯準會會議紀要公布前持平表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>QQQ,DJIA,NVDA,AAPL</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> Russia Pounds Ukraine's Power Grid Hours Before New Year Cease-Fire - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 俄羅斯在新年停火前夕空襲烏克蘭電網，地緣衝突持續干擾能源供應鏈，對原油價格構成支撐。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>USO</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:58]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus This Morning - The Globe and Mail <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股三大指數（道瓊、標普500、那斯達克）在假期前夕成為盤面焦點，但整體波動有限。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,DJIA,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Centre Daily Times <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI類股反彈帶動標普500與那斯達克開高，市場觀望聯準會會議紀錄。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - marketscreener.com <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股主要指數開高，AI概念股買盤回溫，紓解前幾日回檔壓力。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AMD,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:02]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][positive]</strong> 特朗普稱與普京就俄烏衝突對話：「強烈感覺對方有意結束戰爭」 - dotdotnews <code>google-news:戰爭 衝突</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普稱普京有意結束俄烏衝突，地緣政治緊張情緒有望緩解，利好全球風險情緒與商品供給穩定。</p>
+</li>
+<li>
+<p><strong>[12-30 22:57]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Nasdaq Composite Today: What Investors Need to Know at the Opening Bell - The Globe and Mail <code>google-news:Treasury yields</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 那斯達克綜合指數開盤受投資人密切關注，交投氣氛平穩。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:40]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][negative]</strong> 2027全球原油恐嚴重過剩 中國若抄底囤油恐非OPEC樂見 - 民視財經網 <code>google-news:油價</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 2027全球原油恐嚴重過剩，中國若抄底囤油可能引發OPEC供給政策博弈，壓抑油價中長期走勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>原油</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data - The Motley Fool <code>google-news:Federal Reserve rate decision</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場關注聯準會1月是否可能再次升息，並緊盯1月13日即將公布的關鍵經濟數據。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:53]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][negative]</strong> Boss of Gucci owner apologises after saying they 'milk' big spenders like cows <code>bbcbusiness</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 開雲集團(Gucci母公司)高層言論惹議，短期對精品類股情緒造成負面干擾。</p>
+</li>
+<li>
+<p><strong>[12-30 22:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[地緣政治][neutral]</strong> 語不驚人死不休！川普2026十大金句驚呆全球 <code>yahoo-tw-stock</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 回顧川普2026年言論與政策，地緣政治與政壇不確定性持續為市場帶來情緒擾動。</p>
+</li>
+<li>
+<p><strong>[12-30 22:44]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Canada stocks inch up ahead of Fed minutes; set for 12% annual rally <code>investing-com</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 加拿大股市微漲迎接聯準會會議紀錄，全年維持約12%的強勁年漲幅表現。</p>
+</li>
+<li>
+<p><strong>[12-30 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Check Point Software stock hits 52-week high at 195.65 USD <code>investing-com</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Check Point Software股價創52週新高達195.65美元，顯示資安需求強勁。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>CHKP</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][negative]</strong> Pathward Financial stock hits 52-week low at 63.03 USD <code>investing-com</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Pathward Financial股價跌至52週新低63.03美元，反映特定金融股面臨賣壓。</p>
+</li>
+<li>
+<p><strong>[12-30 22:31]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Wall Street muted as investors await Fed minutes <code>seekingalpha</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 華爾街股市表現溫和，投資人靜待Fed會議紀錄公佈，缺乏強烈的方向性指引。</p>
+</li>
+<li>
+<p><strong>[12-30 22:27]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Amazon is the only hyperscaler beating the Nasdaq-100 in 2026 <code>seekingalpha</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: Amazon成為2026年中表現超越那斯達克-100的唯一大型雲端服務商，展現相對強勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>AMZN</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:50]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus This Morning - 24/7 Wall St. <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數開盤交投受關注，市場正等待聯準會會議紀錄公布以尋找利率動向線索。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DJIA,SPX,NDX</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> S&amp;P 500 and Nasdaq-100: Futures Rise on Opening as Traders Await Fed Minutes - FXEmpire <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 期貨開盤走高，交易員密切等待Fed Minutes（聯準會會議紀錄）公布以評估降息或利率路徑。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPX,NDX</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Raleigh News &amp; Observer <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股開盤走高，AI概念股反彈帶動標普與那指上揚，市場靜待Fed Minutes。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT,SPX,NDX</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes By Reuters - Investing.com <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 標普500與那斯達克因AI股反彈而開高，市場正等待Fed會議紀錄以尋找利率動向線索。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Yahoo Finance <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI股帶動美股主要指數開高，市場聚焦Fed會議紀錄前的觀望與佈局。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:20]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[股市][positive]</strong> Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&amp;P MidCap 400 - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 量子運算公司IonQ因納入標普中型股400指數而受到市場關注，吸引被動資金流入。</p>
+</li>
+<li>
+<p><strong>[12-30 22:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> 【美股開市】油價跌2%、特朗普指普京想結束俄烏戰爭（不斷更新） - 香港經濟日報HKET <code>google-news:油價</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 油價下跌2%，受地緣政治和平預期與川普言論影響，直接利空能源類股與原油期貨。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>USO,布蘭特原油</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> 【美股開市】油價跌2%、特朗普指普京想結束俄烏戰爭 道指跌3點、納指升0.1%（不斷更新） - 香港經濟日報HKET <code>google-news:油價</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 油價下跌2%，受地緣政治消息（川普稱普京想結束俄烏戰爭）影響，美股早盤高檔震盪。</p>
+</li>
+<li>
+<p><strong>[12-30 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Stocks seesaw as traders brace for Fed minutes: Live updates - CNBC <code>google-news:Treasury yields</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 交易員嚴陣以待Fed會議紀錄，美股走勢呈現拉鋸，市場觀望氣氛濃厚。</p>
+</li>
+<li>
+<p><strong>[12-30 22:20]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][negative]</strong> Treasury yields rise for second day as investors brace for Fed minutes <code>investing-com</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 投資人聚焦Fed會議紀要，美債殖利率連續兩日走揚，對債市價格與高本益比股市形成評價壓力。</p>
+</li>
+<li>
+<p><strong>[12-30 22:17]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[匯市][positive]</strong> Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027 - Bloomberg.com <code>google-news:central bank policy</code></p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 奈及利亞央行預期2027年利率走低、奈位拉走強，對邊境市場匯市與區域債市信心有正面幫助。</p>
+</li>
+<li>
+<p><strong>[12-30 22:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[商品(油金)][negative]</strong> Oil Prices Fall More Than 2% as US Crude Inventories Surge, Despite 44% Brent Rally in 2026 - Share Talk <code>google-news:oil price crude</code></p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國原油庫存激增導致油價下跌逾2%，對能源類股與原物料商品市場短期形成壓力。</li>
+</ul>
+<p><strong>其他同時段收錄（未分析，共 11 筆）</strong>：</p>
+<ul>
+<li><strong>[12-30 23:55]</strong> Amplify YieldShares CWP Dividend &amp; Option Income ETF declares $0.1817 dividend（<code>seekingalpha</code>）</li>
+<li><strong>[12-30 23:32]</strong> Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio（<code>bbcbusiness</code>）</li>
+<li><strong>[12-30 23:30]</strong> Learn how to moneymaxx in the new year（<code>marketwatch</code>）</li>
+<li><strong>[12-30 23:00]</strong> 川普通話普丁後喊：我強烈感覺他想結束戰爭！俄烏將交換1404名戰俘（<code>yahoo-tw-finance</code>）</li>
+<li><strong>[12-30 22:35]</strong> SNAPSHOT S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Reuters（<code>google-news:S&amp;P 500 Nasdaq</code>）</li>
+<li><strong>[12-30 23:04]</strong> TWA00 加權指數 - 莫慌 - 股市爆料同學會 - CMoney（<code>google-news:加權指數</code>）</li>
+<li><strong>[12-30 22:37]</strong> 2330 台積電 - 指數今天震盪後微過高雖然有五波向上但不強夜盤看15分中軌長均- 股市爆料同學會 - CMoney（<code>google-news:加權指數</code>）</li>
+<li><strong>[12-30 22:32]</strong> TWA00 加權指數- 半導體ETF奪年度績效王，換股洗牌牽動籌碼- 股市爆料同學會 - CMoney（<code>google-news:加權指數</code>）</li>
+<li><strong>[12-30 22:17]</strong> Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027 - Howl.Link（<code>google-news:central bank policy</code>）</li>
+<li><strong>[12-30 22:55]</strong> AI概念股回穩 美股三大指數開盤漲跌互見 - Yahoo股市（<code>google-news:台股 大漲</code>）</li>
+<li><strong>[12-30 22:49]</strong> Firefox市占僅3% Mozilla靠搜尋分潤年收衝上7.8億美元（<code>yahoo-tw-finance</code>）</li>
+</ul>
+<hr />
+<h2 id="_2">市場行情快照</h2>
+<pre><code>加權指數            39,075.91    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.78%
+台積電              2,175.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+1.64%
+鴻海                 225.50  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.53%
+聯發科              3,720.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+1.22%
+台達電              1,090.00  TWD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.91%
+富邦金                128.00  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+1.19%
+S&amp;P 500          7,350.54    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.58%
+納斯達克            24,761.27    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.70%
+費城半導體指數          9,520.37    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-1.19%
+道瓊              50,137.84    點 <span style="color:#2e7d32;font-weight:bold">▼</span>-0.63%
+日經225           61,060.46    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.50%
+上證指數             3,583.57    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.59%
+Apple              339.96  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-1.00%
+Microsoft          462.81  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.21%
+NVIDIA             137.07  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.17%
+Amazon             273.28  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.26%
+Tesla              384.54  USD <span style="color:#c0392b;font-weight:bold">▲</span>+0.08%
+美元/日圓              162.36  JPY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.14%
+美元/台幣               33.08  TWD <span style="color:#c0392b;font-weight:bold">▲</span>+0.06%
+歐元/美元                1.06  EUR <span style="color:#2e7d32;font-weight:bold">▼</span>-0.60%
+美元/人民幣               6.65  CNY <span style="color:#2e7d32;font-weight:bold">▼</span>-0.79%
+WTI原油               76.81  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-2.69%
+布蘭特原油               84.84  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-5.07%
+黃金               3,537.20  USD <span style="color:#2e7d32;font-weight:bold">▼</span>-0.76%
+美元指數DXY            106.90    點 <span style="color:#c0392b;font-weight:bold">▲</span>+0.08%
+美債10年殖利率             5.06    % <span style="color:#2e7d32;font-weight:bold">▼</span>-0.08%
+</code></pre>
+<blockquote>
+<p>（快照資料時間：2026-12-30 22:30，台股收盤為最近一個交易日）</p>
+</blockquote>
+<h2 id="severity-2">重大事件（severity ≥ 2）</h2>
+<ul>
+<li><strong>[12-30 23:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[匯市][neutral]</strong> Dollar Index Approaches 22-Month High Ahead of FED Minutes! Analyst Warns of Correction - Cryptonews.net</li>
+<li><strong style="color:#174ea6">影響</strong>: 美元指數逼近22個月高點，市場觀望FOMC會議紀要，匯市波動加劇，壓抑非美貨幣與商品價格。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> Treasury Yields Split As Investors Await Fed Minutes - Finimize</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國公債殖利率分歧，投資人聚焦聯準會會議紀要，債市觀望氣氛濃厚。</p>
+</li>
+<li>
+<p><strong>[12-30 23:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 華爾街掀AI轉型浪潮 大型對沖基金慘跌六成曝模型盲點</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 華爾街導入AI轉型暴露出模型盲點與對沖基金巨幅虧損，引發市場對金融機構AI風控的疑慮。</p>
+</li>
+<li>
+<p><strong>[12-30 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Stock Market Today: Dow Slips 87 Points, S&amp;P 500 Is Flat and Nasdaq Edges Up Ahead of Fed Minutes - Around Prague</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股四大指數在聯準會會議紀要前量縮狹幅震盪，道瓊下跌，科技股微揚。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DJI,SPX,IXIC</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> Treasury Yields Tick Up Ahead of Fed Minutes - Briefs Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美債殖利率在聯準會會議紀要公布前夕微幅上揚，市場預期偏向謹慎。</p>
+</li>
+<li>
+<p><strong>[12-30 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data - The Motley Fool</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 市場關注聯準會1月是否可能再次升息，並緊盯1月13日即將公布的關鍵經濟數據。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-30 23:02]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][positive]</strong> 特朗普稱與普京就俄烏衝突對話：「強烈感覺對方有意結束戰爭」 - dotdotnews</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普稱普京有意結束俄烏衝突，地緣政治緊張情緒有望緩解，利好全球風險情緒與商品供給穩定。</p>
+</li>
+<li>
+<p><strong>[12-30 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> Russia Pounds Ukraine's Power Grid Hours Before New Year Cease-Fire - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 俄羅斯在新年停火前夕空襲烏克蘭電網，地緣衝突持續干擾能源供應鏈，對原油價格構成支撐。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>USO</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][negative]</strong> 【美股開市】油價跌2%、特朗普指普京想結束俄烏戰爭（不斷更新） - 香港經濟日報HKET</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 油價下跌2%，受地緣政治和平預期與川普言論影響，直接利空能源類股與原油期貨。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>USO,布蘭特原油</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[總體經濟][positive]</strong> S&amp;P 500 and Nasdaq-100: Futures Rise on Opening as Traders Await Fed Minutes - FXEmpire</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 期貨開盤走高，交易員密切等待Fed Minutes（聯準會會議紀錄）公布以評估降息或利率路徑。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPX,NDX</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][positive]</strong> 俄烏新年停火將生效 雙方再度交換各350戰俘</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄烏新年停火將生效並大規模換囚，緩解地緣政治緊張，對全球風險情緒與商品供應鏈屬利多。</p>
+</li>
+<li>
+<p><strong>[12-30 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Raleigh News &amp; Observer</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股開盤走高，AI概念股反彈帶動標普與那指上揚，市場靜待Fed Minutes。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL,MSFT,SPX,NDX</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:41]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> 快訊》台指期夜盤站穩39K 美股開盤漲跌互見 靜待Fed會議紀要</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台指期夜盤站穩39K高檔，市場靜待Fed會議紀要與升息機率變化，權值股高檔震盪。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>台指期,NVDA</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes By Reuters - Investing.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 標普500與那斯達克因AI股反彈而開高，市場正等待Fed會議紀錄以尋找利率動向線索。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> 〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股早盤受AI回神激勵開高，市場緊盯Fed 12月會議紀要與升息預期（交易員押注1月升息1碼機率近90%），殖利率攀升持續壓抑盤勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,美元指數</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[商品(油金)][neutral]</strong> 【美股開市】油價跌2%、特朗普指普京想結束俄烏戰爭 道指跌3點、納指升0.1%（不斷更新） - 香港經濟日報HKET</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 油價下跌2%，受地緣政治消息（川普稱普京想結束俄烏戰爭）影響，美股早盤高檔震盪。</p>
+</li>
+<li>
+<p><strong>[12-30 22:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Yahoo Finance</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: AI股帶動美股主要指數開高，市場聚焦Fed會議紀錄前的觀望與佈局。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,AAPL</code></p>
+</li>
+<li>
+<p><strong>[12-30 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> Stocks seesaw as traders brace for Fed minutes: Live updates - CNBC</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 交易員嚴陣以待Fed會議紀錄，美股走勢呈現拉鋸，市場觀望氣氛濃厚。</p>
+</li>
+<li>
+<p><strong>[12-30 22:27]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> 失勢的川普更危險？《彭博》專欄用一場「鼠王實驗」示警2027年變局</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普若因政治失勢可能轉向外交與地緣政治施壓，加劇區域衝突風險。</p>
+</li>
+<li>
+<p><strong>[12-30 22:20]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][negative]</strong> Treasury yields rise for second day as investors brace for Fed minutes</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 投資人聚焦Fed會議紀要，美債殖利率連續兩日走揚，對債市價格與高本益比股市形成評價壓力。</p>
+</li>
+<li>
+<p><strong>[12-30 22:04]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> TWA00 加權指數- 台積電1月14日法說登場，先進製程傳漲價- 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台積電1月14日法說會將至且傳出先進製程漲價，對台股加權指數與半導體供應鏈具備強心針效果。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TWA00</code></p>
+</li>
+<li>
+<p><strong>[12-30 21:57]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][negative]</strong> 馬斯克光環失靈？特斯拉上市16年只有2年收黑！今年重挫15%恐再添一筆</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 特斯拉今年重挫且獲利預估遭下修，拖累電動車板塊投資氣氛。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>TSLA</code></p>
+</li>
+<li>
+<p><strong>[12-30 21:55]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[地緣政治][negative]</strong> Conflict in the Taiwan Strait Could Impact the U.S. Economy; Research Firm Estimates 6.6% GDP Contraction in First Year - BigGo Finance</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 研究報告估算台海衝突對美國GDP及全球供應鏈的毀滅性衝擊，凸顯地緣政治風險對全球科技股的潛在威脅。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>2330,TSM</code></p>
+</li>
+<li>
+<p><strong>[12-30 21:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Apple agrees to pay Samsung 30% more for mobile memory chips: report</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 蘋果同意向三星支付高出30%的行動記憶體晶片價格，有利三星營收毛利，並反映記憶體漲價趨勢。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>AAPL,005930.KS</code></p>
+</li>
+<li>
+<p><strong>[12-30 21:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Stock Market Today: S&amp;P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes - Yahoo Finance</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股期指在連跌兩日後反彈，市場聚焦聯準會會議紀錄以尋找政策線索。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>SPY,QQQ</code></p>
+</li>
+<li>
+<p><strong>[12-30 21:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][positive]</strong> Wall St set for higher open as AI sector recovers ahead of Fed minutes</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股期指走高，AI族群跌深反彈，市場正等待聯準會（Fed）會議紀要公布以尋找利率動向線索。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>NVDA,S&amp;P500,DJIA</code></p>
+</li>
+<li>
+<p><strong>[12-30 21:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[股市][neutral]</strong> Stock Market Today: Dow Jones, S&amp;P 500 Futures Trade Higher After Flashing Death Cross— PANW, POLA, DCGO - Benzinga</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股期指雖出現技術面「死亡交叉」但仍走高，市場多空交織，持續關注個股表現。</li>
+<li>
+<p><strong style="color:#174ea6">標的</strong>: <code>DJIA,S&amp;P500,PANW</code></p>
+</li>
+<li>
+<p><strong>[12-30 21:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][negative]</strong> Carrying credit card debt or a HELOC? Why your interest costs could rise in January after today's Fed minu - The Economic Times</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 聯準會會議紀錄公布前夕預期利率高企，信用卡及HELOC借款成本上升，壓抑消費信貸與內需動能。</p>
+</li>
+<li>
+<p><strong>[12-30 21:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[總體經濟][neutral]</strong> US futures point higher ahead of the release of Fed minutes; Treasury yields advance - record-eagle.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股期指走高、美債殖利率攀升，市場聚焦聯準會會議紀錄以尋找利率路徑線索。</p>
+</li>
+<li>
+<p><strong>[12-30 21:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[債市][neutral]</strong> US futures point higher ahead of the release of Fed minutes; Treasury yields advance - The Killeen Daily Herald</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國公債殖利率攀升，美股期指走高，市場聚焦Fed會議紀要以評估未來降息路徑。</li>
+<li><strong style="color:#174ea6">標的</strong>: <code>美元指數,美債殖利率</code></li>
+</ul>
+<hr />
+<h2 id="_3">分類彙整</h2>
+<h3 id="42">股市（42）</h3>
+<ul>
+<li><strong>[12-30 23:55]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Amplify YieldShares CWP Dividend &amp; Option Income ETF declares $0.1817 dividend</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 常規ETF配息公告，對整體股債市無直接影響。</p>
+</li>
+<li>
+<p><strong>[12-30 23:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 華爾街掀AI轉型浪潮 大型對沖基金慘跌六成曝模型盲點</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 華爾街導入AI轉型暴露出模型盲點與對沖基金巨幅虧損，引發市場對金融機構AI風控的疑慮。</p>
+</li>
+<li>
+<p><strong>[12-30 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Stock Market Today: Dow Slips 87 Points, S&amp;P 500 Is Flat and Nasdaq Edges Up Ahead of Fed Minutes - Around Prague</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股四大指數在聯準會會議紀要前量縮狹幅震盪，道瓊下跌，科技股微揚。</p>
+</li>
+<li>
+<p><strong>[12-30 23:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> The secret to value stocks’ blowout success in 2026 came from an unlikely source</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 罗素1000價值股指數表現大幅領先成長股，創下2000年以來最大差距，資金風格轉向價值型標的。</p>
+</li>
+<li>
+<p><strong>[12-30 23:32]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[negative]</strong> Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Meta AI高層發言失當外流事件，對公司商譽造成短暫負面影響，但對基本面實質衝擊有限。</p>
+</li>
+<li>
+<p><strong>[12-30 23:27]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> How Elon Musk Copied Anthropic’s A.I. and Got Caught</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: SpaceX工程師違規使用Anthropic模型訓練Grok，凸顯AI產業資料與模型版權爭議升溫。</p>
+</li>
+<li>
+<p><strong>[12-30 23:25]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> AI Stock Buying Returns as S&amp;P 500, Nasdaq Open Slightly Higher - BigGo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI概念股買盤回流，帶動標普500與那斯達克指數微幅開高，提振美股科技股多頭信心。</p>
+</li>
+<li>
+<p><strong>[12-30 23:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Google程式碼遭竊引爆買盤 這些股票正在大漲 - 優分析 UAnalyze</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Google相關程式碼與資安話題引發特定個股買盤追價，激化資安或相關供應鏈題材發酵。</p>
+</li>
+<li>
+<p><strong>[12-30 23:19]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數 - 夜盤又洗下去了，就是日夜反著做 12/31 指數上4000... - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台指期夜盤震盪洗盤，散戶情緒焦慮，反映台股期貨市場多空交戰激烈與結算前夕的高波動。</p>
+</li>
+<li>
+<p><strong>[12-30 23:08]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> U.S. equities and yields tread water into year-end</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 年終將至，美股與美債殖利率交投清淡、呈現窄幅震盪，對市場無實質方向性影響。</p>
+</li>
+<li>
+<p><strong>[12-30 23:04]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數 - 莫慌 - 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 零售投資人社群情緒喊話，屬於散戶心理安撫，對實質大盤走勢無影響。</p>
+</li>
+<li>
+<p><strong>[12-30 23:01]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Nasdaq edges up as tech leads, while the Dow is flat ahead of the Fed minutes - Quartz</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 科技股領漲帶動那斯達克指數微幅走高，道瓊指數則在聯準會會議紀要公布前持平表現。</p>
+</li>
+<li>
+<p><strong>[12-30 22:58]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus This Morning - The Globe and Mail</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股三大指數（道瓊、標普500、那斯達克）在假期前夕成為盤面焦點，但整體波動有限。</p>
+</li>
+<li>
+<p><strong>[12-30 22:57]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Nasdaq Composite Today: What Investors Need to Know at the Opening Bell - The Globe and Mail</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 那斯達克綜合指數開盤受投資人密切關注，交投氣氛平穩。</p>
+</li>
+<li>
+<p><strong>[12-30 22:56]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Snap因社群媒體成癮訴訟將支付3.5億美元並更改App功能，對公司財務與營運模式帶來短期負面衝擊。</p>
+</li>
+<li>
+<p><strong>[12-30 22:55]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> AI概念股回穩　美股三大指數開盤漲跌互見</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI概念股回穩帶動美股開盤漲跌互見，地緣政治擔憂使投資人保持謹慎，對大盤短期動能呈中性影響。</p>
+</li>
+<li>
+<p><strong>[12-30 22:53]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Boss of Gucci owner apologises after saying they 'milk' big spenders like cows</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 開雲集團(Gucci母公司)高層言論惹議，短期對精品類股情緒造成負面干擾。</p>
+</li>
+<li>
+<p><strong>[12-30 22:50]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> 資料中心能耗與冷卻遇瓶頸 石油與汽車巨頭跨界搶攻解方</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 資料中心能耗與散熱瓶頸促使傳統大廠跨界搶攻解方，利好散熱供應鏈與基礎設施相關個股。</p>
+</li>
+<li>
+<p><strong>[12-30 22:50]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus This Morning - 24/7 Wall St.</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股四大指數開盤交投受關注，市場正等待聯準會會議紀錄公布以尋找利率動向線索。</p>
+</li>
+<li>
+<p><strong>[12-30 22:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> AI股回穩　美股標普500、那指開高</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI熱潮重拾動能推升標普500與那指開高，市場仍關注聯準會動向及地緣政治變數。</p>
+</li>
+<li>
+<p><strong>[12-30 22:49]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Firefox市占僅3% Mozilla靠搜尋分潤年收衝上7.8億美元</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Mozilla依賴搜尋分潤創營收新高，對整體大型科技股與大盤影響有限。</p>
+</li>
+<li>
+<p><strong>[12-30 22:44]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Canada stocks inch up ahead of Fed minutes; set for 12% annual rally</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 加拿大股市微漲迎接聯準會會議紀錄，全年維持約12%的強勁年漲幅表現。</p>
+</li>
+<li>
+<p><strong>[12-30 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Raleigh News &amp; Observer</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股開盤走高，AI概念股反彈帶動標普與那指上揚，市場靜待Fed Minutes。</p>
+</li>
+<li>
+<p><strong>[12-30 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Check Point Software stock hits 52-week high at 195.65 USD</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Check Point Software股價創52週新高達195.65美元，顯示資安需求強勁。</p>
+</li>
+<li>
+<p><strong>[12-30 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes By Reuters - Investing.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 標普500與那斯達克因AI股反彈而開高，市場正等待Fed會議紀錄以尋找利率動向線索。</p>
+</li>
+<li>
+<p><strong>[12-30 22:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Pathward Financial stock hits 52-week low at 63.03 USD</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Pathward Financial股價跌至52週新低63.03美元，反映特定金融股面臨賣壓。</p>
+</li>
+<li>
+<p><strong>[12-30 22:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Centre Daily Times</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI類股反彈帶動標普500與那斯達克開高，市場觀望聯準會會議紀錄。</p>
+</li>
+<li>
+<p><strong>[12-30 22:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: AI股帶動美股主要指數開高，市場聚焦Fed會議紀錄前的觀望與佈局。</p>
+</li>
+<li>
+<p><strong>[12-30 22:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - marketscreener.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股主要指數開高，AI概念股買盤回溫，紓解前幾日回檔壓力。</p>
+</li>
+<li>
+<p><strong>[12-30 22:31]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> Wall Street muted as investors await Fed minutes</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 華爾街股市表現溫和，投資人靜待Fed會議紀錄公佈，缺乏強烈的方向性指引。</p>
+</li>
+<li>
+<p><strong>[12-30 22:27]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Amazon is the only hyperscaler beating the Nasdaq-100 in 2026</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: Amazon成為2026年中表現超越那斯達克-100的唯一大型雲端服務商，展現相對強勢。</p>
+</li>
+<li>
+<p><strong>[12-30 22:20]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&amp;P MidCap 400 - Nasdaq</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 量子運算公司IonQ因納入標普中型股400指數而受到市場關注，吸引被動資金流入。</p>
+</li>
+<li>
+<p><strong>[12-30 22:04]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> TWA00 加權指數- 台積電1月14日法說登場，先進製程傳漲價- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台積電1月14日法說會將至且傳出先進製程漲價，對台股加權指數與半導體供應鏈具備強心針效果。</p>
+</li>
+<li>
+<p><strong>[12-30 22:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 3 Oil Stocks to Watch as Investors Weigh Crude Price Risks for 2027 - Zacks Investment Research</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 機構針對2027年油價風險挑選油氣個股，引導資金在能源板塊內進行汰弱留強。</p>
+</li>
+<li>
+<p><strong>[12-30 21:57]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 馬斯克光環失靈？特斯拉上市16年只有2年收黑！今年重挫15%恐再添一筆</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 特斯拉今年重挫且獲利預估遭下修，拖累電動車板塊投資氣氛。</p>
+</li>
+<li>
+<p><strong>[12-30 21:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Apple agrees to pay Samsung 30% more for mobile memory chips: report</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 蘋果同意向三星支付高出30%的行動記憶體晶片價格，有利三星營收毛利，並反映記憶體漲價趨勢。</p>
+</li>
+<li>
+<p><strong>[12-30 21:50]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> If You'd Put $10,000 Into Bitcoin and the S&amp;P 500 5 Years Ago, Only 1 Bet Would Have Grown - Nasdaq</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 比特幣與S&amp;P 500長期表現對比，凸顯數位資產與傳統美股的成長差異，對加密貨幣及美股大盤sentiment偏向正面。</p>
+</li>
+<li>
+<p><strong>[12-30 21:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Stock Market Today: S&amp;P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes - Yahoo Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股期指在連跌兩日後反彈，市場聚焦聯準會會議紀錄以尋找政策線索。</p>
+</li>
+<li>
+<p><strong>[12-30 21:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> Wall St set for higher open as AI sector recovers ahead of Fed minutes</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股期指走高，AI族群跌深反彈，市場正等待聯準會（Fed）會議紀要公布以尋找利率動向線索。</p>
+</li>
+<li>
+<p><strong>[12-30 21:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Stock Market Today: Dow Jones, S&amp;P 500 Futures Trade Higher After Flashing Death Cross— PANW, POLA, DCGO - Benzinga</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股期指雖出現技術面「死亡交叉」但仍走高，市場多空交織，持續關注個股表現。</p>
+</li>
+<li>
+<p><strong>[12-30 21:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> AI與晶片股帶動日韓股市封關全年漲逾20%！兩大市場下半年皆自6月歷史高點大幅回吐 - Yahoo新聞</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 日韓股市在AI與晶片股帶動下，全年封關大漲逾20%，儘管下半年自高點回吐但整體表現亮眼。</p>
+</li>
+<li>
+<p><strong>[12-30 21:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Earnings call transcript: Yiren Digital posts wider Q3 2026 loss as revenue falls</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 宜人金科第三季財報顯示營收下滑且虧損擴大，對中概金融股氣氛偏向保守。</li>
+</ul>
+<h3 id="7">債市（7）</h3>
+<ul>
+<li><strong>[12-30 23:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Treasury Yields Split As Investors Await Fed Minutes - Finimize</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國公債殖利率分歧，投資人聚焦聯準會會議紀要，債市觀望氣氛濃厚。</p>
+</li>
+<li>
+<p><strong>[12-30 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Treasury Yields Tick Up Ahead of Fed Minutes - Briefs Finance</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美債殖利率在聯準會會議紀要公布前夕微幅上揚，市場預期偏向謹慎。</p>
+</li>
+<li>
+<p><strong>[12-30 22:20]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Treasury yields rise for second day as investors brace for Fed minutes</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 投資人聚焦Fed會議紀要，美債殖利率連續兩日走揚，對債市價格與高本益比股市形成評價壓力。</p>
+</li>
+<li>
+<p><strong>[12-30 22:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 10-year Treasury yield hits rare year-end milestone - TheStreet</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 10年期美債殖利率在年底觸及歷史相對高位，反映市場對利率路徑的最終定價。</p>
+</li>
+<li>
+<p><strong>[12-30 21:45]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> I’d Rather Buy Realty Income At A 5.5% Yield Than A 20-Year Treasury At 5.46% (NYSE:O) - Seeking Alpha</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 房地產投資信託(REITs)殖利率與長天期美債相比具吸引力，資金可能轉向高殖利率實體資產與優質REITs。</p>
+</li>
+<li>
+<p><strong>[12-30 21:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> US futures point higher ahead of the release of Fed minutes; Treasury yields advance - The Killeen Daily Herald</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國公債殖利率攀升，美股期指走高，市場聚焦Fed會議紀要以評估未來降息路徑。</p>
+</li>
+<li>
+<p><strong>[12-30 21:32]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> TWA00 加權指數- 台灣人壽總座葉栢宏接棒擬發160億公司債- 股市爆料同學會 - CMoney</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 台灣人壽計畫發行160億元公司債，增加籌資與債券市場供給，對國內債市利率與壽險資金配置有微幅影響。</li>
+</ul>
+<h3 id="2">匯市（2）</h3>
+<ul>
+<li><strong>[12-30 23:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Dollar Index Approaches 22-Month High Ahead of FED Minutes! Analyst Warns of Correction - Cryptonews.net</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美元指數逼近22個月高點，市場觀望FOMC會議紀要，匯市波動加劇，壓抑非美貨幣與商品價格。</p>
+</li>
+<li>
+<p><strong>[12-30 22:17]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[positive]</strong> Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027 - Bloomberg.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 奈及利亞央行預期2027年利率走低、奈位拉走強，對邊境市場匯市與區域債市信心有正面幫助。</li>
+</ul>
+<h3 id="6">商品(油金)（6）</h3>
+<ul>
+<li><strong>[12-30 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year - Crude Oil Prices Today | OilPrice.com</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 奈及利亞提高原油產量目標，增加全球原油供給壓力，對原油期貨價格形成短線回跌壓力。</p>
+</li>
+<li>
+<p><strong>[12-30 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Russia Pounds Ukraine's Power Grid Hours Before New Year Cease-Fire - Crude Oil Prices Today | OilPrice.com</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄羅斯在新年停火前夕空襲烏克蘭電網，地緣衝突持續干擾能源供應鏈，對原油價格構成支撐。</p>
+</li>
+<li>
+<p><strong>[12-30 22:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 【美股開市】油價跌2%、特朗普指普京想結束俄烏戰爭（不斷更新） - 香港經濟日報HKET</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 油價下跌2%，受地緣政治和平預期與川普言論影響，直接利空能源類股與原油期貨。</p>
+</li>
+<li>
+<p><strong>[12-30 22:40]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> 2027全球原油恐嚴重過剩 中國若抄底囤油恐非OPEC樂見 - 民視財經網</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 2027全球原油恐嚴重過剩，中國若抄底囤油可能引發OPEC供給政策博弈，壓抑油價中長期走勢。</p>
+</li>
+<li>
+<p><strong>[12-30 22:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 【美股開市】油價跌2%、特朗普指普京想結束俄烏戰爭 道指跌3點、納指升0.1%（不斷更新） - 香港經濟日報HKET</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 油價下跌2%，受地緣政治消息（川普稱普京想結束俄烏戰爭）影響，美股早盤高檔震盪。</p>
+</li>
+<li>
+<p><strong>[12-30 22:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[negative]</strong> Oil Prices Fall More Than 2% as US Crude Inventories Surge, Despite 44% Brent Rally in 2026 - Share Talk</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美國原油庫存激增導致油價下跌逾2%，對能源類股與原物料商品市場短期形成壓力。</li>
+</ul>
+<h3 id="5">地緣政治（5）</h3>
+<ul>
+<li><strong>[12-30 23:02]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 特朗普稱與普京就俄烏衝突對話：「強烈感覺對方有意結束戰爭」 - dotdotnews</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普稱普京有意結束俄烏衝突，地緣政治緊張情緒有望緩解，利好全球風險情緒與商品供給穩定。</p>
+</li>
+<li>
+<p><strong>[12-30 22:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 語不驚人死不休！川普2026十大金句驚呆全球</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 回顧川普2026年言論與政策，地緣政治與政壇不確定性持續為市場帶來情緒擾動。</p>
+</li>
+<li>
+<p><strong>[12-30 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[positive]</strong> 俄烏新年停火將生效 雙方再度交換各350戰俘</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 俄烏新年停火將生效並大規模換囚，緩解地緣政治緊張，對全球風險情緒與商品供應鏈屬利多。</p>
+</li>
+<li>
+<p><strong>[12-30 22:27]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> 失勢的川普更危險？《彭博》專欄用一場「鼠王實驗」示警2027年變局</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 川普若因政治失勢可能轉向外交與地緣政治施壓，加劇區域衝突風險。</p>
+</li>
+<li>
+<p><strong>[12-30 21:55]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Conflict in the Taiwan Strait Could Impact the U.S. Economy; Research Firm Estimates 6.6% GDP Contraction in First Year - BigGo Finance</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 研究報告估算台海衝突對美國GDP及全球供應鏈的毀滅性衝擊，凸顯地緣政治風險對全球科技股的潛在威脅。</li>
+</ul>
+<h3 id="11">總體經濟（11）</h3>
+<ul>
+<li><strong>[12-30 23:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> US Stock markets holiday 31st Dec 2026: Are Nasdaq, S&amp;P 500 and Dow Jones open or closed on New Year's Eve? - Livemint</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美國股市跨年夜與元旦前後假期安排，市場交易時間調整，流動性可能於封關前後降低。</p>
+</li>
+<li>
+<p><strong>[12-30 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data - The Motley Fool</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 市場關注聯準會1月是否可能再次升息，並緊盯1月13日即將公布的關鍵經濟數據。</p>
+</li>
+<li>
+<p><strong>[12-30 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span>[positive]</strong> S&amp;P 500 and Nasdaq-100: Futures Rise on Opening as Traders Await Fed Minutes - FXEmpire</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 期貨開盤走高，交易員密切等待Fed Minutes（聯準會會議紀錄）公布以評估降息或利率路徑。</p>
+</li>
+<li>
+<p><strong>[12-30 22:41]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 快訊》台指期夜盤站穩39K 美股開盤漲跌互見 靜待Fed會議紀要</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 台指期夜盤站穩39K高檔，市場靜待Fed會議紀要與升息機率變化，權值股高檔震盪。</p>
+</li>
+<li>
+<p><strong>[12-30 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> 〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 美股早盤受AI回神激勵開高，市場緊盯Fed 12月會議紀要與升息預期（交易員押注1月升息1碼機率近90%），殖利率攀升持續壓抑盤勢。</p>
+</li>
+<li>
+<p><strong>[12-30 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> Stocks seesaw as traders brace for Fed minutes: Live updates - CNBC</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 交易員嚴陣以待Fed會議紀錄，美股走勢呈現拉鋸，市場觀望氣氛濃厚。</p>
+</li>
+<li>
+<p><strong>[12-30 22:00]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 探討個人財務規劃與債務問題，屬於消費端理財教育，對整體金融市場無直接實質影響。</p>
+</li>
+<li>
+<p><strong>[12-30 21:55]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 2026 年 12 月 30 日（週三） 影響全球與台股市場的重要財經新聞與盤勢重點解析 - vocus.cc</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 盤勢解析提供跨市場資金與產業輪動脈絡，對台股與美股提供方向指引。</p>
+</li>
+<li>
+<p><strong>[12-30 21:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span>[neutral]</strong> 因應超高齡化 金管會提三重點確保落實安心退休 - 民報</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 金管會針對超高齡化提出養老與退休資產規劃重點，對整體金融市場無立即性股債匯衝擊。</p>
+</li>
+<li>
+<p><strong>[12-30 21:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[negative]</strong> Carrying credit card debt or a HELOC? Why your interest costs could rise in January after today's Fed minu - The Economic Times</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 聯準會會議紀錄公布前夕預期利率高企，信用卡及HELOC借款成本上升，壓抑消費信貸與內需動能。</p>
+</li>
+<li>
+<p><strong>[12-30 21:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span>[neutral]</strong> US futures point higher ahead of the release of Fed minutes; Treasury yields advance - record-eagle.com</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 美股期指走高、美債殖利率攀升，市場聚焦聯準會會議紀錄以尋找利率路徑線索。</li>
+</ul>
+<h3 id="7_1">其他（7）</h3>
+<ul>
+<li><strong>[12-30 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Learn how to moneymaxx in the new year</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 個人理財挑戰與投資市場實質流動性、總體經濟走勢關聯度低，對金融市場無直接影響。</p>
+</li>
+<li>
+<p><strong>[12-30 23:00]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 川普通話普丁後喊：我強烈感覺他想結束戰爭！俄烏將交換1404名戰俘</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-30 22:55]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> AI概念股回穩 美股三大指數開盤漲跌互見 - Yahoo股市</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-30 22:37]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> 2330 台積電 - 指數今天震盪後微過高雖然有五波向上但不強夜盤看15分中軌長均- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-30 22:35]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> SNAPSHOT S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Reuters</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-30 22:32]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> TWA00 加權指數- 半導體ETF奪年度績效王，換股洗牌牽動籌碼- 股市爆料同學會 - CMoney</p>
+</li>
+<li>
+<p><strong style="color:#174ea6">影響</strong>: 無</p>
+</li>
+<li>
+<p><strong>[12-30 22:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span>[neutral]</strong> Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027 - Howl.Link</p>
+</li>
+<li><strong style="color:#174ea6">影響</strong>: 無</li>
+</ul>
+<hr />
+<h2 id="_4">全部事件</h2>
+<ul>
+<li><strong>[12-30 23:55]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Amplify YieldShares CWP Dividend &amp; Option Income ETF declares $0.1817 dividend <code>seekingalpha</code></li>
+<li><strong>[12-30 23:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Dollar Index Approaches 22-Month High Ahead of FED Minutes! Analyst Warns of Correction - Cryptonews.net <code>google-news:dollar index DXY</code></li>
+<li><strong>[12-30 23:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Treasury Yields Split As Investors Await Fed Minutes - Finimize <code>google-news:Treasury yields</code></li>
+<li><strong>[12-30 23:39]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 華爾街掀AI轉型浪潮 大型對沖基金慘跌六成曝模型盲點 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-30 23:35]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: Dow Slips 87 Points, S&amp;P 500 Is Flat and Nasdaq Edges Up Ahead of Fed Minutes - Around Prague <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 23:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> The secret to value stocks’ blowout success in 2026 came from an unlikely source <code>marketwatch</code></li>
+<li><strong>[12-30 23:32]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio <code>bbcbusiness</code></li>
+<li><strong>[12-30 23:30]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Learn how to moneymaxx in the new year <code>marketwatch</code></li>
+<li><strong>[12-30 23:30]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-30 23:30]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Treasury Yields Tick Up Ahead of Fed Minutes - Briefs Finance <code>google-news:Treasury yields</code></li>
+<li><strong>[12-30 23:27]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> How Elon Musk Copied Anthropic’s A.I. and Got Caught <code>nytbusiness</code></li>
+<li><strong>[12-30 23:25]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> AI Stock Buying Returns as S&amp;P 500, Nasdaq Open Slightly Higher - BigGo Finance <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 23:24]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> US Stock markets holiday 31st Dec 2026: Are Nasdaq, S&amp;P 500 and Dow Jones open or closed on New Year's Eve? - Livemint <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 23:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Google程式碼遭竊引爆買盤 這些股票正在大漲 - 優分析 UAnalyze <code>google-news:台股 大漲</code></li>
+<li><strong>[12-30 23:19]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數 - 夜盤又洗下去了，就是日夜反著做 12/31 指數上4000... - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-30 23:08]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> U.S. equities and yields tread water into year-end <code>seekingalpha</code></li>
+<li><strong>[12-30 23:05]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Will the Fed Hike Rates Again in January? What Investors Should Watch in the Jan. 13 Data - The Motley Fool <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-30 23:04]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數 - 莫慌 - 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-30 23:02]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 特朗普稱與普京就俄烏衝突對話：「強烈感覺對方有意結束戰爭」 - dotdotnews <code>google-news:戰爭 衝突</code></li>
+<li><strong>[12-30 23:01]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Nasdaq edges up as tech leads, while the Dow is flat ahead of the Fed minutes - Quartz <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 23:00]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 川普通話普丁後喊：我強烈感覺他想結束戰爭！俄烏將交換1404名戰俘 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-30 23:00]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Russia Pounds Ukraine's Power Grid Hours Before New Year Cease-Fire - Crude Oil Prices Today | OilPrice.com <code>google-news:oil price crude</code></li>
+<li><strong>[12-30 22:58]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus This Morning - The Globe and Mail <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 22:57]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Nasdaq Composite Today: What Investors Need to Know at the Opening Bell - The Globe and Mail <code>google-news:Treasury yields</code></li>
+<li><strong>[12-30 22:56]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims <code>nytbusiness</code></li>
+<li><strong>[12-30 22:55]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> AI概念股回穩 美股三大指數開盤漲跌互見 - Yahoo股市 <code>google-news:台股 大漲</code></li>
+<li><strong>[12-30 22:55]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> AI概念股回穩　美股三大指數開盤漲跌互見 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-30 22:53]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Boss of Gucci owner apologises after saying they 'milk' big spenders like cows <code>bbcbusiness</code></li>
+<li><strong>[12-30 22:53]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 【美股開市】油價跌2%、特朗普指普京想結束俄烏戰爭（不斷更新） - 香港經濟日報HKET <code>google-news:油價</code></li>
+<li><strong>[12-30 22:50]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 資料中心能耗與冷卻遇瓶頸 石油與汽車巨頭跨界搶攻解方 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-30 22:50]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Stock Market Today: Dow, S&amp;P 500, and Nasdaq in Focus This Morning - 24/7 Wall St. <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 22:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> AI股回穩　美股標普500、那指開高 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-30 22:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 語不驚人死不休！川普2026十大金句驚呆全球 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-30 22:49]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Firefox市占僅3% Mozilla靠搜尋分潤年收衝上7.8億美元 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-30 22:47]</strong> <strong><span style="color:#d93025;font-weight:bold">[高]</span></strong> S&amp;P 500 and Nasdaq-100: Futures Rise on Opening as Traders Await Fed Minutes - FXEmpire <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 22:44]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Canada stocks inch up ahead of Fed minutes; set for 12% annual rally <code>investing-com</code></li>
+<li><strong>[12-30 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 俄烏新年停火將生效 雙方再度交換各350戰俘 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-30 22:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Raleigh News &amp; Observer <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 22:41]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 快訊》台指期夜盤站穩39K 美股開盤漲跌互見 靜待Fed會議紀要 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-30 22:41]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Check Point Software stock hits 52-week high at 195.65 USD <code>investing-com</code></li>
+<li><strong>[12-30 22:40]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 2027全球原油恐嚴重過剩 中國若抄底囤油恐非OPEC樂見 - 民視財經網 <code>google-news:油價</code></li>
+<li><strong>[12-30 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes By Reuters - Investing.com <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 22:38]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 〈美股早盤〉聖誕行情還有戲？AI股回神助攻標普、那指開高 今晚緊盯Fed <code>yahoo-tw-finance</code></li>
+<li><strong>[12-30 22:37]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> 2330 台積電 - 指數今天震盪後微過高雖然有五波向上但不強夜盤看15分中軌長均- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-30 22:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Pathward Financial stock hits 52-week low at 63.03 USD <code>investing-com</code></li>
+<li><strong>[12-30 22:35]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> SNAPSHOT S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Reuters <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 22:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Centre Daily Times <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 22:34]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 【美股開市】油價跌2%、特朗普指普京想結束俄烏戰爭 道指跌3點、納指升0.1%（不斷更新） - 香港經濟日報HKET <code>google-news:油價</code></li>
+<li><strong>[12-30 22:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Yahoo Finance <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 22:33]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> S&amp;P 500, Nasdaq open higher as AI stocks recover before Fed minutes - marketscreener.com <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 22:32]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> TWA00 加權指數- 半導體ETF奪年度績效王，換股洗牌牽動籌碼- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-30 22:32]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stocks seesaw as traders brace for Fed minutes: Live updates - CNBC <code>google-news:Treasury yields</code></li>
+<li><strong>[12-30 22:31]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Wall Street muted as investors await Fed minutes <code>seekingalpha</code></li>
+<li><strong>[12-30 22:27]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Amazon is the only hyperscaler beating the Nasdaq-100 in 2026 <code>seekingalpha</code></li>
+<li><strong>[12-30 22:27]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 失勢的川普更危險？《彭博》專欄用一場「鼠王實驗」示警2027年變局 <code>yahoo-tw-finance</code></li>
+<li><strong>[12-30 22:22]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Oil Prices Fall More Than 2% as US Crude Inventories Surge, Despite 44% Brent Rally in 2026 - Share Talk <code>google-news:oil price crude</code></li>
+<li><strong>[12-30 22:20]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Treasury yields rise for second day as investors brace for Fed minutes <code>investing-com</code></li>
+<li><strong>[12-30 22:20]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Why IonQ Looks Like the Quantum Stock to Own as It Joins the S&amp;P MidCap 400 - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 22:17]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027 - Howl.Link <code>google-news:central bank policy</code></li>
+<li><strong>[12-30 22:17]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027 - Bloomberg.com <code>google-news:central bank policy</code></li>
+<li><strong>[12-30 22:04]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> TWA00 加權指數- 台積電1月14日法說登場，先進製程傳漲價- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+<li><strong>[12-30 22:02]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 3 Oil Stocks to Watch as Investors Weigh Crude Price Risks for 2027 - Zacks Investment Research <code>google-news:oil price crude</code></li>
+<li><strong>[12-30 22:00]</strong> <strong><span style="color:#9e9e9e;font-weight:bold">[低]</span></strong> Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job? <code>marketwatch</code></li>
+<li><strong>[12-30 22:00]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 10-year Treasury yield hits rare year-end milestone - TheStreet <code>google-news:Treasury yields</code></li>
+<li><strong>[12-30 21:57]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> 馬斯克光環失靈？特斯拉上市16年只有2年收黑！今年重挫15%恐再添一筆 <code>yahoo-tw-stock</code></li>
+<li><strong>[12-30 21:55]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 2026 年 12 月 30 日（週三） 影響全球與台股市場的重要財經新聞與盤勢重點解析 - vocus.cc <code>google-news:加權指數</code></li>
+<li><strong>[12-30 21:55]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Conflict in the Taiwan Strait Could Impact the U.S. Economy; Research Firm Estimates 6.6% GDP Contraction in First Year - BigGo Finance <code>google-news:Taiwan strait</code></li>
+<li><strong>[12-30 21:54]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Apple agrees to pay Samsung 30% more for mobile memory chips: report <code>seekingalpha</code></li>
+<li><strong>[12-30 21:50]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> If You'd Put $10,000 Into Bitcoin and the S&amp;P 500 5 Years Ago, Only 1 Bet Would Have Grown - Nasdaq <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 21:49]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> 因應超高齡化 金管會提三重點確保落實安心退休 - 民報 <code>google-news:金管會</code></li>
+<li><strong>[12-30 21:48]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: S&amp;P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes - Yahoo Finance <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 21:45]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> I’d Rather Buy Realty Income At A 5.5% Yield Than A 20-Year Treasury At 5.46% (NYSE:O) - Seeking Alpha <code>google-news:Treasury yields</code></li>
+<li><strong>[12-30 21:42]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Wall St set for higher open as AI sector recovers ahead of Fed minutes <code>investing-com</code></li>
+<li><strong>[12-30 21:37]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Stock Market Today: Dow Jones, S&amp;P 500 Futures Trade Higher After Flashing Death Cross— PANW, POLA, DCGO - Benzinga <code>google-news:S&amp;P 500 Nasdaq</code></li>
+<li><strong>[12-30 21:36]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> Carrying credit card debt or a HELOC? Why your interest costs could rise in January after today's Fed minu - The Economic Times <code>google-news:Federal Reserve rate decision</code></li>
+<li><strong>[12-30 21:36]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> AI與晶片股帶動日韓股市封關全年漲逾20%！兩大市場下半年皆自6月歷史高點大幅回吐 - Yahoo新聞 <code>google-news:台股 大漲</code></li>
+<li><strong>[12-30 21:35]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> Earnings call transcript: Yiren Digital posts wider Q3 2026 loss as revenue falls <code>investing-com</code></li>
+<li><strong>[12-30 21:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> US futures point higher ahead of the release of Fed minutes; Treasury yields advance - record-eagle.com <code>google-news:Treasury yields</code></li>
+<li><strong>[12-30 21:33]</strong> <strong><span style="color:#e8710a;font-weight:bold">[中高]</span></strong> US futures point higher ahead of the release of Fed minutes; Treasury yields advance - The Killeen Daily Herald <code>google-news:Treasury yields</code></li>
+<li><strong>[12-30 21:32]</strong> <strong><span style="color:#1a73e8;font-weight:bold">[中低]</span></strong> TWA00 加權指數- 台灣人壽總座葉栢宏接棒擬發160億公司債- 股市爆料同學會 - CMoney <code>google-news:加權指數</code></li>
+</ul>
+    </article>
+  
+</div>
+<footer>由金融情報系統自動發佈 · 僅供參考，不構成投資建議</footer>
+<script>
+const WEEK = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+function nowParts(tz){
+  const p = {};
+  new Intl.DateTimeFormat('en-US', { timeZone: tz, weekday: 'short', month: 'short',
+    day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
+  }).formatToParts(new Date()).forEach(x => p[x.type] = x.value);
+  return p;
+}
+function marketOpen(tz, open, close){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  return wd>=1 && wd<=5 && m>=open && m<close;
+}
+// Taiwan index-futures night session 15:00 -> next-day 05:00 (crosses midnight):
+// 15:00-24:00 Mon-Fri, plus 00:00-05:00 Tue-Sat (Sat 00:00-05:00 is Fri night session).
+function nightOpen(tz){
+  const p = nowParts(tz);
+  const wd = WEEK.indexOf(p.weekday);
+  const m = parseInt(p.hour,10)*60 + parseInt(p.minute,10);
+  if (m >= 5*60 && m < 15*60) return false;   // 05:00-15:00 recess
+  if (m >= 15*60) return wd >= 1 && wd <= 5;   // 15:00-24:00 Mon-Fri
+  return wd >= 2 && wd <= 6;                   // 00:00-05:00 Tue-Sat
+}
+function pad(n){ return String(n).padStart(2,'0'); }
+function setMkt(id, open, label){
+  const el = document.getElementById(id);
+  el.className = 'mkt ' + (open ? 'open' : 'closed');
+  el.textContent = (label ? label + ' ' : '') + (open ? '開盤中' : '未開盤');
+}
+function tick(){
+  const tw = nowParts('Asia/Taipei');
+  const ny = nowParts('America/New_York');
+  document.getElementById('clk-tw').textContent = pad(tw.hour)+':'+pad(tw.minute)+':'+pad(tw.second);
+  document.getElementById('clk-ny').textContent = pad(ny.hour)+':'+pad(ny.minute)+':'+pad(ny.second);
+  // Taiwan: TWSE weighted index 09:00-13:30; TX futures day 08:45-13:45; TX night 15:00-05:00
+  setMkt('tw-idx',  marketOpen('Asia/Taipei', 9*60, 13*60+30), '加權');
+  setMkt('tx-day',  marketOpen('Asia/Taipei', 8*60+45, 13*60+45), '期日盤');
+  setMkt('tx-night', nightOpen('Asia/Taipei'), '期夜盤');
+  // US: regular session 09:30-16:00 ET; after-hours 16:00-20:00 ET
+  setMkt('ny-mkt',  marketOpen('America/New_York', 9*60+30, 16*60), '美股');
+  setMkt('ny-night', marketOpen('America/New_York', 16*60, 20*60), '美股夜');
+}
+tick(); setInterval(tick, 1000);
+</script>
+</body>
+</html>
